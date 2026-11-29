@@ -4,8 +4,8 @@
   "scope": "GLOBAL POD SYSTEMS",
   "windowDays": 30,
   "discoveryContextDays": 180,
-  "generatedAt": "2026-11-28T12:52:12.086Z",
-  "snapshotReferenceAt": "2026-11-28T04:00:00.000Z",
+  "generatedAt": "2026-11-29T13:08:20.754Z",
+  "snapshotReferenceAt": "2026-11-29T04:00:00.000Z",
   "dailyWindowTimezone": "Europe/Bucharest",
   "pendingRefresh": false,
   "truth": {
@@ -71,11 +71,11 @@
     "segmentsConfigured": 4,
     "queriesRun": 347,
     "queriesWorking": 347,
-    "searchDocuments": 1719,
-    "candidateDocuments": 226,
-    "pagesProcessed": 226,
-    "concreteProducts": 5,
-    "retailProductsObserved": 2,
+    "searchDocuments": 1829,
+    "candidateDocuments": 243,
+    "pagesProcessed": 243,
+    "concreteProducts": 13,
+    "retailProductsObserved": 5,
     "firstRetailEvents": 0,
     "verifiedSignals": 0,
     "segmentCoverage": {
@@ -84,11 +84,11 @@
         "makers": 9,
         "queries": 54,
         "queriesWorking": 54,
-        "indexedDocuments": 249,
-        "candidateDocuments": 39,
-        "events": 3,
+        "indexedDocuments": 260,
+        "candidateDocuments": 54,
+        "events": 2,
         "queued": 0,
-        "monitored": 30,
+        "monitored": 29,
         "signals": 27
       },
       "mid-tier-regional": {
@@ -96,20 +96,20 @@
         "makers": 24,
         "queries": 138,
         "queriesWorking": 138,
-        "indexedDocuments": 897,
-        "candidateDocuments": 83,
+        "indexedDocuments": 922,
+        "candidateDocuments": 93,
         "events": 0,
         "queued": 0,
-        "monitored": 4,
-        "signals": 4
+        "monitored": 3,
+        "signals": 3
       },
       "closed-prefilled-hybrid": {
         "label": "Closed, pre-filled si hibrid",
         "makers": 20,
         "queries": 114,
         "queriesWorking": 114,
-        "indexedDocuments": 427,
-        "candidateDocuments": 85,
+        "indexedDocuments": 424,
+        "candidateDocuments": 86,
         "events": 3,
         "queued": 0,
         "monitored": 4,
@@ -120,8 +120,8 @@
         "makers": 7,
         "queries": 41,
         "queriesWorking": 41,
-        "indexedDocuments": 146,
-        "candidateDocuments": 19,
+        "indexedDocuments": 223,
+        "candidateDocuments": 10,
         "events": 0,
         "queued": 0,
         "monitored": 0,
@@ -129,10 +129,10 @@
       }
     },
     "rejections": {
-      "fetchFailed": 57,
+      "fetchFailed": 45,
       "makerMismatch": 0,
-      "notConcretePodProduct": 221,
-      "noDateOrEvent": 5,
+      "notConcretePodProduct": 230,
+      "noDateOrEvent": 13,
       "sourceNotDecisionEligible": 0,
       "outsideWindow": 0,
       "duplicate": 0
@@ -144,48 +144,48 @@
     "retailObserverFirstSaleEvents": 0,
     "directCatalogs": {
       "sourcesConfigured": 48,
-      "sourcesWorking": 39,
+      "sourcesWorking": 43,
       "sourcesRecoveredByRetry": 0,
       "sourcesWithPartialCatalog": 0,
       "sourcesUsingFallback": 4,
-      "productsFetched": 8094,
-      "productsClassified": 2072,
-      "preservedItemsFromFailedSources": 127,
+      "productsFetched": 8812,
+      "productsClassified": 2161,
+      "preservedItemsFromFailedSources": 50,
       "preservedEventsFromFailedSources": 0,
-      "recentEvents": 23,
+      "recentEvents": 22,
       "relistedExcluded": 10,
       "rtaModAdded": 10,
-      "podsAdded": 13,
+      "podsAdded": 12,
       "sourceMix": {
-        "official": 1050,
+        "official": 1062,
         "original-retailer": 728,
         "clone": 394
       },
       "adapterMix": {
         "html-listings": 2,
         "shopify-products-json": 17,
-        "sitemap-jsonld-products": 14,
-        "wordpress-products-json": 5,
+        "sitemap-jsonld-products": 15,
+        "wordpress-products-json": 8,
         "html-navigation-products": 1
       },
       "categoryEvents": {
         "RTA": 1,
         "MODURI": 7,
         "ACCESORII": 2,
-        "POD": 13
+        "POD": 12
       }
     },
     "datedNews": {
       "newsQueries": 48,
       "newsQueriesWorking": 48,
       "wordpressSources": 23,
-      "wordpressSourcesWorking": 18,
-      "wordpressRequestsWorking": 67,
-      "datedItems": 80,
-      "concreteSignals": 46,
-      "rejected": 22,
+      "wordpressSourcesWorking": 21,
+      "wordpressRequestsWorking": 81,
+      "datedItems": 74,
+      "concreteSignals": 45,
+      "rejected": 17,
       "rtaModAdded": 2,
-      "podsAdded": 41
+      "podsAdded": 40
     },
     "retailCampaigns": {
       "sources": 1,
@@ -204,17 +204,17 @@
       "podsAdded": 0
     },
     "productBackfill": {
-      "candidates": 211,
-      "queries": 422,
-      "queriesWorking": 422,
-      "indexedMatches": 46,
-      "pagesFetched": 38,
-      "pagesMatched": 38,
+      "candidates": 210,
+      "queries": 420,
+      "queriesWorking": 420,
+      "indexedMatches": 69,
+      "pagesFetched": 55,
+      "pagesMatched": 55,
       "datedEvents": 0,
       "groupedEvents": 0,
       "rtaModAdded": 0,
       "podsAdded": 0,
-      "undated": 38
+      "undated": 55
     }
   },
   "verificationQueue": [],
@@ -232,11 +232,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-27T09:00:00.000Z",
       "stageEvidenceAt": "2026-11-27T09:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:48.025Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:01.252Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:48.025Z",
-      "lastSeenAt": "2026-11-28T12:50:48.025Z",
-      "ageHours": 19,
+      "firstSeenAt": "2026-11-29T13:07:01.252Z",
+      "lastSeenAt": "2026-11-29T13:07:01.252Z",
+      "ageHours": 43,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -255,7 +255,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:48.025Z"
+          "observedAt": "2026-11-29T13:07:01.252Z"
         }
       ],
       "id": "03ef328e8cda76481a37",
@@ -283,11 +283,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-27T08:50:46.000Z",
       "stageEvidenceAt": "2026-11-27T08:50:46.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:46.873Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:06:59.967Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:46.873Z",
-      "lastSeenAt": "2026-11-28T12:50:47.645Z",
-      "ageHours": 19.2,
+      "firstSeenAt": "2026-11-29T13:06:59.967Z",
+      "lastSeenAt": "2026-11-29T13:07:00.827Z",
+      "ageHours": 43.2,
       "sourceCount": 2,
       "eligibleSources": 2,
       "sources": [
@@ -306,7 +306,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "google-news-rss-pubdate",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:46.873Z"
+          "observedAt": "2026-11-29T13:06:59.967Z"
         },
         {
           "host": "igeekphone.com",
@@ -323,7 +323,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.645Z"
+          "observedAt": "2026-11-29T13:07:00.827Z"
         }
       ],
       "id": "aeae298125e07683cd77",
@@ -356,11 +356,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-26T08:38:45.000Z",
       "stageEvidenceAt": "2026-11-26T08:38:45.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:04:36.247Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:48:29.747Z",
-      "ageHours": 43.4,
+      "firstSeenAt": "2026-11-29T13:04:36.247Z",
+      "lastSeenAt": "2026-11-29T13:04:36.247Z",
+      "ageHours": 67.4,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -377,7 +377,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/0041/5914/4047/files/relx-official-relx-pod-pro-dark-sparkle-1-80-32845449232518.png?v=1712845562",
           "price": 7.98,
           "currency": null,
@@ -409,11 +409,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-25T13:52:28.000Z",
       "stageEvidenceAt": "2026-11-25T13:52:28.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.144Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.263Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.144Z",
-      "lastSeenAt": "2026-11-28T12:50:47.144Z",
-      "ageHours": 62.1,
+      "firstSeenAt": "2026-11-29T13:07:00.263Z",
+      "lastSeenAt": "2026-11-29T13:07:00.263Z",
+      "ageHours": 86.1,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -432,7 +432,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.144Z"
+          "observedAt": "2026-11-29T13:07:00.263Z"
         }
       ],
       "id": "d8a8edbd68e4e6fe70bd",
@@ -460,11 +460,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-24T09:00:00.000Z",
       "stageEvidenceAt": "2026-11-24T09:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:48.046Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:01.275Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:48.046Z",
-      "lastSeenAt": "2026-11-28T12:50:48.046Z",
-      "ageHours": 91,
+      "firstSeenAt": "2026-11-29T13:07:01.275Z",
+      "lastSeenAt": "2026-11-29T13:07:01.275Z",
+      "ageHours": 115,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -483,7 +483,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:48.046Z"
+          "observedAt": "2026-11-29T13:07:01.275Z"
         }
       ],
       "id": "d122b7b799d41a567fb4",
@@ -511,11 +511,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-24T02:36:11.000Z",
       "stageEvidenceAt": "2026-11-24T02:36:11.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:04:36.247Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:48:29.747Z",
-      "ageHours": 97.4,
+      "firstSeenAt": "2026-11-29T13:04:36.247Z",
+      "lastSeenAt": "2026-11-29T13:04:36.247Z",
+      "ageHours": 121.4,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -532,7 +532,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/vast-pod.png?v=1795422852",
           "price": 10,
           "currency": null,
@@ -564,11 +564,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-23T09:00:00.000Z",
       "stageEvidenceAt": "2026-11-23T09:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:46.908Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.003Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:46.908Z",
-      "lastSeenAt": "2026-11-28T12:50:46.908Z",
-      "ageHours": 115,
+      "firstSeenAt": "2026-11-29T13:07:00.003Z",
+      "lastSeenAt": "2026-11-29T13:07:00.003Z",
+      "ageHours": 139,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -587,7 +587,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:46.908Z"
+          "observedAt": "2026-11-29T13:07:00.003Z"
         }
       ],
       "id": "7ba990c47b43e6b078ee",
@@ -615,11 +615,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-23T07:34:39.000Z",
       "stageEvidenceAt": "2026-11-23T07:34:39.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:04:36.247Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:48:29.747Z",
-      "ageHours": 116.4,
+      "firstSeenAt": "2026-11-29T13:04:36.247Z",
+      "lastSeenAt": "2026-11-29T13:04:36.247Z",
+      "ageHours": 140.4,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -636,7 +636,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/0041/5914/4047/files/relx-pod-pro-general-packshot-02_9e5dae3f-52ee-4640-8d4c-69c803affea8.png?v=1776932360",
           "price": 7.98,
           "currency": null,
@@ -668,11 +668,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-23T07:33:30.000Z",
       "stageEvidenceAt": "2026-11-23T07:33:30.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:04:36.247Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:48:29.747Z",
-      "ageHours": 116.4,
+      "firstSeenAt": "2026-11-29T13:04:36.247Z",
+      "lastSeenAt": "2026-11-29T13:04:36.247Z",
+      "ageHours": 140.4,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -689,7 +689,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/0041/5914/4047/files/relx-pod-pro-matcha-frappe-product-image-01_4d04b61a-0258-4c8c-b7da-24fcfa04e183.png?v=1776932649",
           "price": 7.98,
           "currency": null,
@@ -721,11 +721,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-20T17:14:41.000Z",
       "stageEvidenceAt": "2026-11-20T17:14:41.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:04:36.247Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:50:47.256Z",
-      "ageHours": 178.8,
+      "firstSeenAt": "2026-11-29T13:04:36.247Z",
+      "lastSeenAt": "2026-11-29T13:07:00.386Z",
+      "ageHours": 202.8,
       "sourceCount": 2,
       "eligibleSources": 2,
       "sources": [
@@ -742,7 +742,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/0302/7002/9869/files/Geekvape-Sonder-Q-Max-Pod-Vape-Kit.webp?v=1795181854",
           "price": 0,
           "currency": null,
@@ -763,7 +763,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.256Z"
+          "observedAt": "2026-11-29T13:07:00.386Z"
         }
       ],
       "id": "baec82e097fa8d7701cc",
@@ -796,11 +796,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-20T16:10:57.000Z",
       "stageEvidenceAt": "2026-11-20T16:10:57.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:04:36.247Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:48:29.747Z",
-      "ageHours": 179.8,
+      "firstSeenAt": "2026-11-29T13:04:36.247Z",
+      "lastSeenAt": "2026-11-29T13:04:36.247Z",
+      "ageHours": 203.8,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -817,7 +817,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/0231/1674/2734/files/hayati-pro-max-plus-4k-prefilled-pod-kit-main.jpg?v=1795188411",
           "price": 9.99,
           "currency": null,
@@ -843,19 +843,19 @@
       "segment": "mass-market-open-pod",
       "typology": "open-pod / pod-mod",
       "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare comerciala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
+      "stage": "FIRST_RETAIL_SIGNAL",
+      "stageLabel": "listare comercială datată, noutate în verificare",
+      "signalKind": "single-retailer-listing",
+      "confidenceTier": "public-signal",
       "eventDate": "2026-11-19T17:28:29.000Z",
       "stageEvidenceAt": "2026-11-19T17:28:29.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:04:36.247Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:50:47.840Z",
-      "ageHours": 202.5,
-      "sourceCount": 8,
-      "eligibleSources": 3,
+      "firstSeenAt": "2026-11-29T13:04:36.247Z",
+      "lastSeenAt": "2026-11-29T13:07:01.046Z",
+      "ageHours": 226.5,
+      "sourceCount": 7,
+      "eligibleSources": 2,
       "sources": [
         {
           "host": "ukecigstore.com",
@@ -870,28 +870,11 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/0231/1674/2734/files/oxva-xlim-pro-4-pod-kit-main.jpg?v=1795108561",
           "price": 26.99,
           "currency": null,
           "available": true
-        },
-        {
-          "host": "2firsts.com",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjl2ZXlvd3Rmd0tGMnFQckh5TDF3TTNpcEFZRWg3SWFfbTRpUnkzejJNU3lWc25nUm9Zc1lPdXJVRHJEY3lVNnVMODZQNl9OTVlRckpLdHJaWXRVUlBUal9XSElacFczZWRVLWVsRGNUaGFfUWl2Z3poYTh5aXRiVFdMekNWaGhMZldOUlJRa2hXY18tMHlIQlRrM2JUSnZqc3ZGQVlmLUdSaEJwbjdGQ3kwQW1KUW1XbHZuNFdWNA?oc=5",
-          "title": "Product | OXVA Introduces XLIM PRO 4 With Liquid-Level Anti-Burn Technology and Dedicated Pods - 2Firsts",
-          "sourceName": "2Firsts",
-          "sourceUrl": "https://www.2firsts.com",
-          "sourceType": "dated-publication",
-          "collector": "dated-publication",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "evidenceScope": "dated-public-coverage",
-          "eventDate": "2026-10-30T07:00:00.000Z",
-          "dateConfidence": "dated-public-evidence",
-          "dateQuality": "google-news-rss-pubdate",
-          "stage": "lansare relatata public",
-          "observedAt": "2026-11-28T12:50:46.804Z"
         },
         {
           "host": "vapoteurs.net",
@@ -908,7 +891,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:46.992Z"
+          "observedAt": "2026-11-29T13:07:00.097Z"
         },
         {
           "host": "igeekphone.com",
@@ -925,7 +908,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.167Z"
+          "observedAt": "2026-11-29T13:07:00.287Z"
         },
         {
           "host": "igeekphone.com",
@@ -942,7 +925,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.233Z"
+          "observedAt": "2026-11-29T13:07:00.361Z"
         },
         {
           "host": "igeekphone.com",
@@ -959,7 +942,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.731Z"
+          "observedAt": "2026-11-29T13:07:00.924Z"
         },
         {
           "host": "igeekphone.com",
@@ -976,7 +959,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.840Z"
+          "observedAt": "2026-11-29T13:07:01.046Z"
         },
         {
           "host": "igeekphone.com",
@@ -993,13 +976,13 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "prima prezentare publica",
-          "observedAt": "2026-11-28T12:50:47.667Z"
+          "observedAt": "2026-11-29T13:07:00.852Z"
         }
       ],
       "id": "e9bdbca038b3fb8ae313",
       "lifecycleEvidence": [
         "after",
-        "FIRST_RETAIL",
+        "FIRST_RETAIL_SIGNAL",
         "before",
         "SAMPLE_REVIEW"
       ],
@@ -1008,11 +991,6 @@
           "productName": "OXVA Xlim Pro 4",
           "brand": "OXVA",
           "url": "https://ukecigstore.com/products/oxva-xlim-pro-4-pod-kit"
-        },
-        {
-          "productName": "OXVA Product",
-          "brand": "OXVA",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjl2ZXlvd3Rmd0tGMnFQckh5TDF3TTNpcEFZRWg3SWFfbTRpUnkzejJNU3lWc25nUm9Zc1lPdXJVRHJEY3lVNnVMODZQNl9OTVlRckpLdHJaWXRVUlBUal9XSElacFczZWRVLWVsRGNUaGFfUWl2Z3poYTh5aXRiVFdMekNWaGhMZldOUlJRa2hXY18tMHlIQlRrM2JUSnZqc3ZGQVlmLUdSaEJwbjdGQ3kwQW1KUW1XbHZuNFdWNA?oc=5"
         },
         {
           "productName": "OXVA INFO BATCH : XLIM Pro 4",
@@ -1045,7 +1023,7 @@
           "url": "https://www.igeekphone.com/oxva-xlim-pro-4-unboxing-first-look/"
         }
       ],
-      "variantCount": 8,
+      "variantCount": 7,
       "familyKey": "POD|AUTHENTIC|oxva|xlim pro 4",
       "authenticityState": "AUTHENTIC"
     },
@@ -1062,11 +1040,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-18T16:59:50.000Z",
       "stageEvidenceAt": "2026-11-18T16:59:50.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:04:36.247Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:48:29.747Z",
-      "ageHours": 227,
+      "firstSeenAt": "2026-11-29T13:04:36.247Z",
+      "lastSeenAt": "2026-11-29T13:04:36.247Z",
+      "ageHours": 251,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1083,7 +1061,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/0231/1674/2734/files/aspire-gotek-pro-2-pod-kit-main.jpg?v=1794999813",
           "price": 19.99,
           "currency": null,
@@ -1115,11 +1093,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-17T13:02:53.000Z",
       "stageEvidenceAt": "2026-11-17T13:02:53.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.233Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.361Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.233Z",
-      "lastSeenAt": "2026-11-28T12:50:47.233Z",
-      "ageHours": 255,
+      "firstSeenAt": "2026-11-29T13:07:00.361Z",
+      "lastSeenAt": "2026-11-29T13:07:00.361Z",
+      "ageHours": 279,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1138,7 +1116,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.233Z"
+          "observedAt": "2026-11-29T13:07:00.361Z"
         }
       ],
       "id": "fcfeb3ad6360aba9ace9",
@@ -1166,11 +1144,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-16T12:26:04.000Z",
       "stageEvidenceAt": "2026-11-16T12:26:04.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.144Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.263Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.144Z",
-      "lastSeenAt": "2026-11-28T12:50:47.293Z",
-      "ageHours": 279.6,
+      "firstSeenAt": "2026-11-29T13:07:00.263Z",
+      "lastSeenAt": "2026-11-29T13:07:00.426Z",
+      "ageHours": 303.6,
       "sourceCount": 2,
       "eligibleSources": 1,
       "sources": [
@@ -1189,7 +1167,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.144Z"
+          "observedAt": "2026-11-29T13:07:00.263Z"
         },
         {
           "host": "igeekphone.com",
@@ -1206,7 +1184,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.293Z"
+          "observedAt": "2026-11-29T13:07:00.426Z"
         }
       ],
       "id": "b2abc4fdecc2b8dbbb05",
@@ -1239,11 +1217,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-14T05:35:48.000Z",
       "stageEvidenceAt": "2026-11-14T05:35:48.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.689Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.877Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.689Z",
-      "lastSeenAt": "2026-11-28T12:50:47.689Z",
-      "ageHours": 334.4,
+      "firstSeenAt": "2026-11-29T13:07:00.877Z",
+      "lastSeenAt": "2026-11-29T13:07:00.877Z",
+      "ageHours": 358.4,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1262,7 +1240,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.689Z"
+          "observedAt": "2026-11-29T13:07:00.877Z"
         }
       ],
       "id": "42990c1f0c9f70c78acc",
@@ -1290,11 +1268,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-12T23:14:00.000Z",
       "stageEvidenceAt": "2026-11-12T23:14:00.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.013Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.122Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.013Z",
-      "lastSeenAt": "2026-11-28T12:50:47.013Z",
-      "ageHours": 364.8,
+      "firstSeenAt": "2026-11-29T13:07:00.122Z",
+      "lastSeenAt": "2026-11-29T13:07:00.122Z",
+      "ageHours": 388.8,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1313,7 +1291,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.013Z"
+          "observedAt": "2026-11-29T13:07:00.122Z"
         }
       ],
       "id": "96103755e1fa9e90f661",
@@ -1341,11 +1319,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-12T08:25:03.000Z",
       "stageEvidenceAt": "2026-11-12T08:25:03.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.315Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.452Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.315Z",
-      "lastSeenAt": "2026-11-28T12:50:47.315Z",
-      "ageHours": 379.6,
+      "firstSeenAt": "2026-11-29T13:07:00.452Z",
+      "lastSeenAt": "2026-11-29T13:07:00.452Z",
+      "ageHours": 403.6,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1364,7 +1342,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.315Z"
+          "observedAt": "2026-11-29T13:07:00.452Z"
         }
       ],
       "id": "5c05874c3b4513056ba4",
@@ -1392,11 +1370,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-11T04:00:00.000Z",
       "stageEvidenceAt": "2026-11-11T04:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:48.117Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:01.356Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:48.117Z",
-      "lastSeenAt": "2026-11-28T12:50:48.117Z",
-      "ageHours": 408,
+      "firstSeenAt": "2026-11-29T13:07:01.356Z",
+      "lastSeenAt": "2026-11-29T13:07:01.356Z",
+      "ageHours": 432,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1415,7 +1393,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:48.117Z"
+          "observedAt": "2026-11-29T13:07:01.356Z"
         }
       ],
       "id": "591eec55038378b8e79a",
@@ -1443,11 +1421,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-10T12:59:02.000Z",
       "stageEvidenceAt": "2026-11-10T12:59:02.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.731Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.924Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.731Z",
-      "lastSeenAt": "2026-11-28T12:50:47.731Z",
-      "ageHours": 423,
+      "firstSeenAt": "2026-11-29T13:07:00.924Z",
+      "lastSeenAt": "2026-11-29T13:07:00.924Z",
+      "ageHours": 447,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1466,7 +1444,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.731Z"
+          "observedAt": "2026-11-29T13:07:00.924Z"
         }
       ],
       "id": "60eca8101b4f2d644ff7",
@@ -1494,11 +1472,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-10T11:58:50.000Z",
       "stageEvidenceAt": "2026-11-10T11:58:50.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:04:36.247Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:48:29.747Z",
-      "ageHours": 424,
+      "firstSeenAt": "2026-11-29T13:04:36.247Z",
+      "lastSeenAt": "2026-11-29T13:04:36.247Z",
+      "ageHours": 448,
       "sourceCount": 2,
       "eligibleSources": 1,
       "sources": [
@@ -1515,7 +1493,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/2860/8220/files/caliburn-g5-pro-black-mist-800x800.webp?v=1794311188",
           "price": 27.99,
           "currency": null,
@@ -1534,7 +1512,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
+          "observedAt": "2026-11-29T13:04:36.247Z",
           "image": "https://cdn.shopify.com/s/files/1/0054/3965/1958/files/UwellCaliburnG5ProPodKitSparkSilver.jpg?v=1795595935",
           "price": 0,
           "currency": null,
@@ -1566,11 +1544,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-10T03:54:52.000Z",
       "stageEvidenceAt": "2026-11-10T03:54:52.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.338Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.479Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.338Z",
-      "lastSeenAt": "2026-11-28T12:50:47.338Z",
-      "ageHours": 432.1,
+      "firstSeenAt": "2026-11-29T13:07:00.479Z",
+      "lastSeenAt": "2026-11-29T13:07:00.479Z",
+      "ageHours": 456.1,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1589,7 +1567,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.338Z"
+          "observedAt": "2026-11-29T13:07:00.479Z"
         }
       ],
       "id": "cfbcae74294f68b191ce",
@@ -1617,11 +1595,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-07T10:37:33.000Z",
       "stageEvidenceAt": "2026-11-07T10:37:33.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.777Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.976Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.777Z",
-      "lastSeenAt": "2026-11-28T12:50:47.777Z",
-      "ageHours": 497.4,
+      "firstSeenAt": "2026-11-29T13:07:00.976Z",
+      "lastSeenAt": "2026-11-29T13:07:00.976Z",
+      "ageHours": 521.4,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1640,7 +1618,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.777Z"
+          "observedAt": "2026-11-29T13:07:00.976Z"
         }
       ],
       "id": "2679f61ee48eef6122bd",
@@ -1668,11 +1646,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-07T10:13:27.000Z",
       "stageEvidenceAt": "2026-11-07T10:13:27.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.382Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.530Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.382Z",
-      "lastSeenAt": "2026-11-28T12:50:47.382Z",
-      "ageHours": 497.8,
+      "firstSeenAt": "2026-11-29T13:07:00.530Z",
+      "lastSeenAt": "2026-11-29T13:07:00.530Z",
+      "ageHours": 521.8,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1691,7 +1669,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.382Z"
+          "observedAt": "2026-11-29T13:07:00.530Z"
         }
       ],
       "id": "712c9b78515839aef0e4",
@@ -1719,11 +1697,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-07T10:04:54.000Z",
       "stageEvidenceAt": "2026-11-07T10:04:54.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.799Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:01.002Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.799Z",
-      "lastSeenAt": "2026-11-28T12:50:47.799Z",
-      "ageHours": 497.9,
+      "firstSeenAt": "2026-11-29T13:07:01.002Z",
+      "lastSeenAt": "2026-11-29T13:07:01.002Z",
+      "ageHours": 521.9,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1742,7 +1720,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.799Z"
+          "observedAt": "2026-11-29T13:07:01.002Z"
         }
       ],
       "id": "616be92da4af5793f970",
@@ -1770,11 +1748,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-06T14:29:02.000Z",
       "stageEvidenceAt": "2026-11-06T14:29:02.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.442Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.596Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.442Z",
-      "lastSeenAt": "2026-11-28T12:50:47.442Z",
-      "ageHours": 517.5,
+      "firstSeenAt": "2026-11-29T13:07:00.596Z",
+      "lastSeenAt": "2026-11-29T13:07:00.596Z",
+      "ageHours": 541.5,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1793,7 +1771,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.442Z"
+          "observedAt": "2026-11-29T13:07:00.596Z"
         }
       ],
       "id": "2c1e5715c98beaf74f1b",
@@ -1821,11 +1799,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-06T14:29:02.000Z",
       "stageEvidenceAt": "2026-11-06T14:29:02.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.442Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.596Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.442Z",
-      "lastSeenAt": "2026-11-28T12:50:47.442Z",
-      "ageHours": 517.5,
+      "firstSeenAt": "2026-11-29T13:07:00.596Z",
+      "lastSeenAt": "2026-11-29T13:07:00.596Z",
+      "ageHours": 541.5,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1844,7 +1822,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.442Z"
+          "observedAt": "2026-11-29T13:07:00.596Z"
         }
       ],
       "id": "c23213c66b978a16f785",
@@ -1872,11 +1850,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-06T14:29:02.000Z",
       "stageEvidenceAt": "2026-11-06T14:29:02.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:46.929Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.027Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:46.930Z",
-      "lastSeenAt": "2026-11-28T12:50:47.442Z",
-      "ageHours": 517.5,
+      "firstSeenAt": "2026-11-29T13:07:00.027Z",
+      "lastSeenAt": "2026-11-29T13:07:00.596Z",
+      "ageHours": 541.5,
       "sourceCount": 2,
       "eligibleSources": 1,
       "sources": [
@@ -1895,7 +1873,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:46.929Z"
+          "observedAt": "2026-11-29T13:07:00.027Z"
         },
         {
           "host": "igeekphone.com",
@@ -1912,7 +1890,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.442Z"
+          "observedAt": "2026-11-29T13:07:00.596Z"
         }
       ],
       "id": "88b2eb0b71195d1acdea",
@@ -1945,11 +1923,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-05T10:01:34.000Z",
       "stageEvidenceAt": "2026-11-05T10:01:34.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.035Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.145Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.035Z",
-      "lastSeenAt": "2026-11-28T12:50:47.035Z",
-      "ageHours": 546,
+      "firstSeenAt": "2026-11-29T13:07:00.145Z",
+      "lastSeenAt": "2026-11-29T13:07:00.145Z",
+      "ageHours": 570,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1968,7 +1946,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.035Z"
+          "observedAt": "2026-11-29T13:07:00.145Z"
         }
       ],
       "id": "373bf252d7f56a1bc572",
@@ -1996,11 +1974,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-05T10:00:26.000Z",
       "stageEvidenceAt": "2026-11-05T10:00:26.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.057Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.168Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.057Z",
-      "lastSeenAt": "2026-11-28T12:50:47.057Z",
-      "ageHours": 546,
+      "firstSeenAt": "2026-11-29T13:07:00.168Z",
+      "lastSeenAt": "2026-11-29T13:07:00.168Z",
+      "ageHours": 570,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2019,7 +1997,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.057Z"
+          "observedAt": "2026-11-29T13:07:00.168Z"
         }
       ],
       "id": "7f6adf7df77eba4c2ddc",
@@ -2047,11 +2025,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-05T09:59:39.000Z",
       "stageEvidenceAt": "2026-11-05T09:59:39.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.078Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.191Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.078Z",
-      "lastSeenAt": "2026-11-28T12:50:47.078Z",
-      "ageHours": 546,
+      "firstSeenAt": "2026-11-29T13:07:00.191Z",
+      "lastSeenAt": "2026-11-29T13:07:00.191Z",
+      "ageHours": 570,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2070,7 +2048,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.078Z"
+          "observedAt": "2026-11-29T13:07:00.191Z"
         }
       ],
       "id": "d84b929ac0d5acb0ae0f",
@@ -2098,11 +2076,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-04T04:25:17.000Z",
       "stageEvidenceAt": "2026-11-04T04:25:17.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.466Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.623Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.466Z",
-      "lastSeenAt": "2026-11-28T12:50:47.466Z",
-      "ageHours": 575.6,
+      "firstSeenAt": "2026-11-29T13:07:00.623Z",
+      "lastSeenAt": "2026-11-29T13:07:00.623Z",
+      "ageHours": 599.6,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2121,7 +2099,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.466Z"
+          "observedAt": "2026-11-29T13:07:00.623Z"
         }
       ],
       "id": "1ed9331679a6e39f430a",
@@ -2149,11 +2127,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-04T04:15:57.000Z",
       "stageEvidenceAt": "2026-11-04T04:15:57.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.489Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.650Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.489Z",
-      "lastSeenAt": "2026-11-28T12:50:47.489Z",
-      "ageHours": 575.7,
+      "firstSeenAt": "2026-11-29T13:07:00.650Z",
+      "lastSeenAt": "2026-11-29T13:07:00.650Z",
+      "ageHours": 599.7,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2172,7 +2150,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.489Z"
+          "observedAt": "2026-11-29T13:07:00.650Z"
         }
       ],
       "id": "3a723288179146afe43e",
@@ -2200,11 +2178,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-04T01:52:18.000Z",
       "stageEvidenceAt": "2026-11-04T01:52:18.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.511Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.674Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.511Z",
-      "lastSeenAt": "2026-11-28T12:50:47.511Z",
-      "ageHours": 578.1,
+      "firstSeenAt": "2026-11-29T13:07:00.674Z",
+      "lastSeenAt": "2026-11-29T13:07:00.674Z",
+      "ageHours": 602.1,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2223,7 +2201,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.511Z"
+          "observedAt": "2026-11-29T13:07:00.674Z"
         }
       ],
       "id": "5b241075724600ddd259",
@@ -2251,11 +2229,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-03T10:02:04.000Z",
       "stageEvidenceAt": "2026-11-03T10:02:04.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:47.840Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:01.046Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:47.840Z",
-      "lastSeenAt": "2026-11-28T12:50:47.840Z",
-      "ageHours": 594,
+      "firstSeenAt": "2026-11-29T13:07:01.046Z",
+      "lastSeenAt": "2026-11-29T13:07:01.046Z",
+      "ageHours": 618,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2274,7 +2252,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:47.840Z"
+          "observedAt": "2026-11-29T13:07:01.046Z"
         }
       ],
       "id": "3c8ad73b8219cfbba8c4",
@@ -2302,11 +2280,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-10-30T09:00:00.000Z",
       "stageEvidenceAt": "2026-10-30T09:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:46.971Z",
+      "firstPublicEvidenceAt": "2026-11-29T13:07:00.074Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:46.971Z",
-      "lastSeenAt": "2026-11-28T12:50:46.971Z",
-      "ageHours": 691,
+      "firstSeenAt": "2026-11-29T13:07:00.074Z",
+      "lastSeenAt": "2026-11-29T13:07:00.074Z",
+      "ageHours": 715,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2325,7 +2303,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:46.971Z"
+          "observedAt": "2026-11-29T13:07:00.074Z"
         }
       ],
       "id": "b73b8659a26cb2e85f9e",
@@ -2339,124 +2317,20 @@
         }
       ],
       "variantCount": 1
-    },
-    {
-      "productName": "Freemax Rexa Lite+ Pod Kit",
-      "brand": "FreeMax",
-      "category": "POD",
-      "segment": "mid-tier-regional",
-      "typology": "open-pod / pod-mod regional",
-      "window": "after",
-      "stage": "FIRST_PUBLIC",
-      "stageLabel": "aparitie publica datata",
-      "signalKind": "dated-public-coverage",
-      "confidenceTier": "public-signal",
-      "eventDate": "2026-10-29T21:35:27.000Z",
-      "stageEvidenceAt": "2026-10-29T21:35:27.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:50:48.004Z",
-      "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-11-28T12:50:48.004Z",
-      "lastSeenAt": "2026-11-28T12:50:48.004Z",
-      "ageHours": 702.4,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
-        {
-          "host": "vapinghardware.com",
-          "url": "https://vapinghardware.com/freemax-rexa-lite-plus-pod-kit-review/",
-          "title": "Freemax Rexa Lite+ Pod Kit Review / 1800mAh + Fast Charge",
-          "sourceName": "Vaping Hardware",
-          "sourceUrl": "https://www.vapinghardware.com",
-          "sourceType": "independent-vape-news",
-          "collector": "dated-publication",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "evidenceScope": "dated-public-coverage",
-          "eventDate": "2026-10-29T21:35:27.000Z",
-          "dateConfidence": "dated-public-evidence",
-          "dateQuality": "wordpress-date-gmt",
-          "stage": "aparitie publica datata",
-          "observedAt": "2026-11-28T12:50:48.004Z"
-        }
-      ],
-      "id": "367586cf5787480f4921",
-      "familyKey": "POD|AUTHENTIC|freemax|rexa lite",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "FreeMax Rexa Lite+ Review / + Fast Charge",
-          "brand": "FreeMax",
-          "url": "https://vapinghardware.com/freemax-rexa-lite-plus-pod-kit-review/"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "Vaporesso Vast Pod Kit",
-      "brand": "Vaporesso",
-      "category": "POD",
-      "segment": "mass-market-open-pod",
-      "typology": "open-pod / pod-mod",
-      "window": "after",
-      "stage": "FIRST_RETAIL_SIGNAL",
-      "stageLabel": "listare comercială datată, noutate în verificare",
-      "signalKind": "single-retailer-listing",
-      "confidenceTier": "public-signal",
-      "eventDate": "2026-10-29T16:21:12.000Z",
-      "stageEvidenceAt": "2026-10-29T16:21:12.000Z",
-      "firstPublicEvidenceAt": "2026-11-28T12:48:29.747Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-11-28T12:48:29.747Z",
-      "lastSeenAt": "2026-11-28T12:48:29.747Z",
-      "ageHours": 707.6,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
-        {
-          "host": "vapesuperstore.co.uk",
-          "url": "https://www.vapesuperstore.co.uk/products/vaporesso-vast-pod-kit",
-          "title": "Vaporesso Vast Pod Kit",
-          "sourceType": "retailer-direct",
-          "collector": "direct-catalog",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-10-29T16:21:12.000Z",
-          "dateConfidence": "catalog-published-at",
-          "dateQuality": "shopify-published-at",
-          "stage": "prima listare comerciala datata",
-          "observedAt": "2026-11-28T12:48:29.747Z",
-          "image": "https://cdn.shopify.com/s/files/1/0054/3965/1958/files/Vaporesso_Vast_Pod_Kit_Blush_Pink.jpg?v=1793292635",
-          "price": 15.16,
-          "currency": null,
-          "available": false
-        }
-      ],
-      "id": "40cebc7a464ee3de919c",
-      "familyKey": "POD|AUTHENTIC|vaporesso|vast",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Vaporesso Vast",
-          "brand": "Vaporesso",
-          "url": "https://www.vapesuperstore.co.uk/products/vaporesso-vast-pod-kit"
-        }
-      ],
-      "variantCount": 1
     }
   ],
   "summary": {
-    "total": 6,
-    "allConcrete": 38,
+    "total": 5,
+    "allConcrete": 36,
     "before": 0,
-    "after": 6,
-    "explicitDatedAfter": 6,
+    "after": 5,
+    "explicitDatedAfter": 5,
     "confirmed": 0,
-    "reported": 6,
-    "publicSignals": 32,
+    "reported": 5,
+    "publicSignals": 31,
     "candidatesUnderVerification": 0,
     "categoryEvents": {
-      "POD": 6
+      "POD": 5
     }
   }
 }

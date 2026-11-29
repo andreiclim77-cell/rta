@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
   "scopeYear": 2026,
-  "generatedAt": "2026-11-28T12:52:12.032Z",
+  "generatedAt": "2026-11-29T13:08:20.696Z",
   "lookbackHours": 720,
   "cacheMaxHours": 24,
   "pendingRefresh": false,
@@ -55,8 +55,8 @@
     },
     "redditAuthorized": false,
     "redditMode": "credentials-or-approval-missing",
-    "rawDocuments": 1083,
-    "relevantDocuments": 3,
+    "rawDocuments": 1312,
+    "relevantDocuments": 2,
     "qualifiedPrelaunchSignals": 0,
     "undatedPrelaunchCandidates": 0,
     "verificationQueue": 0,
@@ -71,17 +71,17 @@
       "manufacturer-social-public": {
         "queries": 220,
         "working": 220,
-        "documents": 2116
+        "documents": 2182
       },
       "creator-prelaunch": {
         "queries": 44,
         "working": 44,
-        "documents": 424
+        "documents": 440
       },
       "manufacturer-community": {
         "queries": 44,
         "working": 44,
-        "documents": 418
+        "documents": 440
       },
       "vaping-forum-prelaunch": {
         "queries": 51,
@@ -103,21 +103,21 @@
     "indexDateSignals": 0,
     "deepQueriesRun": 115,
     "deepQueriesWorking": 115,
-    "deepCandidateDocuments": 529,
+    "deepCandidateDocuments": 583,
     "deepWarningsAdded": 1,
     "deepScan": true,
     "deepStrictHostValidated": true,
-    "deepWrongHostRejected": 14,
+    "deepWrongHostRejected": 12,
     "wideQueriesRun": 181,
     "wideQueriesWorking": 181,
-    "wideCandidateDocuments": 759,
-    "wideSignalsAccepted": 50,
-    "wideUpcomingSignals": 7,
-    "wideReleasedSignals": 43,
-    "wideRememberedUpcomingSignals": 7,
-    "wideRememberedReleasedSignals": 43,
-    "wideDiscoveryOnlySignals": 39,
-    "wideDecisionEligibleSignals": 11,
+    "wideCandidateDocuments": 814,
+    "wideSignalsAccepted": 69,
+    "wideUpcomingSignals": 5,
+    "wideReleasedSignals": 64,
+    "wideRememberedUpcomingSignals": 5,
+    "wideRememberedReleasedSignals": 65,
+    "wideDiscoveryOnlySignals": 56,
+    "wideDecisionEligibleSignals": 13,
     "wideCloneSignals": 0,
     "wideScan": true,
     "scope": "GLOBAL",
@@ -126,16 +126,16 @@
     "productQueriesWorking": 231,
     "productCandidates": 0,
     "undatedProductCandidates": 0,
-    "directVendorPages": 33,
+    "directVendorPages": 34,
     "directVendorProductLinks": 171,
-    "directVendorProductPagesFetched": 169,
+    "directVendorProductPagesFetched": 170,
     "directVendorPhraseHits": 163,
     "directVendorEvents": 0,
     "targetedVendorQueries": 90,
     "targetedVendorQueriesWorking": 90,
-    "targetedVendorRawDocs": 669,
-    "targetedVendorPreCandidates": 25,
-    "targetedVendorResolvedPages": 12,
+    "targetedVendorRawDocs": 901,
+    "targetedVendorPreCandidates": 19,
+    "targetedVendorResolvedPages": 9,
     "targetedVendorEvents": 0,
     "explicitVendorDatePass": true,
     "explicitVendorEvents": 0,
@@ -156,7 +156,7 @@
         "catalogPages": 24,
         "catalogFetched": 24,
         "productLinks": 180,
-        "productPages": 180,
+        "productPages": 179,
         "events": 0,
         "samples": []
       },
@@ -190,7 +190,7 @@
     ],
     "vendorCatalogPages": 52,
     "vendorProductLinks": 473,
-    "vendorProductPages": 472,
+    "vendorProductPages": 471,
     "vendorEvents": 0,
     "vendorProfileScanV2": true,
     "vendorProfilesV2": [
@@ -251,10 +251,10 @@
     "finalConcreteProducts": 19,
     "finalBeforeProducts": 1,
     "finalAfterProducts": 18,
-    "upstreamProductEvents": 6,
+    "upstreamProductEvents": 8,
     "finalDatedEvents": 5,
     "finalPublicSignals": 14,
-    "finalUndatedCandidates": 0
+    "finalUndatedCandidates": 3
   },
   "categories": {
     "RTA": [
@@ -266,7 +266,7 @@
         "typology": "MTL single",
         "mentions30d": 1,
         "sourceTypeCount": 1,
-        "newestSignalHours": 500,
+        "newestSignalHours": 476,
         "maturityStage": "BATCH",
         "maturityLabel": "batch viitor",
         "confidence": 71,
@@ -313,12 +313,66 @@
       "stop": 0
     }
   },
-  "verificationQueue": [],
-  "internalHistory": [
+  "verificationQueue": [
     {
-      "date": "2026-09-27",
-      "events": []
+      "productName": "Kayfun Lite Style RTA Rebuildable Tank Atomizer",
+      "brand": "",
+      "category": "RTA",
+      "url": "https://vapormods.com/kayfun-lite/",
+      "reason": "undatedPublicAnnouncement",
+      "observedAt": "2026-11-29T13:08:20.599Z",
+      "segment": null,
+      "typology": null,
+      "familyKey": "RTA|CLONE|kayfun lite",
+      "signalKind": "undated-identifiable-product",
+      "confidenceTier": "watch",
+      "firstObservedAt": "2026-11-29T13:08:20.599Z",
+      "lastObservedAt": "2026-11-29T13:08:20.599Z",
+      "sources": [
+        "https://vapormods.com/kayfun-lite/"
+      ],
+      "productSpecificSource": true
     },
+    {
+      "productName": "Kayfun Mini V3 Style RTA Rebuildable Tank Atomizer",
+      "brand": "",
+      "category": "RTA",
+      "url": "https://www.3fvape.com/new-arrivals/69050-sxk-kayfun-x-mini-style-mtl-rta-rebuildable-tank-atomizer-silver-32ml-23mm-diameter.html",
+      "reason": "undatedPublicAnnouncement",
+      "observedAt": "2026-11-29T13:08:20.599Z",
+      "segment": null,
+      "typology": null,
+      "familyKey": "RTA|CLONE|kayfun mini v3",
+      "signalKind": "undated-identifiable-product",
+      "confidenceTier": "watch",
+      "firstObservedAt": "2026-11-29T13:08:20.599Z",
+      "lastObservedAt": "2026-11-29T13:08:20.599Z",
+      "sources": [
+        "https://www.3fvape.com/new-arrivals/69050-sxk-kayfun-x-mini-style-mtl-rta-rebuildable-tank-atomizer-silver-32ml-23mm-diameter.html"
+      ],
+      "productSpecificSource": true
+    },
+    {
+      "productName": "Kayfun X Mini Style MTL RTA Rebuildable Tank Atomizer",
+      "brand": "",
+      "category": "RTA",
+      "url": "https://www.3fvape.com/new-arrivals/69050-sxk-kayfun-x-mini-style-mtl-rta-rebuildable-tank-atomizer-silver-32ml-23mm-diameter.html",
+      "reason": "undatedPublicAnnouncement",
+      "observedAt": "2026-11-29T13:08:20.599Z",
+      "segment": null,
+      "typology": null,
+      "familyKey": "RTA|CLONE|kayfun x mini",
+      "signalKind": "undated-identifiable-product",
+      "confidenceTier": "watch",
+      "firstObservedAt": "2026-11-29T13:08:20.599Z",
+      "lastObservedAt": "2026-11-29T13:08:20.599Z",
+      "sources": [
+        "https://www.3fvape.com/new-arrivals/69050-sxk-kayfun-x-mini-style-mtl-rta-rebuildable-tank-atomizer-silver-32ml-23mm-diameter.html"
+      ],
+      "productSpecificSource": true
+    }
+  ],
+  "internalHistory": [
     {
       "date": "2026-09-29",
       "events": []
@@ -438,9 +492,13 @@
     {
       "date": "2026-11-28",
       "events": []
+    },
+    {
+      "date": "2026-11-29",
+      "events": []
     }
   ],
   "hypeWindowDays": 30,
-  "snapshotReferenceAt": "2026-11-28T04:00:00.000Z",
+  "snapshotReferenceAt": "2026-11-29T04:00:00.000Z",
   "dailyWindowTimezone": "Europe/Bucharest"
 }
