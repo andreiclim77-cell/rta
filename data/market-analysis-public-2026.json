@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "scopeYear": 2026,
   "analysisStart": "2026-01-01",
-  "updatedAt": "2026-11-30T16:43:20.922Z",
+  "updatedAt": "2026-12-01T22:43:33.345Z",
   "refreshTarget": "06:00 Europe/Bucharest",
   "methodology": {
     "observedPopularity": "Aggregated reciprocal-rank evidence from public retailer bestseller and popularity lists, deduplicated by operator, date, category and canonical product or brand. It is not exact period or national unit sales.",
@@ -12,7 +12,7 @@
   "truth": {
     "requestedStart": "2026-01-01",
     "evidenceFirstObservedAt": "2026-08-29",
-    "evidenceEndObservedAt": "2026-11-30",
+    "evidenceEndObservedAt": "2026-12-01",
     "exactPeriodUnitsAvailable": false,
     "nationalMarketShareAvailable": false,
     "availabilityExcluded": true,
@@ -26,7 +26,7 @@
     "configuredStores": 22,
     "rankingStores": 19,
     "snapshots": 94,
-    "demandProducts": 1150,
+    "demandProducts": 1154,
     "youtubeModels": 85
   },
   "observedPopularity": [
@@ -2489,15 +2489,145 @@
   ],
   "buyingIdeas": [
     {
+      "category": "POD",
+      "brands": [
+        {
+          "name": "Aspire",
+          "trackedProducts": 7,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 137.13
+        },
+        {
+          "name": "Geekvape",
+          "trackedProducts": 11,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 124.22
+        },
+        {
+          "name": "OXVA",
+          "trackedProducts": 1,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 28.77
+        },
+        {
+          "name": "Vaporesso",
+          "trackedProducts": 1,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 28.77
+        }
+      ],
+      "products": [
+        {
+          "name": "Aspire Pixo Max",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 140,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 59.39
+        },
+        {
+          "name": "ELFA PRO",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 110,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 56.51
+        },
+        {
+          "name": "Geekvape Sonder Q2",
+          "brand": "Geekvape",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 70,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 51.15
+        },
+        {
+          "name": "Aspire PIXO Aura 2",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 30,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 41.21
+        },
+        {
+          "name": "Aspire Vilter 2",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 20,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 36.53
+        },
+        {
+          "name": "Aspire Vilter Max",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 20,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 36.53
+        },
+        {
+          "name": "Geekvape Soul 2",
+          "brand": "Geekvape",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 20,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 36.53
+        },
+        {
+          "name": "Geekvape Wenax Q Ultra",
+          "brand": "Geekvape",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 20,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 36.53
+        },
+        {
+          "name": "Aspire Cyber G Slim DTE",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Aspire Finixx",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        }
+      ]
+    },
+    {
       "category": "RTA",
       "brands": [
         {
           "name": "Ambition Mods",
-          "trackedProducts": 5,
+          "trackedProducts": 8,
           "signalKinds": [
+            "google-monthly-searches",
             "public-review-views"
           ],
-          "interestScore": 267.77
+          "interestScore": 267.79
         },
         {
           "name": "Ennequadro Mods",
@@ -2513,23 +2643,25 @@
           "signalKinds": [
             "public-review-views"
           ],
-          "interestScore": 240.24
+          "interestScore": 240.27
         },
         {
           "name": "Hellvape",
-          "trackedProducts": 2,
+          "trackedProducts": 5,
           "signalKinds": [
+            "google-monthly-searches",
             "public-review-views"
           ],
-          "interestScore": 193.69
+          "interestScore": 222.46
         },
         {
           "name": "Cthulhu",
-          "trackedProducts": 2,
+          "trackedProducts": 3,
           "signalKinds": [
+            "google-monthly-searches",
             "public-review-views"
           ],
-          "interestScore": 187.01
+          "interestScore": 215.78
         },
         {
           "name": "BP Mods",
@@ -2564,12 +2696,13 @@
           "interestScore": 118.79
         },
         {
-          "name": "Auguse",
-          "trackedProducts": 1,
+          "name": "Geekvape",
+          "trackedProducts": 2,
           "signalKinds": [
+            "google-monthly-searches",
             "public-review-views"
           ],
-          "interestScore": 96.36
+          "interestScore": 117.87
         }
       ],
       "products": [
@@ -2637,15 +2770,6 @@
           "interestScore": 95.57
         },
         {
-          "name": "Dvarw MTL CL 22",
-          "brand": "",
-          "metricKind": "public-review-views",
-          "metricValue": 18267,
-          "reviewCount": 3,
-          "recent30dReviews": 1,
-          "interestScore": 95.5
-        },
-        {
           "name": "Innokin Ares / Ares 2 / Ares Finale",
           "brand": "Innokin",
           "metricKind": "public-review-views",
@@ -2662,6 +2786,15 @@
           "reviewCount": 4,
           "recent30dReviews": 0,
           "interestScore": 95.16
+        },
+        {
+          "name": "Ambition Mods Purity Plus MTL RTA",
+          "brand": "Ambition Mods",
+          "metricKind": "public-review-views",
+          "metricValue": 146340,
+          "reviewCount": 3,
+          "recent30dReviews": 0,
+          "interestScore": 95.15
         }
       ]
     },
@@ -2669,23 +2802,415 @@
       "category": "mod",
       "brands": [
         {
+          "name": "Aspire",
+          "trackedProducts": 6,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 142.52
+        },
+        {
+          "name": "Geekvape",
+          "trackedProducts": 4,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 124.11
+        },
+        {
           "name": "Ambition Mods",
           "trackedProducts": 1,
           "signalKinds": [
-            "community-mentions"
+            "google-monthly-searches"
           ],
-          "interestScore": 3.47
+          "interestScore": 32.24
+        },
+        {
+          "name": "BP Mods",
+          "trackedProducts": 1,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 28.77
+        },
+        {
+          "name": "Cthulhu",
+          "trackedProducts": 1,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 28.77
+        },
+        {
+          "name": "DotMod",
+          "trackedProducts": 1,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 28.77
+        },
+        {
+          "name": "Dovpo",
+          "trackedProducts": 1,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 28.77
+        },
+        {
+          "name": "MechVape",
+          "trackedProducts": 1,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 28.77
         }
       ],
       "products": [
         {
-          "name": "Ambition Mods Converter",
-          "brand": "Ambition Mods",
-          "metricKind": "community-mentions",
-          "metricValue": 1,
+          "name": "Aspire Zelos 3",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 90,
           "reviewCount": 0,
           "recent30dReviews": 0,
-          "interestScore": 3.47
+          "interestScore": 54.13
+        },
+        {
+          "name": "Geekvape Aegis Legend 5",
+          "brand": "Geekvape",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 90,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 54.13
+        },
+        {
+          "name": "Aspire Zelos X80",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 50,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 47.18
+        },
+        {
+          "name": "Aspire Zelos X",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 30,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 41.21
+        },
+        {
+          "name": "Geekvape Aegis Legend 2",
+          "brand": "Geekvape",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 30,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 41.21
+        },
+        {
+          "name": "Aspire Boxxer",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 20,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 36.53
+        },
+        {
+          "name": "Ambition Mods Converter",
+          "brand": "Ambition Mods",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 32.24
+        },
+        {
+          "name": "Ascent Lite Vaperz Cloud",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Aspire Huracan LX",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Aspire MIXX, Tuxedo",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        }
+      ]
+    },
+    {
+      "category": "RBA/bridge",
+      "brands": [
+        {
+          "name": "DotMod",
+          "trackedProducts": 1,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 28.77
+        }
+      ],
+      "products": [
+        {
+          "name": "Baze",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 210,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 64.22
+        },
+        {
+          "name": "DotMod DotPod Max",
+          "brand": "DotMod",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        }
+      ]
+    },
+    {
+      "category": "RDA/RDTA",
+      "brands": [
+        {
+          "name": "Hellvape",
+          "trackedProducts": 3,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 86.32
+        }
+      ],
+      "products": [
+        {
+          "name": "Atomizoare Servisabile",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 30,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 41.21
+        },
+        {
+          "name": "Hellvape Dead Rabbit 3",
+          "brand": "Hellvape",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Hellvape Dead Rabbit 4",
+          "brand": "Hellvape",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Hellvape Drop Dead",
+          "brand": "Hellvape",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        }
+      ]
+    },
+    {
+      "category": "componente RTA",
+      "brands": [
+        {
+          "name": "JAC Vapour",
+          "trackedProducts": 1,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 28.77
+        }
+      ],
+      "products": [
+        {
+          "name": "JAC Vapour VIM",
+          "brand": "JAC Vapour",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        }
+      ]
+    },
+    {
+      "category": "accesoriu RTA/mod",
+      "brands": [
+        {
+          "name": "Aspire",
+          "trackedProducts": 2,
+          "signalKinds": [
+            "google-monthly-searches"
+          ],
+          "interestScore": 57.55
+        }
+      ],
+      "products": [
+        {
+          "name": "Aspire CE5 BVC",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Aspire Drip Tip Vilter",
+          "brand": "Aspire",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Cartus Vuse",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Drip Tip Kiwi",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        }
+      ]
+    },
+    {
+      "category": "sarma",
+      "brands": [],
+      "products": [
+        {
+          "name": "Kanthal",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 50,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 47.18
+        },
+        {
+          "name": "KANTHAL A1",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 20,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 36.53
+        }
+      ]
+    },
+    {
+      "category": "bumbac/wick",
+      "brands": [],
+      "products": [
+        {
+          "name": "Bumbac Organic",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 390,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 71.62
+        },
+        {
+          "name": "Bumbac Organic Japonez",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Cloud 9 Cotton",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        },
+        {
+          "name": "Fiber N’ Cotton",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
+        }
+      ]
+    },
+    {
+      "category": "acumulator",
+      "brands": [],
+      "products": [
+        {
+          "name": "Acumulator SAMSUNG -30T",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 90,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 54.13
+        }
+      ]
+    },
+    {
+      "category": "incarcator",
+      "brands": [],
+      "products": [
+        {
+          "name": "Incarcator XTAR VC4",
+          "brand": "",
+          "metricKind": "google-monthly-searches",
+          "metricValue": 10,
+          "reviewCount": 0,
+          "recent30dReviews": 0,
+          "interestScore": 28.77
         }
       ]
     }
