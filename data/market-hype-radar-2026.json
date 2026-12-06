@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
   "scopeYear": 2026,
-  "generatedAt": "2026-12-05T13:07:37.566Z",
+  "generatedAt": "2026-12-06T13:04:52.527Z",
   "lookbackHours": 720,
   "cacheMaxHours": 24,
   "pendingRefresh": false,
@@ -55,9 +55,9 @@
     },
     "redditAuthorized": false,
     "redditMode": "credentials-or-approval-missing",
-    "rawDocuments": 1164,
-    "relevantDocuments": 1,
-    "qualifiedPrelaunchSignals": 0,
+    "rawDocuments": 1098,
+    "relevantDocuments": 3,
+    "qualifiedPrelaunchSignals": 1,
     "undatedPrelaunchCandidates": 0,
     "verificationQueue": 3,
     "trendSignals7d": 0,
@@ -71,22 +71,22 @@
       "manufacturer-social-public": {
         "queries": 220,
         "working": 220,
-        "documents": 2137
+        "documents": 2124
       },
       "creator-prelaunch": {
         "queries": 44,
         "working": 44,
-        "documents": 416
+        "documents": 401
       },
       "manufacturer-community": {
         "queries": 44,
         "working": 44,
-        "documents": 410
+        "documents": 434
       },
       "vaping-forum-prelaunch": {
         "queries": 51,
         "working": 51,
-        "documents": 462
+        "documents": 510
       },
       "independent-vape-news": {
         "queries": 16,
@@ -96,29 +96,29 @@
       "reddit-prelaunch": {
         "queries": 3,
         "working": 3,
-        "documents": 27
+        "documents": 30
       }
     },
     "verifiedDateSignals": 0,
-    "indexDateSignals": 0,
+    "indexDateSignals": 1,
     "deepQueriesRun": 115,
     "deepQueriesWorking": 115,
-    "deepCandidateDocuments": 574,
+    "deepCandidateDocuments": 551,
     "deepWarningsAdded": 1,
     "deepScan": true,
     "deepStrictHostValidated": true,
-    "deepWrongHostRejected": 7,
+    "deepWrongHostRejected": 15,
     "wideQueriesRun": 181,
     "wideQueriesWorking": 181,
-    "wideCandidateDocuments": 791,
-    "wideSignalsAccepted": 56,
-    "wideUpcomingSignals": 4,
-    "wideReleasedSignals": 52,
-    "wideRememberedUpcomingSignals": 4,
-    "wideRememberedReleasedSignals": 53,
-    "wideDiscoveryOnlySignals": 42,
-    "wideDecisionEligibleSignals": 14,
-    "wideCloneSignals": 1,
+    "wideCandidateDocuments": 720,
+    "wideSignalsAccepted": 44,
+    "wideUpcomingSignals": 7,
+    "wideReleasedSignals": 37,
+    "wideRememberedUpcomingSignals": 7,
+    "wideRememberedReleasedSignals": 38,
+    "wideDiscoveryOnlySignals": 33,
+    "wideDecisionEligibleSignals": 11,
+    "wideCloneSignals": 0,
     "wideScan": true,
     "scope": "GLOBAL",
     "finalRelevantProductsBefore": 0,
@@ -126,16 +126,16 @@
     "productQueriesWorking": 231,
     "productCandidates": 0,
     "undatedProductCandidates": 3,
-    "directVendorPages": 35,
-    "directVendorProductLinks": 181,
-    "directVendorProductPagesFetched": 180,
+    "directVendorPages": 32,
+    "directVendorProductLinks": 176,
+    "directVendorProductPagesFetched": 175,
     "directVendorPhraseHits": 163,
     "directVendorEvents": 0,
     "targetedVendorQueries": 90,
     "targetedVendorQueriesWorking": 90,
-    "targetedVendorRawDocs": 905,
-    "targetedVendorPreCandidates": 19,
-    "targetedVendorResolvedPages": 9,
+    "targetedVendorRawDocs": 889,
+    "targetedVendorPreCandidates": 10,
+    "targetedVendorResolvedPages": 0,
     "targetedVendorEvents": 0,
     "explicitVendorDatePass": true,
     "explicitVendorEvents": 0,
@@ -196,7 +196,7 @@
     "vendorProfilesV2": [
       {
         "id": "3fvape",
-        "catalogFetched": 24,
+        "catalogFetched": 23,
         "productLinks": 195,
         "productPages": 193,
         "events": 1,
@@ -248,12 +248,12 @@
       }
     ],
     "vendorEventsV2": 1,
-    "finalConcreteProducts": 29,
+    "finalConcreteProducts": 28,
     "finalBeforeProducts": 1,
-    "finalAfterProducts": 28,
-    "upstreamProductEvents": 9,
+    "finalAfterProducts": 27,
+    "upstreamProductEvents": 7,
     "finalDatedEvents": 17,
-    "finalPublicSignals": 12,
+    "finalPublicSignals": 11,
     "finalUndatedCandidates": 3
   },
   "categories": {
@@ -266,7 +266,7 @@
         "typology": "MTL single",
         "mentions30d": 1,
         "sourceTypeCount": 1,
-        "newestSignalHours": 332,
+        "newestSignalHours": 308,
         "maturityStage": "BATCH",
         "maturityLabel": "batch viitor",
         "confidence": 71,
@@ -376,10 +376,6 @@
     }
   ],
   "internalHistory": [
-    {
-      "date": "2026-10-04",
-      "events": []
-    },
     {
       "date": "2026-10-05",
       "events": []
@@ -499,9 +495,24 @@
     {
       "date": "2026-12-05",
       "events": []
+    },
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "kind": "pre",
+          "eventId": "b845c168b9d3eaf5f79b",
+          "category": "RTA",
+          "typology": "RDL single",
+          "mentions": 1,
+          "engagement": 0,
+          "sourceTypeCount": 1,
+          "decision": "WATCH"
+        }
+      ]
     }
   ],
   "hypeWindowDays": 30,
-  "snapshotReferenceAt": "2026-12-05T04:00:00.000Z",
+  "snapshotReferenceAt": "2026-12-06T04:00:00.000Z",
   "dailyWindowTimezone": "Europe/Bucharest"
 }
