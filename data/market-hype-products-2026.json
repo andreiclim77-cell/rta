@@ -3,7 +3,7 @@
   "scopeYear": 2026,
   "scope": "GLOBAL RTA + clone RTA",
   "windowDays": 30,
-  "generatedAt": "2026-12-08T20:21:48.295Z",
+  "generatedAt": "2026-12-08T20:37:52.352Z",
   "pendingRefresh": false,
   "truth": {
     "productLevelOnly": true,
@@ -110,31 +110,31 @@
   "scan": {
     "queries": 90,
     "working": 90,
-    "rawDocs": 885,
-    "preCandidates": 10,
+    "rawDocs": 893,
+    "preCandidates": 9,
     "resolvedVendorPages": 0,
-    "pagesFetched": 10,
+    "pagesFetched": 7,
     "events": 0,
     "samplePre": [
       {
-        "url": "https://www.iriderta.org/",
-        "title": "Dayton RTA"
+        "url": "https://fares.nita.illinois.gov/",
+        "title": "Regional Transportation Authority"
       },
       {
-        "url": "https://www.iriderta.org/ride/ridetime/bus-routes-schedules",
-        "title": "Bus Routes & Schedules - Dayton RTA"
-      },
-      {
-        "url": "https://app.rtafleet.com/",
-        "title": "RTA Fleet - fmis-web"
+        "url": "https://www.chicago.gov/city/en/depts/mopd/supp_info/CTA_RTA_Customer_Service_Center_Information.html",
+        "title": "CTA/ RTA Customer Service Center Information - City of Chicago"
       },
       {
         "url": "https://rta.com/",
         "title": "Luxury Streetwear Clothing & Denim Jeans | RTA Brand"
       },
       {
-        "url": "https://www.riderta.com/",
-        "title": "Homepage | RideRTA"
+        "url": "https://www.transitchicago.com/planatrip/",
+        "title": "Plan a trip / Get transit directions - CTA"
+      },
+      {
+        "url": "https://www.rta.ae/wps/portal/rta/ae/home/",
+        "title": "Roads & Transport Authority - Home"
       }
     ],
     "explicitQueries": 48,
@@ -160,16 +160,16 @@
     "searchIndexEtaSample": [],
     "newArrivalCatalogPages": 16,
     "newArrivalRtaLinks": 88,
-    "newArrivalProductPages": 83,
+    "newArrivalProductPages": 87,
     "newArrivalPhraseHits": 0,
     "newArrivalEvents": 0,
     "profiles": [
       {
         "id": "3fvape",
         "catalogPages": 44,
-        "catalogFetched": 21,
-        "productLinks": 163,
-        "productPages": 160,
+        "catalogFetched": 24,
+        "productLinks": 199,
+        "productPages": 198,
         "events": 0,
         "samples": []
       },
@@ -210,15 +210,15 @@
         "samples": []
       }
     ],
-    "catalogPagesFetched": 49,
-    "productLinks": 456,
-    "productPagesFetched": 453,
+    "catalogPagesFetched": 52,
+    "productLinks": 492,
+    "productPagesFetched": 491,
     "profilesV2": [
       {
         "id": "3fvape",
-        "catalogFetched": 23,
-        "productLinks": 179,
-        "productPages": 178,
+        "catalogFetched": 24,
+        "productLinks": 203,
+        "productPages": 201,
         "events": 0,
         "titleFallbacks": 6,
         "samples": []
@@ -260,8 +260,8 @@
         "samples": []
       }
     ],
-    "productLinksV2": 473,
-    "productPagesV2": 472,
+    "productLinksV2": 497,
+    "productPagesV2": 495,
     "eventsV2": 0,
     "activeMakerRegistry": 100,
     "activeMakerOfficialRegistry": 44,
@@ -269,17 +269,17 @@
     "activeMakerCloneRegistry": 14,
     "activeMakerQueries": 778,
     "activeMakerQueriesWorking": 778,
-    "activeMakerSearchDocuments": 4375,
-    "activeMakerCandidatePages": 81,
-    "activeMakerConcreteProducts": 2,
+    "activeMakerSearchDocuments": 4208,
+    "activeMakerCandidatePages": 88,
+    "activeMakerConcreteProducts": 3,
     "activeMakerAcceptedSignals": 0,
     "activeMakerOfficialSignals": 0,
     "activeMakerEligibleSignals": 0,
     "activeMakerRejections": {
-      "fetchFailed": 19,
+      "fetchFailed": 20,
       "makerMismatch": 0,
-      "nonProductTitle": 79,
-      "noEventOrDate": 2,
+      "nonProductTitle": 85,
+      "noEventOrDate": 3,
       "ineligibleAfterSource": 0
     },
     "activeMakerRejectedSample": [
@@ -292,13 +292,32 @@
         "channel": "dated-discovery",
         "url": "https://www.wotofo.com/",
         "publishedAt": "2026-12-06T15:10:00.000Z",
-        "observedAt": "2026-12-08T15:19:05.729Z",
+        "observedAt": "2026-12-08T20:32:14.247Z",
         "productName": "Vape Mods, Tanks, Kits, RDA, RTA & RDTAs",
         "familyKey": "RTA|AUTHENTIC|wotofo|mods tanks kits rdtas",
-        "firstObservedAt": "2026-12-08T15:19:05.729Z",
-        "lastObservedAt": "2026-12-08T15:19:05.729Z",
+        "firstObservedAt": "2026-12-08T20:32:14.247Z",
+        "lastObservedAt": "2026-12-08T20:32:14.247Z",
         "sources": [
           "https://www.wotofo.com/"
+        ],
+        "status": "NEEDS_DATE_OR_ETA"
+      },
+      {
+        "maker": "dotMod",
+        "product": "dotmod Vaping - Box Mod, Atomizer, Vape Mod",
+        "category": "MODURI",
+        "typology": "single battery",
+        "reason": "undatedPublicAnnouncement",
+        "channel": "dated-discovery",
+        "url": "https://dotmod.com/",
+        "publishedAt": "2026-12-08T16:27:00.000Z",
+        "observedAt": "2026-12-08T20:32:14.247Z",
+        "productName": "dotmod Vaping - Box Mod, Atomizer, Vape Mod",
+        "familyKey": "MODURI|AUTHENTIC|dotmod|vaping",
+        "firstObservedAt": "2026-12-08T20:32:14.247Z",
+        "lastObservedAt": "2026-12-08T20:32:14.247Z",
+        "sources": [
+          "https://dotmod.com/"
         ],
         "status": "NEEDS_DATE_OR_ETA"
       },
@@ -311,11 +330,11 @@
         "channel": "dated-discovery",
         "url": "https://www.eleafworld.com/",
         "publishedAt": "2026-12-07T20:39:00.000Z",
-        "observedAt": "2026-12-08T15:19:05.729Z",
+        "observedAt": "2026-12-08T20:32:14.247Z",
         "productName": "Best Ecig Store, Box Mod Manufacturer",
         "familyKey": "MODURI|AUTHENTIC|eleaf|best ecig store manufacturer",
-        "firstObservedAt": "2026-12-08T15:19:05.729Z",
-        "lastObservedAt": "2026-12-08T15:19:05.729Z",
+        "firstObservedAt": "2026-12-08T20:32:14.247Z",
+        "lastObservedAt": "2026-12-08T20:32:14.247Z",
         "sources": [
           "https://www.eleafworld.com/"
         ],
@@ -531,7 +550,7 @@
             "resolvedUrl": "https://www.3fvape.com/57-preorder"
           },
           {
-            "page": 3,
+            "page": 2,
             "fetched": true,
             "links": 0,
             "newLinks": 0,
@@ -579,7 +598,7 @@
         "minBaseline": 10,
         "cap": 24,
         "pagesProbed": 24,
-        "pagesFetched": 23,
+        "pagesFetched": 24,
         "pagesWithLinks": 19,
         "pagesWithNewLinks": 9,
         "highestPageWithNewLinks": 11,
@@ -626,6 +645,13 @@
             "links": 0,
             "newLinks": 0,
             "resolvedUrl": "https://www.3fvape.com/148-rekavape?p=6"
+          },
+          {
+            "page": 7,
+            "fetched": true,
+            "links": 0,
+            "newLinks": 0,
+            "resolvedUrl": "https://www.3fvape.com/148-rekavape?p=7"
           },
           {
             "page": 8,
@@ -930,37 +956,37 @@
         ]
       }
     ],
-    "currentVendorCatalogPages": 79,
+    "currentVendorCatalogPages": 80,
     "currentVendorRtaLinks": 179,
-    "currentVendorProductPages": 177,
+    "currentVendorProductPages": 179,
     "currentVendorPhraseHits": 0,
     "currentVendorPhraseSample": [],
     "currentVendorEvents": 0,
-    "upstreamEvidenceEvents": 81,
+    "upstreamEvidenceEvents": 58,
     "upstreamEventsAccepted": 8,
-    "upstreamRejectedTitle": 84,
+    "upstreamRejectedTitle": 53,
     "upstreamRejectedOld": 0,
     "upstreamRejectedAfterSource": 0,
     "upstreamRejectedAfterCorroboration": 0,
     "finalCategoryRejected": 7,
     "finalCategoryRejectedSample": [
       "VAPORESSO » Premium Vape Brand Manufacture",
-      "All Product To Get The Best Vape Kits",
       "vaporesso| By YIGUO SEO Perf.Opt v1.0",
+      "All Product To Get The Best Vape Kits",
       "VOOPOO VAPE - World's First 3-in-1 Pod & Innovative Vape Devices",
       "GeekVape Store, USA& UK Vape - best online vape store near me",
-      "Geekvape Vape Kits",
+      "Best Selling Vape 2026-GeekVape",
       "Wotofo nexPOD, the Pod-Based Disposables! Electronic Cigarette"
     ],
     "recentReleaseObserver": {
       "reference": "2026-12-08T04:00:00.000Z",
       "profiles": 4,
-      "indexWorking": 2,
-      "links": 47,
-      "pagesFetched": 21,
+      "indexWorking": 1,
+      "links": 0,
+      "pagesFetched": 0,
       "candidates": 0,
       "eventsAppended": 0,
-      "rejectedDate": 21,
+      "rejectedDate": 0,
       "rejectedReleaseTerm": 0,
       "rejectedTitle": 0
     },
@@ -974,15 +1000,15 @@
       "sourcesWithPartialCatalog": 0,
       "sourcesUsingFallback": 6,
       "productsFetched": 7919,
-      "productsClassified": 2253,
+      "productsClassified": 2240,
       "preservedItemsFromFailedSources": 50,
       "preservedEventsFromFailedSources": 0,
-      "recentEvents": 33,
+      "recentEvents": 32,
       "relistedExcluded": 8,
       "rtaModAdded": 15,
-      "podsAdded": 18,
+      "podsAdded": 17,
       "sourceMix": {
-        "official": 1177,
+        "official": 1164,
         "original-retailer": 700,
         "clone": 399
       },
@@ -997,7 +1023,7 @@
         "RTA": 0,
         "MODURI": 14,
         "ACCESORII": 1,
-        "POD": 18
+        "POD": 17
       }
     },
     "datedNews": {
@@ -1013,8 +1039,8 @@
       "podsAdded": 31
     },
     "preorderCatalogsRequested": 52,
-    "preorderPagesFetched": 34,
-    "preorderRtaLinks": 160,
+    "preorderPagesFetched": 33,
+    "preorderRtaLinks": 163,
     "preorderContextEvents": 0,
     "preorderPageFallbackEvents": 0,
     "preorderRecoveredSample": [],
@@ -1035,17 +1061,17 @@
       "podsAdded": 0
     },
     "productBackfill": {
-      "candidates": 212,
-      "queries": 424,
-      "queriesWorking": 424,
-      "indexedMatches": 70,
-      "pagesFetched": 50,
-      "pagesMatched": 50,
+      "candidates": 211,
+      "queries": 422,
+      "queriesWorking": 422,
+      "indexedMatches": 62,
+      "pagesFetched": 47,
+      "pagesMatched": 47,
       "datedEvents": 0,
       "groupedEvents": 0,
       "rtaModAdded": 0,
       "podsAdded": 0,
-      "undated": 50
+      "undated": 47
     },
     "categoryCoverage": {
       "RTA": {
@@ -1082,10 +1108,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-12-04T07:00:54.000Z",
       "stageEvidenceAt": "2026-12-04T07:00:54.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:24:55.448Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:36:19.245Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-12-08T15:24:55.448Z",
-      "lastSeenAt": "2026-12-08T15:24:55.448Z",
+      "firstSeenAt": "2026-12-08T20:36:19.245Z",
+      "lastSeenAt": "2026-12-08T20:36:19.245Z",
       "ageHours": 93,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -1105,7 +1131,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "google-news-rss-pubdate",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-12-08T15:24:55.448Z"
+          "observedAt": "2026-12-08T20:36:19.245Z"
         }
       ],
       "id": "9746d764b0017055592b",
@@ -1133,29 +1159,29 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-12-01T05:21:48.000Z",
       "stageEvidenceAt": "2026-12-01T05:21:48.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:33:46.219Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "firstSeenAt": "2026-12-08T20:33:46.219Z",
+      "lastSeenAt": "2026-12-08T20:33:46.219Z",
       "ageHours": 166.6,
       "sourceCount": 5,
       "eligibleSources": 1,
       "sources": [
         {
           "host": "store.vaporesso.com",
-          "url": "https://store.vaporesso.com/products/armour-s-mod-s",
-          "title": "ARMOUR S Mod (S)",
+          "url": "https://store.vaporesso.com/products/armour-s-mod-cbr",
+          "title": "ARMOUR S Mod (CBR)",
           "sourceType": "manufacturer-official-store",
           "collector": "direct-catalog",
           "decisionEligible": true,
           "discoveryOnly": false,
           "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-12-01T05:21:50.000Z",
+          "eventDate": "2026-12-01T05:21:48.000Z",
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
-          "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-Silver_1_b612f560-b89b-4d83-9916-47267fdb9407.png?v=1796102441",
+          "observedAt": "2026-12-08T20:33:46.219Z",
+          "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-CamoBrown_1c0f3f0b-1106-4000-bfd2-18cf66823a85.png?v=1796102434",
           "price": 36.9,
           "currency": null,
           "available": false
@@ -1174,44 +1200,6 @@
         },
         {
           "host": "store.vaporesso.com",
-          "url": "https://store.vaporesso.com/products/armour-s-mod-gr",
-          "title": "ARMOUR S Mod (GR)",
-          "sourceType": "manufacturer-official-store",
-          "collector": "direct-catalog",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-12-01T05:21:49.000Z",
-          "dateConfidence": "catalog-published-at",
-          "dateQuality": "shopify-published-at",
-          "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
-          "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-Green_1_33dc286b-5bcd-45a0-ac19-f1cf3b14d420.png?v=1796102439",
-          "price": 36.9,
-          "currency": null,
-          "available": false
-        },
-        {
-          "host": "store.vaporesso.com",
-          "url": "https://store.vaporesso.com/products/armour-s-mod-cbr",
-          "title": "ARMOUR S Mod (CBR)",
-          "sourceType": "manufacturer-official-store",
-          "collector": "direct-catalog",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-12-01T05:21:48.000Z",
-          "dateConfidence": "catalog-published-at",
-          "dateQuality": "shopify-published-at",
-          "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
-          "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-CamoBrown_1c0f3f0b-1106-4000-bfd2-18cf66823a85.png?v=1796102434",
-          "price": 36.9,
-          "currency": null,
-          "available": false
-        },
-        {
-          "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/products/armour-s-mod-cbl",
           "title": "ARMOUR S Mod (CBL)",
           "sourceType": "manufacturer-official-store",
@@ -1223,21 +1211,73 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-CamoBlue_7f5355f7-449e-4adc-bd3c-749316672d6a.png?v=1796102434",
+          "price": 36.9,
+          "currency": null,
+          "available": false
+        },
+        {
+          "host": "store.vaporesso.com",
+          "url": "https://store.vaporesso.com/products/armour-s-mod-gr",
+          "title": "ARMOUR S Mod (GR)",
+          "sourceType": "manufacturer-official-store",
+          "collector": "direct-catalog",
+          "decisionEligible": true,
+          "discoveryOnly": false,
+          "evidenceScope": "catalog-publication-date",
+          "eventDate": "2026-12-01T05:21:49.000Z",
+          "dateConfidence": "catalog-published-at",
+          "dateQuality": "shopify-published-at",
+          "stage": "prima listare oficiala datata",
+          "observedAt": "2026-12-08T20:33:46.219Z",
+          "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-Green_1_33dc286b-5bcd-45a0-ac19-f1cf3b14d420.png?v=1796102439",
+          "price": 36.9,
+          "currency": null,
+          "available": false
+        },
+        {
+          "host": "store.vaporesso.com",
+          "url": "https://store.vaporesso.com/products/armour-s-mod-s",
+          "title": "ARMOUR S Mod (S)",
+          "sourceType": "manufacturer-official-store",
+          "collector": "direct-catalog",
+          "decisionEligible": true,
+          "discoveryOnly": false,
+          "evidenceScope": "catalog-publication-date",
+          "eventDate": "2026-12-01T05:21:50.000Z",
+          "dateConfidence": "catalog-published-at",
+          "dateQuality": "shopify-published-at",
+          "stage": "prima listare oficiala datata",
+          "observedAt": "2026-12-08T20:33:46.219Z",
+          "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-Silver_1_b612f560-b89b-4d83-9916-47267fdb9407.png?v=1796102441",
           "price": 36.9,
           "currency": null,
           "available": false
         }
       ],
       "id": "d6f11765cdbec799beb7",
-      "familyKey": "MODURI|AUTHENTIC|vaporesso|armour s",
-      "authenticityState": "AUTHENTIC",
+      "knownBeforeWindowAt": "2023-09-09T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://www.sourcemore.com/vaporesso-armour-s-mod.html",
+      "lifecycleEvidence": [
+        "after",
+        "RETAIL_PROMOTION"
+      ],
       "variants": [
         {
-          "productName": "Vaporesso ARMOUR S (S)",
+          "productName": "Vaporesso ARMOUR S (CBR)",
           "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/armour-s-mod-s"
+          "url": "https://store.vaporesso.com/products/armour-s-mod-cbr"
+        },
+        {
+          "productName": "Vaporesso Dated 2023 retailer listing",
+          "brand": "Vaporesso",
+          "url": "https://www.sourcemore.com/vaporesso-armour-s-mod.html"
+        },
+        {
+          "productName": "Vaporesso ARMOUR S (CBL)",
+          "brand": "Vaporesso",
+          "url": "https://store.vaporesso.com/products/armour-s-mod-cbl"
         },
         {
           "productName": "Vaporesso ARMOUR S (GR)",
@@ -1245,23 +1285,14 @@
           "url": "https://store.vaporesso.com/products/armour-s-mod-gr"
         },
         {
-          "productName": "Vaporesso ARMOUR S (CBR)",
+          "productName": "Vaporesso ARMOUR S (S)",
           "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/armour-s-mod-cbr"
-        },
-        {
-          "productName": "Vaporesso ARMOUR S (CBL)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/armour-s-mod-cbl"
+          "url": "https://store.vaporesso.com/products/armour-s-mod-s"
         }
       ],
-      "variantCount": 4,
-      "knownBeforeWindowAt": "2023-09-09T00:00:00.000Z",
-      "knownBeforeWindowSource": "https://www.sourcemore.com/vaporesso-armour-s-mod.html",
-      "lifecycleEvidence": [
-        "after",
-        "RETAIL_PROMOTION"
-      ]
+      "variantCount": 5,
+      "familyKey": "MODURI|AUTHENTIC|vaporesso|armour s",
+      "authenticityState": "AUTHENTIC"
     },
     {
       "productName": "Signature Mods Clutch 21700 Limited Edition Mechanical Mod",
@@ -1276,10 +1307,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-29T22:58:16.000Z",
       "stageEvidenceAt": "2026-11-29T22:58:16.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:33:46.219Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "firstSeenAt": "2026-12-08T20:33:46.219Z",
+      "lastSeenAt": "2026-12-08T20:33:46.219Z",
       "ageHours": 197,
       "sourceCount": 2,
       "eligibleSources": 1,
@@ -1297,7 +1328,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/IMG_0928_8ad61b76-0c7b-4b90-b2a9-bd28a9360612.jpg?v=1607559385",
           "price": 130,
           "currency": null,
@@ -1317,6 +1348,8 @@
         }
       ],
       "id": "5fe2818b8296854147c2",
+      "knownBeforeWindowAt": "2020-01-23T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://forum.planetofthevapes.co.uk/threads/clutch-21700-mechanical-box-mod-by-signature-tips-x-mike-vapes-x-dovpo-tech.191629/",
       "familyKey": "MODURI|AUTHENTIC|signature tips|clutch",
       "authenticityState": "AUTHENTIC",
       "variants": [
@@ -1324,11 +1357,14 @@
           "productName": "Signature Tips Mods Clutch",
           "brand": "Signature Tips",
           "url": "https://www.signaturetips.com/products/signature-mods-clutch-21700-limited-edition-mechanical-mod"
+        },
+        {
+          "productName": "Signature Tips Dated 2020 product discussion",
+          "brand": "Signature Tips",
+          "url": "https://forum.planetofthevapes.co.uk/threads/clutch-21700-mechanical-box-mod-by-signature-tips-x-mike-vapes-x-dovpo-tech.191629/"
         }
       ],
-      "variantCount": 1,
-      "knownBeforeWindowAt": "2020-01-23T00:00:00.000Z",
-      "knownBeforeWindowSource": "https://forum.planetofthevapes.co.uk/threads/clutch-21700-mechanical-box-mod-by-signature-tips-x-mike-vapes-x-dovpo-tech.191629/"
+      "variantCount": 2
     },
     {
       "productName": "Signature Mods Clutch X18 Limited Edition Dual 18650 Mechanical Mod",
@@ -1343,10 +1379,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-29T22:58:15.000Z",
       "stageEvidenceAt": "2026-11-29T22:58:15.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:33:46.219Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "firstSeenAt": "2026-12-08T20:33:46.219Z",
+      "lastSeenAt": "2026-12-08T20:33:46.219Z",
       "ageHours": 197,
       "sourceCount": 2,
       "eligibleSources": 1,
@@ -1364,7 +1400,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/Signature-Mods-Clutch-x18-Limited-Edition-Red-Doors-1080px.jpg?v=1625529254",
           "price": 99.99,
           "currency": null,
@@ -1384,6 +1420,8 @@
         }
       ],
       "id": "e9b34f43f3c902f88434",
+      "knownBeforeWindowAt": "2023-04-05T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://forum.planetofthevapes.co.uk/threads/signature-mods-dovpo-clutch-x18.216651/",
       "familyKey": "MODURI|AUTHENTIC|signature tips|clutch x18",
       "authenticityState": "AUTHENTIC",
       "variants": [
@@ -1391,14 +1429,17 @@
           "productName": "Signature Tips Mods Clutch X18",
           "brand": "Signature Tips",
           "url": "https://www.signaturetips.com/products/signature-mods-clutch-x18-limited-edition-mechanical-mod"
+        },
+        {
+          "productName": "Signature Tips Dated 2023 product discussion",
+          "brand": "Signature Tips",
+          "url": "https://forum.planetofthevapes.co.uk/threads/signature-mods-dovpo-clutch-x18.216651/"
         }
       ],
-      "variantCount": 1,
-      "knownBeforeWindowAt": "2023-04-05T00:00:00.000Z",
-      "knownBeforeWindowSource": "https://forum.planetofthevapes.co.uk/threads/signature-mods-dovpo-clutch-x18.216651/"
+      "variantCount": 2
     },
     {
-      "productName": "Signature Mods SQ217 Camo & Splash Mechanical Squonk Mod",
+      "productName": "Signature Mods SQ217 Skull Edition Mechanical Squonk Mod",
       "brand": "Signature Tips",
       "category": "MODURI",
       "segment": null,
@@ -1410,30 +1451,30 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-29T20:40:57.000Z",
       "stageEvidenceAt": "2026-11-29T20:40:57.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:33:46.219Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "firstSeenAt": "2026-12-08T20:33:46.219Z",
+      "lastSeenAt": "2026-12-08T20:33:46.219Z",
       "ageHours": 199.3,
       "sourceCount": 5,
       "eligibleSources": 1,
       "sources": [
         {
           "host": "signaturetips.com",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq217-camo-splash-mechanical-squonk-mod",
-          "title": "Signature Mods SQ217 Camo & Splash Mechanical Squonk Mod",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq217-skull-edition-mechanical-squonk-mod",
+          "title": "Signature Mods SQ217 Skull Edition Mechanical Squonk Mod",
           "sourceType": "manufacturer-official-store",
           "collector": "direct-catalog",
           "decisionEligible": true,
           "discoveryOnly": false,
           "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-11-29T20:40:58.000Z",
+          "eventDate": "2026-11-29T20:40:57.000Z",
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
-          "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/SQ-217-Blue-Camo.JPG?v=1544237859",
-          "price": 235,
+          "observedAt": "2026-12-08T20:33:46.219Z",
+          "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/MG_0162.JPG?v=1544236307",
+          "price": 175,
           "currency": null,
           "available": false
         },
@@ -1451,20 +1492,20 @@
         },
         {
           "host": "signaturetips.com",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq217-skull-edition-mechanical-squonk-mod",
-          "title": "Signature Mods SQ217 Skull Edition Mechanical Squonk Mod",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq217-camo-splash-mechanical-squonk-mod",
+          "title": "Signature Mods SQ217 Camo & Splash Mechanical Squonk Mod",
           "sourceType": "manufacturer-official-store",
           "collector": "direct-catalog",
           "decisionEligible": true,
           "discoveryOnly": false,
           "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-11-29T20:40:57.000Z",
+          "eventDate": "2026-11-29T20:40:58.000Z",
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
-          "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/MG_0162.JPG?v=1544236307",
-          "price": 175,
+          "observedAt": "2026-12-08T20:33:46.219Z",
+          "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/SQ-217-Blue-Camo.JPG?v=1544237859",
+          "price": 235,
           "currency": null,
           "available": false
         },
@@ -1481,7 +1522,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/files/SQ217LEFULLBRUSHED-23.jpg?v=1726698342",
           "price": 175,
           "currency": null,
@@ -1500,7 +1541,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/b46cd9e44b7952ae94cee3c16a106034.jpg?v=1542727126",
           "price": 165,
           "currency": null,
@@ -1508,18 +1549,27 @@
         }
       ],
       "id": "833b74ef92302ff00cee",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|sq217",
-      "authenticityState": "AUTHENTIC",
+      "knownBeforeWindowAt": "2020-12-31T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://www.reddit.com/r/ecigclassifieds/comments/if8rx3/",
+      "lifecycleEvidence": [
+        "after",
+        "RETAIL_PROMOTION"
+      ],
       "variants": [
-        {
-          "productName": "Signature Tips Mods SQ217 Camo & Splash",
-          "brand": "Signature Tips",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq217-camo-splash-mechanical-squonk-mod"
-        },
         {
           "productName": "Signature Tips Mods SQ217 Skull Edition",
           "brand": "Signature Tips",
           "url": "https://www.signaturetips.com/products/signature-mods-sq217-skull-edition-mechanical-squonk-mod"
+        },
+        {
+          "productName": "Signature Tips Dated 2020 SQ217 listing; conservative year-end bound",
+          "brand": "Signature Tips",
+          "url": "https://www.reddit.com/r/ecigclassifieds/comments/if8rx3/"
+        },
+        {
+          "productName": "Signature Tips Mods SQ217 Camo & Splash",
+          "brand": "Signature Tips",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq217-camo-splash-mechanical-squonk-mod"
         },
         {
           "productName": "Signature Tips Mods SQ217",
@@ -1527,13 +1577,9 @@
           "url": "https://www.signaturetips.com/products/signature-mods-sq217-limited-edition-mechanical-squonk-mod-21700"
         }
       ],
-      "variantCount": 3,
-      "knownBeforeWindowAt": "2020-12-31T00:00:00.000Z",
-      "knownBeforeWindowSource": "https://www.reddit.com/r/ecigclassifieds/comments/if8rx3/",
-      "lifecycleEvidence": [
-        "after",
-        "RETAIL_PROMOTION"
-      ]
+      "variantCount": 4,
+      "familyKey": "MODURI|AUTHENTIC|signature tips|sq217",
+      "authenticityState": "AUTHENTIC"
     },
     {
       "productName": "Signature Mods SQ18650 Skull Edition Mechanical Squonk Mod",
@@ -1548,30 +1594,30 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-29T19:15:08.000Z",
       "stageEvidenceAt": "2026-11-29T19:15:08.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:33:46.219Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "firstSeenAt": "2026-12-08T20:33:46.219Z",
+      "lastSeenAt": "2026-12-08T20:33:46.219Z",
       "ageHours": 200.7,
       "sourceCount": 5,
       "eligibleSources": 1,
       "sources": [
         {
           "host": "signaturetips.com",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-camo-splash-edition-mechanical-squonk-mod",
-          "title": "Signature Mods SQ18650 Camo & Splash Edition Mechanical Squonk Mod",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-skull-edition-mechanical-squonk-mod",
+          "title": "Signature Mods SQ18650 Skull Edition Mechanical Squonk Mod",
           "sourceType": "manufacturer-official-store",
           "collector": "direct-catalog",
           "decisionEligible": true,
           "discoveryOnly": false,
           "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-11-29T19:15:10.000Z",
+          "eventDate": "2026-11-29T19:15:09.000Z",
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
-          "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/47e600fb12f979751c4410bbadbc20e5.jpg?v=1542726785",
-          "price": 220,
+          "observedAt": "2026-12-08T20:33:46.219Z",
+          "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/8f14d970ea84b55b75b605d464fc3fb3.jpg?v=1542726444",
+          "price": 160,
           "currency": null,
           "available": true
         },
@@ -1589,25 +1635,6 @@
         },
         {
           "host": "signaturetips.com",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-skull-edition-mechanical-squonk-mod",
-          "title": "Signature Mods SQ18650 Skull Edition Mechanical Squonk Mod",
-          "sourceType": "manufacturer-official-store",
-          "collector": "direct-catalog",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-11-29T19:15:09.000Z",
-          "dateConfidence": "catalog-published-at",
-          "dateQuality": "shopify-published-at",
-          "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
-          "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/8f14d970ea84b55b75b605d464fc3fb3.jpg?v=1542726444",
-          "price": 160,
-          "currency": null,
-          "available": true
-        },
-        {
-          "host": "signaturetips.com",
           "url": "https://www.signaturetips.com/products/signature-mods-sq18650-limited-edition-mechanical-squonk-mod",
           "title": "Signature Mods SQ18650 Limited Edition Mechanical Squonk Mod",
           "sourceType": "manufacturer-official-store",
@@ -1619,7 +1646,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/6f8c78d2a01b2cf437d56df0bdd89296.jpg?v=1548985044",
           "price": 170,
           "currency": null,
@@ -1638,40 +1665,64 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/1614ab02d823736da3716efff82bf1b9.jpg?v=1542725511",
           "price": 150,
+          "currency": null,
+          "available": true
+        },
+        {
+          "host": "signaturetips.com",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-camo-splash-edition-mechanical-squonk-mod",
+          "title": "Signature Mods SQ18650 Camo & Splash Edition Mechanical Squonk Mod",
+          "sourceType": "manufacturer-official-store",
+          "collector": "direct-catalog",
+          "decisionEligible": true,
+          "discoveryOnly": false,
+          "evidenceScope": "catalog-publication-date",
+          "eventDate": "2026-11-29T19:15:10.000Z",
+          "dateConfidence": "catalog-published-at",
+          "dateQuality": "shopify-published-at",
+          "stage": "prima listare oficiala datata",
+          "observedAt": "2026-12-08T20:33:46.219Z",
+          "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/47e600fb12f979751c4410bbadbc20e5.jpg?v=1542726785",
+          "price": 220,
           "currency": null,
           "available": true
         }
       ],
       "id": "266dfd371bfe0429e123",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|sq18650",
-      "authenticityState": "AUTHENTIC",
+      "knownBeforeWindowAt": "2021-12-31T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://www.signaturetips.com/collections/signature-tips/products/fu-limited-edition-sq-mechanical-squonk-mod",
+      "lifecycleEvidence": [
+        "after",
+        "RETAIL_PROMOTION"
+      ],
       "variants": [
-        {
-          "productName": "Signature Tips Mods SQ18650 Camo & Splash Edition",
-          "brand": "Signature Tips",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-camo-splash-edition-mechanical-squonk-mod"
-        },
         {
           "productName": "Signature Tips Mods SQ18650 Skull Edition",
           "brand": "Signature Tips",
           "url": "https://www.signaturetips.com/products/signature-mods-sq18650-skull-edition-mechanical-squonk-mod"
         },
         {
+          "productName": "Signature Tips Manufacturer page carries a 2021 date; conservative year-end bound",
+          "brand": "Signature Tips",
+          "url": "https://www.signaturetips.com/collections/signature-tips/products/fu-limited-edition-sq-mechanical-squonk-mod"
+        },
+        {
           "productName": "Signature Tips Mods SQ18650",
           "brand": "Signature Tips",
           "url": "https://www.signaturetips.com/products/signature-mods-sq18650-limited-edition-mechanical-squonk-mod"
+        },
+        {
+          "productName": "Signature Tips Mods SQ18650 Camo & Splash Edition",
+          "brand": "Signature Tips",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-camo-splash-edition-mechanical-squonk-mod"
         }
       ],
-      "variantCount": 3,
-      "knownBeforeWindowAt": "2021-12-31T00:00:00.000Z",
-      "knownBeforeWindowSource": "https://www.signaturetips.com/collections/signature-tips/products/fu-limited-edition-sq-mechanical-squonk-mod",
-      "lifecycleEvidence": [
-        "after",
-        "RETAIL_PROMOTION"
-      ]
+      "variantCount": 4,
+      "familyKey": "MODURI|AUTHENTIC|signature tips|sq18650",
+      "authenticityState": "AUTHENTIC"
     },
     {
       "productName": "YFTK Flash e-Vapor V4.5S+ Style RTA",
@@ -1686,10 +1737,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:37:38.027Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-08T15:26:10.872Z",
-      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "firstSeenAt": "2026-12-08T20:37:38.027Z",
+      "lastSeenAt": "2026-12-08T20:37:38.027Z",
       "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -1709,7 +1760,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-08T15:26:10.872Z"
+          "observedAt": "2026-12-08T20:37:38.027Z"
         }
       ],
       "id": "00454d60842f8f03bc1d",
@@ -1737,10 +1788,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:37:38.027Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-08T15:26:10.872Z",
-      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "firstSeenAt": "2026-12-08T20:37:38.027Z",
+      "lastSeenAt": "2026-12-08T20:37:38.027Z",
       "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -1760,7 +1811,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-08T15:26:10.872Z"
+          "observedAt": "2026-12-08T20:37:38.027Z"
         }
       ],
       "id": "20124a41ecd4e5271573",
@@ -1788,10 +1839,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:37:38.027Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-08T15:26:10.872Z",
-      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "firstSeenAt": "2026-12-08T20:37:38.027Z",
+      "lastSeenAt": "2026-12-08T20:37:38.027Z",
       "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -1811,7 +1862,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-08T15:26:10.872Z"
+          "observedAt": "2026-12-08T20:37:38.027Z"
         }
       ],
       "id": "a2dd06fa6f1781105b33",
@@ -1839,10 +1890,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:37:38.027Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-08T15:26:10.872Z",
-      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "firstSeenAt": "2026-12-08T20:37:38.027Z",
+      "lastSeenAt": "2026-12-08T20:37:38.027Z",
       "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -1862,7 +1913,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-08T15:26:10.872Z"
+          "observedAt": "2026-12-08T20:37:38.027Z"
         }
       ],
       "id": "2345d81f057680358b2d",
@@ -1890,10 +1941,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:37:38.027Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-08T15:26:10.872Z",
-      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "firstSeenAt": "2026-12-08T20:37:38.027Z",
+      "lastSeenAt": "2026-12-08T20:37:38.027Z",
       "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -1913,7 +1964,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-08T15:26:10.872Z"
+          "observedAt": "2026-12-08T20:37:38.027Z"
         }
       ],
       "id": "647bc5c39d965abed2e0",
@@ -1941,10 +1992,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-25T14:00:00.000Z",
       "stageEvidenceAt": "2026-11-25T14:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:24:55.769Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:36:19.437Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-12-08T15:24:55.769Z",
-      "lastSeenAt": "2026-12-08T15:24:55.769Z",
+      "firstSeenAt": "2026-12-08T20:36:19.437Z",
+      "lastSeenAt": "2026-12-08T20:36:19.437Z",
       "ageHours": 302,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -1964,7 +2015,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-12-08T15:24:55.769Z"
+          "observedAt": "2026-12-08T20:36:19.437Z"
         }
       ],
       "id": "9bc23388581f4b5bb279",
@@ -1992,10 +2043,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-16T10:16:45.000Z",
       "stageEvidenceAt": "2026-11-16T10:16:45.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:33:46.219Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "firstSeenAt": "2026-12-08T20:33:46.219Z",
+      "lastSeenAt": "2026-12-08T20:33:46.219Z",
       "ageHours": 521.7,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -2013,7 +2064,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0043/9189/5140/files/pro-tool-kit-thunder-cloud-x-vaperz-cloud.webp?v=1794497407",
           "price": 56.9,
           "currency": null,
@@ -2045,10 +2096,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-16T08:00:00.000Z",
       "stageEvidenceAt": "2026-11-16T08:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:24:55.424Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:36:19.230Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-12-08T15:24:55.424Z",
-      "lastSeenAt": "2026-12-08T15:24:55.920Z",
+      "firstSeenAt": "2026-12-08T20:36:19.230Z",
+      "lastSeenAt": "2026-12-08T20:36:19.527Z",
       "ageHours": 524,
       "sourceCount": 2,
       "eligibleSources": 2,
@@ -2068,7 +2119,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "google-news-rss-pubdate",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-12-08T15:24:55.424Z"
+          "observedAt": "2026-12-08T20:36:19.230Z"
         },
         {
           "host": "igeekphone.com",
@@ -2085,7 +2136,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-12-08T15:24:55.920Z"
+          "observedAt": "2026-12-08T20:36:19.527Z"
         }
       ],
       "id": "f821a2b8fe011fb002da",
@@ -2118,10 +2169,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-11T18:18:10.000Z",
       "stageEvidenceAt": "2026-11-11T18:18:10.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:33:46.219Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "firstSeenAt": "2026-12-08T20:33:46.219Z",
+      "lastSeenAt": "2026-12-08T20:33:46.219Z",
       "ageHours": 633.7,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -2139,7 +2190,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0043/9189/5140/files/IMG-20261111-WA0008.jpg?v=1794419365",
           "price": 32.9,
           "currency": null,
@@ -2171,10 +2222,10 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-11T18:16:56.000Z",
       "stageEvidenceAt": "2026-11-11T18:16:56.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
+      "firstPublicEvidenceAt": "2026-12-08T20:33:46.219Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "firstSeenAt": "2026-12-08T20:33:46.219Z",
+      "lastSeenAt": "2026-12-08T20:33:46.219Z",
       "ageHours": 633.7,
       "sourceCount": 1,
       "eligibleSources": 1,
@@ -2192,7 +2243,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
+          "observedAt": "2026-12-08T20:33:46.219Z",
           "image": "https://cdn.shopify.com/s/files/1/0043/9189/5140/files/ModinottoneconconfezioniSkill.png?v=1794420624",
           "price": 150,
           "currency": null,
