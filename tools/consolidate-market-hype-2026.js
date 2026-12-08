@@ -74,8 +74,8 @@ function applyPriorHistory(input){
 function applyRetailEvidenceGate(input){
   const row={...input};
   if(row.window!=='after'||row.confidenceTier==='public-signal'||row.dateConfidence!=='catalog-published-at')return row;
-  const sources=row.sources||[],official=sources.some(function(source){return/^manufacturer-official/.test(String(source.sourceType||''))}),clone=sources.some(function(source){return source.sourceType==='clone-retailer-direct'}),explicitRelease=sources.some(function(source){return source.decisionEligible!==false&&source.dateConfidence==='dated-public-evidence'&&/\b(?:launch|lansare|released|release|introducing|available now)\b/i.test(String(source.stage||'')+' '+String(source.title||''))}),retailHosts=unique(sources.filter(function(source){return/retailer-direct/.test(String(source.sourceType||''))&&!/promotion/.test(String(source.sourceType||''))}).map(function(source){return source.host}));
-  if(official||clone||explicitRelease||retailHosts.length>=2)return row;
+  const sources=row.sources||[],explicitRelease=sources.some(function(source){return source.decisionEligible!==false&&source.dateConfidence==='dated-public-evidence'&&/\b(?:launch|lansare|released|release|introducing|available now)\b/i.test(String(source.stage||'')+' '+String(source.title||''))}),retailHosts=unique(sources.filter(function(source){return/retailer-direct/.test(String(source.sourceType||''))&&!/promotion/.test(String(source.sourceType||''))}).map(function(source){return source.host}));
+  if(explicitRelease||retailHosts.length>=2)return row;
   row.confidenceTier='public-signal';
   row.signalKind='single-retailer-listing';
   row.stage='FIRST_RETAIL_SIGNAL';
@@ -143,6 +143,7 @@ function mergeRows(current,incoming){
 
 function validTarget(row,isPodFile){
   const name=String(row.productName||''),text=norm(name);
+  if((row.sources||[]).length&&(row.sources||[]).every(function(source){try{const path=new URL(source.url).pathname;return path.includes('/collections/')&&!path.includes('/products/')}catch(_){return false}}))return false;
   if(!name||/\b(?:e liquid|e juice|vape juice|flavou?r|nicotine pouch|shortfill|longfill|cartridge pack|replacement cartridge|empty pod|coil pack|bundle|multipack|multi pack|value pack|labor day|black friday|cyber monday|phone|tablet)\b/.test(text))return false;
   if(isPodFile)return row.category==='POD'&&Boolean(classifyPodProduct(name,row.brand||''));
   if(row.category==='RTA')return /\brta\b|rebuildable tank (?:atomizer|atomiser)/i.test(name)&&!/\brda\b|\brdta\b/i.test(name);

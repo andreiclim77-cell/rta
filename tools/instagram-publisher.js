@@ -989,7 +989,7 @@ async function verifyInstagramConnection() {
 
 async function waitForPublicJpeg(url) {
   let lastError;
-  for (let attempt = 0; attempt < 36; attempt += 1) {
+  for (let attempt = 0; attempt < 72; attempt += 1) {
     try {
       const response = await fetch(`${url}?v=${Date.now()}`, {
         redirect: 'follow',
@@ -1004,7 +1004,7 @@ async function waitForPublicJpeg(url) {
       return;
     } catch (error) {
       lastError = error;
-      if (attempt < 35) await new Promise(resolve => setTimeout(resolve, 5000));
+      if (attempt < 71) await new Promise(resolve => setTimeout(resolve, 5000));
     }
   }
   throw new Error(`Imaginea Instagram nu a devenit publica: ${lastError && lastError.message || 'eroare necunoscuta'}`);

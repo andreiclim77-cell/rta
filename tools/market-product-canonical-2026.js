@@ -33,7 +33,15 @@ function productAuthenticity(row){
   return'AUTHENTIC';
 }
 function canonicalProductFamily(row){
-  const raw=String(row&&row.product||row&&row.name||row&&row.productName||''),category=String(row&&row.category||'UNKNOWN'),authenticityState=productAuthenticity(row);
+  let raw=String(row&&row.product||row&&row.name||row&&row.productName||''),category=String(row&&row.category||'UNKNOWN'),authenticityState=productAuthenticity(row);
+  if(norm(row&&row.brand)==='vaporesso'){
+    raw=raw.replace(/\bARMOUR\s+G\s*\((?:S|R|GKT)\)(?=\s|$)/i,'ARMOUR G').replace(/\bLUXE\s+X3\s*\((?:GS|SR|FP|GSK)\)(?=\s|$)/i,'LUXE X3');
+    raw=raw.replace(/\bARMOUR\s+S\s+Mod\s*\((?:S|GR|CBR|CBL)\)(?=\s|$)/i,'ARMOUR S Mod');
+  }
+  if(norm(row&&row.brand)==='signature tips'){
+    raw=raw.replace(/^Signature\s+Mods\b/i,'Signature Tips');
+    raw=raw.replace(/\b(SQ217|SQ18650)\s+(?:Camo\s*&\s*Splash(?:\s+Edition)?|Skull\s+Edition|Limited\s+Edition)(?=\s|$)/i,'$1');
+  }
   const exact=canonicalizeProduct({product:raw,brand:row&&row.brand||''});
   const unbranded=canonicalizeProduct({product:raw,brand:''});
   const model=(authenticityState==='CLONE'?unbranded.model:exact.model)||raw;

@@ -4,7 +4,7 @@
   "scope": "GLOBAL POD SYSTEMS",
   "windowDays": 30,
   "discoveryContextDays": 180,
-  "generatedAt": "2026-12-08T15:26:22.660Z",
+  "generatedAt": "2026-12-08T20:21:48.387Z",
   "snapshotReferenceAt": "2026-12-08T04:00:00.000Z",
   "dailyWindowTimezone": "Europe/Bucharest",
   "pendingRefresh": false,
@@ -86,10 +86,10 @@
         "queriesWorking": 54,
         "indexedDocuments": 218,
         "candidateDocuments": 49,
-        "events": 9,
+        "events": 0,
         "queued": 0,
-        "monitored": 31,
-        "signals": 22
+        "monitored": 25,
+        "signals": 25
       },
       "mid-tier-regional": {
         "label": "Mid-tier si regional",
@@ -784,18 +784,18 @@
       "segment": "mass-market-open-pod",
       "typology": "open-pod / pod-mod",
       "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-12-01T04:41:17.000Z",
-      "stageEvidenceAt": "2026-12-01T04:41:17.000Z",
+      "stage": "RETAIL_PROMOTION",
+      "stageLabel": "listare recentă pentru model existent, nu lansare",
+      "signalKind": "recent-listing-known-model",
+      "confidenceTier": "public-signal",
+      "eventDate": "2026-12-01T02:25:41.000Z",
+      "stageEvidenceAt": "2026-12-01T02:25:41.000Z",
       "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
       "firstSeenAt": "2026-12-08T15:21:02.164Z",
       "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 167.3,
-      "sourceCount": 1,
+      "ageHours": 169.6,
+      "sourceCount": 4,
       "eligibleSources": 1,
       "sources": [
         {
@@ -816,41 +816,19 @@
           "price": 38.9,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "1022c9d638bd3dea0eb5",
-      "familyKey": "POD|AUTHENTIC|vaporesso|armour g s",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
+        },
         {
-          "productName": "Vaporesso ARMOUR G (S)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/armour-g-s"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "ARMOUR G (R)",
-      "brand": "Vaporesso",
-      "category": "POD",
-      "segment": "mass-market-open-pod",
-      "typology": "open-pod / pod-mod",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-12-01T02:35:47.000Z",
-      "stageEvidenceAt": "2026-12-01T02:35:47.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 169.4,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+          "host": "prnewswire.co.uk",
+          "url": "https://www.prnewswire.co.uk/news-releases/vaporesso-showcased-latest-innovations-at-intertabac-2024-joining-forces-with-dojo-and-deliciu-302258499.html",
+          "title": "Dated 2024 manufacturer announcement",
+          "sourceType": "prior-existence-evidence",
+          "decisionEligible": false,
+          "discoveryOnly": true,
+          "eventDate": "2024-09-25T00:00:00.000Z",
+          "dateConfidence": "prior-public-evidence",
+          "stage": "model existent înaintea ferestrei active",
+          "collector": "known-history"
+        },
         {
           "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/products/armour-g-r",
@@ -869,41 +847,7 @@
           "price": 38.9,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "3ee40d45009a9e375a46",
-      "familyKey": "POD|AUTHENTIC|vaporesso|armour g r",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Vaporesso ARMOUR G (R)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/armour-g-r"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "ARMOUR G (GKT)",
-      "brand": "Vaporesso",
-      "category": "POD",
-      "segment": "mass-market-open-pod",
-      "typology": "open-pod / pod-mod",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-12-01T02:25:41.000Z",
-      "stageEvidenceAt": "2026-12-01T02:25:41.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 169.6,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+        },
         {
           "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/products/armour-g-gkt",
@@ -924,17 +868,33 @@
           "available": false
         }
       ],
-      "id": "ef653235754161f2c04f",
-      "familyKey": "POD|AUTHENTIC|vaporesso|armour g gkt",
+      "id": "b73b8659a26cb2e85f9e",
+      "familyKey": "POD|AUTHENTIC|vaporesso|armour g",
       "authenticityState": "AUTHENTIC",
       "variants": [
+        {
+          "productName": "Vaporesso ARMOUR G (S)",
+          "brand": "Vaporesso",
+          "url": "https://store.vaporesso.com/products/armour-g-s"
+        },
+        {
+          "productName": "Vaporesso ARMOUR G (R)",
+          "brand": "Vaporesso",
+          "url": "https://store.vaporesso.com/products/armour-g-r"
+        },
         {
           "productName": "Vaporesso ARMOUR G (GKT)",
           "brand": "Vaporesso",
           "url": "https://store.vaporesso.com/products/armour-g-gkt"
         }
       ],
-      "variantCount": 1
+      "variantCount": 3,
+      "knownBeforeWindowAt": "2024-09-25T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://www.prnewswire.co.uk/news-releases/vaporesso-showcased-latest-innovations-at-intertabac-2024-joining-forces-with-dojo-and-deliciu-302258499.html",
+      "lifecycleEvidence": [
+        "after",
+        "RETAIL_PROMOTION"
+      ]
     },
     {
       "productName": "LUXE X3 (GS)",
@@ -943,18 +903,18 @@
       "segment": "mass-market-open-pod",
       "typology": "open-pod / pod-mod",
       "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-30T09:07:12.000Z",
-      "stageEvidenceAt": "2026-11-30T09:07:12.000Z",
+      "stage": "RETAIL_PROMOTION",
+      "stageLabel": "listare recentă pentru model existent, nu lansare",
+      "signalKind": "recent-listing-known-model",
+      "confidenceTier": "public-signal",
+      "eventDate": "2026-11-30T09:07:09.000Z",
+      "stageEvidenceAt": "2026-11-30T09:07:09.000Z",
       "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
       "firstSeenAt": "2026-12-08T15:21:02.164Z",
       "lastSeenAt": "2026-12-08T15:21:02.164Z",
       "ageHours": 186.9,
-      "sourceCount": 1,
+      "sourceCount": 5,
       "eligibleSources": 1,
       "sources": [
         {
@@ -975,41 +935,19 @@
           "price": 37.9,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "371aab079772f1415b5f",
-      "familyKey": "POD|AUTHENTIC|vaporesso|luxe x3 gs",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
+        },
         {
-          "productName": "Vaporesso LUXE X3 (GS)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/luxe-x3-gs"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "LUXE X3 (SR)",
-      "brand": "Vaporesso",
-      "category": "POD",
-      "segment": "mass-market-open-pod",
-      "typology": "open-pod / pod-mod",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-30T09:07:11.000Z",
-      "stageEvidenceAt": "2026-11-30T09:07:11.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 186.9,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+          "host": "2firsts.com",
+          "url": "https://www.2firsts.com/news/vaporesso-launches-luxe-x3-e-cigarette-with-5-45w-adjustable-power-and-08-inch-display-available-for-pre-order-in-uk-and-us-channels",
+          "title": "Dated product launch report",
+          "sourceType": "prior-existence-evidence",
+          "decisionEligible": false,
+          "discoveryOnly": true,
+          "eventDate": "2026-01-19T00:00:00.000Z",
+          "dateConfidence": "prior-public-evidence",
+          "stage": "model existent înaintea ferestrei active",
+          "collector": "known-history"
+        },
         {
           "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/products/luxe-x3-sr",
@@ -1028,41 +966,7 @@
           "price": 37.9,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "fa7a5e3bc0faed6f2f29",
-      "familyKey": "POD|AUTHENTIC|vaporesso|luxe x3 sr",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Vaporesso LUXE X3 (SR)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/luxe-x3-sr"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "LUXE X3 (FP)",
-      "brand": "Vaporesso",
-      "category": "POD",
-      "segment": "mass-market-open-pod",
-      "typology": "open-pod / pod-mod",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-30T09:07:10.000Z",
-      "stageEvidenceAt": "2026-11-30T09:07:10.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 186.9,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+        },
         {
           "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/products/luxe-x3-fp",
@@ -1081,41 +985,7 @@
           "price": 37.9,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "01f99357c46df4a37c01",
-      "familyKey": "POD|AUTHENTIC|vaporesso|luxe x3 fp",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Vaporesso LUXE X3 (FP)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/luxe-x3-fp"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "LUXE X3 (GSK)",
-      "brand": "Vaporesso",
-      "category": "POD",
-      "segment": "mass-market-open-pod",
-      "typology": "open-pod / pod-mod",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-30T09:07:09.000Z",
-      "stageEvidenceAt": "2026-11-30T09:07:09.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 186.9,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+        },
         {
           "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/products/luxe-x3-gsk",
@@ -1136,17 +1006,38 @@
           "available": false
         }
       ],
-      "id": "7342ef5dd0948422e496",
-      "familyKey": "POD|AUTHENTIC|vaporesso|luxe x3 gsk",
+      "id": "d84b929ac0d5acb0ae0f",
+      "familyKey": "POD|AUTHENTIC|vaporesso|luxe x3",
       "authenticityState": "AUTHENTIC",
       "variants": [
+        {
+          "productName": "Vaporesso LUXE X3 (GS)",
+          "brand": "Vaporesso",
+          "url": "https://store.vaporesso.com/products/luxe-x3-gs"
+        },
+        {
+          "productName": "Vaporesso LUXE X3 (SR)",
+          "brand": "Vaporesso",
+          "url": "https://store.vaporesso.com/products/luxe-x3-sr"
+        },
+        {
+          "productName": "Vaporesso LUXE X3 (FP)",
+          "brand": "Vaporesso",
+          "url": "https://store.vaporesso.com/products/luxe-x3-fp"
+        },
         {
           "productName": "Vaporesso LUXE X3 (GSK)",
           "brand": "Vaporesso",
           "url": "https://store.vaporesso.com/products/luxe-x3-gsk"
         }
       ],
-      "variantCount": 1
+      "variantCount": 4,
+      "knownBeforeWindowAt": "2026-01-19T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://www.2firsts.com/news/vaporesso-launches-luxe-x3-e-cigarette-with-5-45w-adjustable-power-and-08-inch-display-available-for-pre-order-in-uk-and-us-channels",
+      "lifecycleEvidence": [
+        "after",
+        "RETAIL_PROMOTION"
+      ]
     },
     {
       "productName": "Lost Vape NESA Pod System Kit",
@@ -1426,59 +1317,6 @@
       "variantCount": 1
     },
     {
-      "productName": "VAST POD (2Pcs)",
-      "brand": "Vaporesso",
-      "category": "POD",
-      "segment": "mass-market-open-pod",
-      "typology": "open-pod / pod-mod",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-24T02:36:11.000Z",
-      "stageEvidenceAt": "2026-11-24T02:36:11.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 337.4,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
-        {
-          "host": "store.vaporesso.com",
-          "url": "https://store.vaporesso.com/products/vast-pod",
-          "title": "VAST POD (2Pcs)",
-          "sourceType": "manufacturer-official-store",
-          "collector": "direct-catalog",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-11-24T02:36:11.000Z",
-          "dateConfidence": "catalog-published-at",
-          "dateQuality": "shopify-published-at",
-          "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-08T15:21:02.164Z",
-          "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/vast-pod.png?v=1795422852",
-          "price": 10,
-          "currency": null,
-          "available": false
-        }
-      ],
-      "id": "fb84e09ca5afba37c872",
-      "familyKey": "POD|AUTHENTIC|vaporesso|vast 2pcs",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Vaporesso VAST (2Pcs)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/vast-pod"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
       "productName": "Voopoo ARGUS Z3 nano",
       "brand": "Voopoo",
       "category": "POD",
@@ -1715,10 +1553,10 @@
       "segment": "mass-market-open-pod",
       "typology": "open-pod / pod-mod",
       "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare comerciala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
+      "stage": "RETAIL_PROMOTION",
+      "stageLabel": "listare recentă pentru model existent, nu lansare",
+      "signalKind": "recent-listing-known-model",
+      "confidenceTier": "public-signal",
       "eventDate": "2026-11-20T15:08:58.000Z",
       "stageEvidenceAt": "2026-11-20T15:08:58.000Z",
       "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
@@ -1726,7 +1564,7 @@
       "firstSeenAt": "2026-12-08T15:21:02.164Z",
       "lastSeenAt": "2026-12-08T15:21:02.164Z",
       "ageHours": 420.9,
-      "sourceCount": 2,
+      "sourceCount": 3,
       "eligibleSources": 1,
       "sources": [
         {
@@ -1766,6 +1604,18 @@
           "price": 27.99,
           "currency": null,
           "available": true
+        },
+        {
+          "host": "thebestvape.com",
+          "url": "https://thebestvape.com/product/uwell-caliburn-g5-pro-pod-kit/",
+          "title": "Dated retailer listing before current 30-day window",
+          "sourceType": "prior-existence-evidence",
+          "decisionEligible": false,
+          "discoveryOnly": true,
+          "eventDate": "2026-09-28T00:00:00.000Z",
+          "dateConfidence": "prior-public-evidence",
+          "stage": "model existent înaintea ferestrei active",
+          "collector": "known-history"
         }
       ],
       "id": "1e6c1ea6ed0696f44fc6",
@@ -1778,7 +1628,9 @@
           "url": "https://www.vapesuperstore.co.uk/products/uwell-caliburn-g5-pro-pod-kit"
         }
       ],
-      "variantCount": 1
+      "variantCount": 1,
+      "knownBeforeWindowAt": "2026-09-28T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://thebestvape.com/product/uwell-caliburn-g5-pro-pod-kit/"
     },
     {
       "productName": "OXVA XLIM PRO 4",
@@ -2361,17 +2213,15 @@
     }
   ],
   "summary": {
-    "total": 9,
-    "allConcrete": 37,
+    "total": 0,
+    "allConcrete": 31,
     "before": 0,
-    "after": 9,
-    "explicitDatedAfter": 9,
+    "after": 0,
+    "explicitDatedAfter": 0,
     "confirmed": 0,
-    "reported": 9,
-    "publicSignals": 28,
+    "reported": 0,
+    "publicSignals": 31,
     "candidatesUnderVerification": 0,
-    "categoryEvents": {
-      "POD": 9
-    }
+    "categoryEvents": {}
   }
 }

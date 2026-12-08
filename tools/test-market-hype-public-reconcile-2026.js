@@ -3,6 +3,9 @@
 
 const fs=require('fs');
 const {canonicalProductFamily}=require('./market-product-canonical-2026.js');
+const {classifyPodProduct}=require('./market-pod-classifier-2026.js');
+const {consolidate}=require('./consolidate-market-hype-2026.js');
+const {snapshotReferenceMs}=require('./hype-window-reference-2026.js');
 const {verificationFamilyKey}=require('./market-hype-verification-identity-2026.js');
 const {dated,productSpecificSource,reconcileQueue}=require('./reconcile-market-hype-public-2026.js');
 
@@ -22,6 +25,21 @@ need(flash.key!==sxk.key,'Different clone model families were merged');
 need(verificationFamilyKey({productName:'dotMod dotPod Max 60W Pod System',brand:'dotMod',category:'POD'},'POD')===verificationFamilyKey({productName:'Dotmod Dotpod Max - Vaping360',brand:'dotMod',category:'POD'},'POD'),'POD wattage text split one product family');
 need(verificationFamilyKey({productName:'OXVA XLIM PRO 3 30W Vape Pod System',brand:'OXVA',category:'POD'},'POD')===verificationFamilyKey({productName:'XLIM PRO 3 Pulse System',brand:'OXVA',category:'POD'},'POD'),'POD specification text split one version');
 need(verificationFamilyKey({productName:'dotMod dotPod Pro 35W Pod System',brand:'dotMod',category:'POD'},'POD')!==verificationFamilyKey({productName:'dotMod dotPod Max 60W Pod System',brand:'dotMod',category:'POD'},'POD'),'Distinct POD variants were merged');
+const podFamily=name=>canonicalProductFamily({productName:name,brand:'Vaporesso',category:'POD'}).key;
+need(podFamily('ARMOUR G (S)')===podFamily('ARMOUR G (GKT)'),'ARMOUR G colours were counted as separate models');
+need(podFamily('LUXE X3 (GS)')===podFamily('LUXE X3 (FP)'),'LUXE X3 colours were counted as separate models');
+need(podFamily('ARMOUR G (S)')!==podFamily('LUXE X3 (GS)'),'Different Vaporesso models were merged');
+need(!classifyPodProduct('VAST POD (2Pcs)','Vaporesso'),'Replacement POD pack was accepted as a device');
+const recentDate=new Date(snapshotReferenceMs()-7*86400000).toISOString();
+const oldModelRows=['ARMOUR G (S)','ARMOUR G (R)','LUXE X3 (GS)','LUXE X3 (FP)'].map(productName=>({productName,brand:'Vaporesso',category:'POD',window:'after',eventDate:recentDate,dateConfidence:'catalog-published-at',sources:[{url:'https://store.vaporesso.com/products/'+productName.toLowerCase().replace(/[^a-z0-9]+/g,'-'),sourceType:'manufacturer-official-store',eventDate:recentDate,dateConfidence:'catalog-published-at'}]}));
+const oldModelSnapshot=consolidate({products:oldModelRows,verificationQueue:[],scan:{}},'data/market-hype-pods-2026.json');
+need(oldModelSnapshot.products.length===2&&oldModelSnapshot.summary.total===0&&oldModelSnapshot.summary.publicSignals===2,'Recent catalog relistings of known models were presented as new launches');
+const modFamily=name=>canonicalProductFamily({productName:name,brand:/ARMOUR/.test(name)?'Vaporesso':'Signature Tips',category:'MODURI'}).key;
+need(modFamily('ARMOUR S Mod (S)')===modFamily('ARMOUR S Mod (CBL)'),'ARMOUR S finishes were counted as separate mods');
+need(modFamily('Signature Mods SQ217 Camo & Splash Mechanical Squonk Mod')===modFamily('Signature Mods SQ217 Skull Edition Mechanical Squonk Mod'),'SQ217 editions were counted as separate mod families');
+need(modFamily('Signature Mods SQ217 Limited Edition Mechanical Squonk Mod')!==modFamily('Signature Mods SQ18650 Limited Edition Mechanical Squonk Mod'),'Distinct SQ battery formats were merged');
+const catalogOnly=consolidate({products:[{productName:'Vape Kits 2026: Starter, Pod, Mod & Tank Kits',category:'MODURI',window:'after',eventDate:recentDate,dateConfidence:'release-observed',sources:[{url:'https://store.vaporesso.com/collections/vape-kits',sourceType:'manufacturer-official',eventDate:recentDate,dateConfidence:'release-observed'}]},{productName:'Example 21700 Mechanical Mod',category:'MODURI',window:'after',eventDate:recentDate,dateConfidence:'catalog-published-at',sources:[{url:'https://example.test/products/21700-mod',sourceType:'manufacturer-official-store',eventDate:recentDate,dateConfidence:'catalog-published-at'}]}],verificationQueue:[],scan:{}},'data/market-hype-products-2026.json');
+need(catalogOnly.products.length===1&&catalogOnly.summary.total===0&&catalogOnly.summary.publicSignals===1,'A collection page or a single republished store page was treated as a launch');
 need(dated({confidenceTier:'confirmed'})&&dated({confidenceTier:'reported'}),'Verified event tiers are not recognized');
 need(!dated({confidenceTier:'public-signal',eventDate:'2026-09-01T08:00:00.000Z'}),'A signal publication date was treated as a launch date');
 const undatedQueue=reconcileQueue({generatedAt:'2026-09-04T03:00:00.000Z',products:[],verificationQueue:[{productName:'Arcana Hawkeye MTL RTA',brand:'Arcana Mods',category:'RTA',reason:'noEventOrDate',url:'https://example.test/products/arcana-hawkeye-mtl-rta'}]},{verificationQueue:[]},'RTA');

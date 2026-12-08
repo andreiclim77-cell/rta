@@ -57,7 +57,7 @@ function accessoryOnly(text){
   const t=norm(text);
   const accessory=/\b(?:replacement|rezerva|rezervor|cartus|cartridge|cartridges|empty pod|replacement pod|pod cartridge|pod pack|pods pack|coil|coils|rezistenta|rezistente|mesh coil|coil head|drip tip|mouthpiece|case|lanyard|skin|silicone|protective|charging cable|usb cable)\b/.test(t);
   const device=/\b(?:device|kit|starter kit|pod system|pod mod|pod kit|battery|baterie|aio|all in one)\b/.test(t);
-  return accessory&&!device;
+  return (accessory||/\bpods?\s+\d+\s*(?:pcs|pieces|pack)\b/.test(t))&&!device;
 }
 
 function classifyPodProduct(title,hint,reg=registry()){
