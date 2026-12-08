@@ -3,7 +3,7 @@
   "scopeYear": 2026,
   "scope": "GLOBAL RTA + clone RTA",
   "windowDays": 30,
-  "generatedAt": "2026-12-07T14:55:29.322Z",
+  "generatedAt": "2026-12-08T15:26:22.543Z",
   "pendingRefresh": false,
   "truth": {
     "productLevelOnly": true,
@@ -110,12 +110,20 @@
   "scan": {
     "queries": 90,
     "working": 90,
-    "rawDocs": 882,
+    "rawDocs": 885,
     "preCandidates": 10,
     "resolvedVendorPages": 0,
-    "pagesFetched": 9,
+    "pagesFetched": 10,
     "events": 0,
     "samplePre": [
+      {
+        "url": "https://www.iriderta.org/",
+        "title": "Dayton RTA"
+      },
+      {
+        "url": "https://www.iriderta.org/ride/ridetime/bus-routes-schedules",
+        "title": "Bus Routes & Schedules - Dayton RTA"
+      },
       {
         "url": "https://app.rtafleet.com/",
         "title": "RTA Fleet - fmis-web"
@@ -125,16 +133,8 @@
         "title": "Luxury Streetwear Clothing & Denim Jeans | RTA Brand"
       },
       {
-        "url": "https://rtafleet.com/",
-        "title": "RTA Fleet Management Software | RTA Fleet"
-      },
-      {
         "url": "https://www.riderta.com/",
         "title": "Homepage | RideRTA"
-      },
-      {
-        "url": "https://riversidetransit.com/",
-        "title": "Riverside Transit Agency - Home"
       }
     ],
     "explicitQueries": 48,
@@ -159,17 +159,17 @@
     "searchIndexEtaEvents": 0,
     "searchIndexEtaSample": [],
     "newArrivalCatalogPages": 16,
-    "newArrivalRtaLinks": 91,
-    "newArrivalProductPages": 90,
+    "newArrivalRtaLinks": 88,
+    "newArrivalProductPages": 83,
     "newArrivalPhraseHits": 0,
     "newArrivalEvents": 0,
     "profiles": [
       {
         "id": "3fvape",
         "catalogPages": 44,
-        "catalogFetched": 24,
-        "productLinks": 202,
-        "productPages": 201,
+        "catalogFetched": 21,
+        "productLinks": 163,
+        "productPages": 160,
         "events": 0,
         "samples": []
       },
@@ -210,15 +210,15 @@
         "samples": []
       }
     ],
-    "catalogPagesFetched": 52,
-    "productLinks": 495,
-    "productPagesFetched": 494,
+    "catalogPagesFetched": 49,
+    "productLinks": 456,
+    "productPagesFetched": 453,
     "profilesV2": [
       {
         "id": "3fvape",
-        "catalogFetched": 24,
-        "productLinks": 206,
-        "productPages": 204,
+        "catalogFetched": 23,
+        "productLinks": 179,
+        "productPages": 178,
         "events": 0,
         "titleFallbacks": 6,
         "samples": []
@@ -260,8 +260,8 @@
         "samples": []
       }
     ],
-    "productLinksV2": 500,
-    "productPagesV2": 498,
+    "productLinksV2": 473,
+    "productPagesV2": 472,
     "eventsV2": 0,
     "activeMakerRegistry": 100,
     "activeMakerOfficialRegistry": 44,
@@ -269,17 +269,17 @@
     "activeMakerCloneRegistry": 14,
     "activeMakerQueries": 778,
     "activeMakerQueriesWorking": 778,
-    "activeMakerSearchDocuments": 4245,
-    "activeMakerCandidatePages": 85,
-    "activeMakerConcreteProducts": 1,
+    "activeMakerSearchDocuments": 4375,
+    "activeMakerCandidatePages": 81,
+    "activeMakerConcreteProducts": 2,
     "activeMakerAcceptedSignals": 0,
     "activeMakerOfficialSignals": 0,
     "activeMakerEligibleSignals": 0,
     "activeMakerRejections": {
-      "fetchFailed": 23,
+      "fetchFailed": 19,
       "makerMismatch": 0,
-      "nonProductTitle": 84,
-      "noEventOrDate": 1,
+      "nonProductTitle": 79,
+      "noEventOrDate": 2,
       "ineligibleAfterSource": 0
     },
     "activeMakerRejectedSample": [
@@ -292,13 +292,32 @@
         "channel": "dated-discovery",
         "url": "https://www.wotofo.com/",
         "publishedAt": "2026-12-06T15:10:00.000Z",
-        "observedAt": "2026-12-07T14:47:27.706Z",
+        "observedAt": "2026-12-08T15:19:05.729Z",
         "productName": "Vape Mods, Tanks, Kits, RDA, RTA & RDTAs",
         "familyKey": "RTA|AUTHENTIC|wotofo|mods tanks kits rdtas",
-        "firstObservedAt": "2026-12-07T14:47:27.706Z",
-        "lastObservedAt": "2026-12-07T14:47:27.706Z",
+        "firstObservedAt": "2026-12-08T15:19:05.729Z",
+        "lastObservedAt": "2026-12-08T15:19:05.729Z",
         "sources": [
           "https://www.wotofo.com/"
+        ],
+        "status": "NEEDS_DATE_OR_ETA"
+      },
+      {
+        "maker": "Eleaf",
+        "product": "Best Ecig Store, Box Mod Manufacturer",
+        "category": "MODURI",
+        "typology": "single battery",
+        "reason": "undatedPublicAnnouncement",
+        "channel": "dated-discovery",
+        "url": "https://www.eleafworld.com/",
+        "publishedAt": "2026-12-07T20:39:00.000Z",
+        "observedAt": "2026-12-08T15:19:05.729Z",
+        "productName": "Best Ecig Store, Box Mod Manufacturer",
+        "familyKey": "MODURI|AUTHENTIC|eleaf|best ecig store manufacturer",
+        "firstObservedAt": "2026-12-08T15:19:05.729Z",
+        "lastObservedAt": "2026-12-08T15:19:05.729Z",
+        "sources": [
+          "https://www.eleafworld.com/"
         ],
         "status": "NEEDS_DATE_OR_ETA"
       }
@@ -313,14 +332,14 @@
         "pagesFetched": 25,
         "pagesWithLinks": 17,
         "pagesWithNewLinks": 17,
-        "highestPageWithNewLinks": 29,
-        "uniqueLinks": 65,
+        "highestPageWithNewLinks": 30,
+        "uniqueLinks": 67,
         "detail": [
           {
             "page": 8,
             "fetched": true,
-            "links": 4,
-            "newLinks": 2,
+            "links": 8,
+            "newLinks": 4,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=8"
           },
           {
@@ -361,22 +380,22 @@
           {
             "page": 14,
             "fetched": true,
-            "links": 18,
-            "newLinks": 9,
+            "links": 6,
+            "newLinks": 3,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=14"
           },
           {
             "page": 15,
             "fetched": true,
-            "links": 28,
-            "newLinks": 14,
+            "links": 12,
+            "newLinks": 6,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=15"
           },
           {
             "page": 16,
             "fetched": true,
-            "links": 2,
-            "newLinks": 1,
+            "links": 30,
+            "newLinks": 15,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=16"
           },
           {
@@ -389,29 +408,29 @@
           {
             "page": 18,
             "fetched": true,
-            "links": 8,
-            "newLinks": 4,
+            "links": 0,
+            "newLinks": 0,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=18"
           },
           {
             "page": 19,
             "fetched": true,
-            "links": 4,
-            "newLinks": 2,
+            "links": 8,
+            "newLinks": 4,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=19"
           },
           {
             "page": 20,
             "fetched": true,
-            "links": 6,
-            "newLinks": 3,
+            "links": 4,
+            "newLinks": 2,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=20"
           },
           {
             "page": 21,
             "fetched": true,
-            "links": 2,
-            "newLinks": 1,
+            "links": 6,
+            "newLinks": 3,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=21"
           },
           {
@@ -424,57 +443,57 @@
           {
             "page": 23,
             "fetched": true,
-            "links": 12,
-            "newLinks": 6,
+            "links": 2,
+            "newLinks": 1,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=23"
           },
           {
             "page": 24,
             "fetched": true,
-            "links": 4,
-            "newLinks": 2,
+            "links": 12,
+            "newLinks": 6,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=24"
           },
           {
             "page": 25,
             "fetched": true,
-            "links": 8,
-            "newLinks": 4,
+            "links": 2,
+            "newLinks": 1,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=25"
           },
           {
             "page": 26,
             "fetched": true,
-            "links": 2,
-            "newLinks": 1,
+            "links": 10,
+            "newLinks": 5,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=26"
           },
           {
             "page": 27,
             "fetched": true,
-            "links": 12,
-            "newLinks": 6,
+            "links": 2,
+            "newLinks": 1,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=27"
           },
           {
             "page": 28,
             "fetched": true,
-            "links": 12,
-            "newLinks": 6,
+            "links": 8,
+            "newLinks": 4,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=28"
           },
           {
             "page": 29,
             "fetched": true,
-            "links": 2,
-            "newLinks": 1,
+            "links": 8,
+            "newLinks": 4,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=29"
           },
           {
             "page": 30,
             "fetched": true,
-            "links": 0,
-            "newLinks": 0,
+            "links": 10,
+            "newLinks": 5,
             "resolvedUrl": "https://www.3fvape.com/39-new-arrivals?p=30"
           },
           {
@@ -560,7 +579,7 @@
         "minBaseline": 10,
         "cap": 24,
         "pagesProbed": 24,
-        "pagesFetched": 24,
+        "pagesFetched": 23,
         "pagesWithLinks": 19,
         "pagesWithNewLinks": 9,
         "highestPageWithNewLinks": 11,
@@ -609,24 +628,17 @@
             "resolvedUrl": "https://www.3fvape.com/148-rekavape?p=6"
           },
           {
-            "page": 7,
-            "fetched": true,
-            "links": 0,
-            "newLinks": 0,
-            "resolvedUrl": "https://www.3fvape.com/148-rekavape?p=7"
-          },
-          {
             "page": 8,
             "fetched": true,
-            "links": 4,
-            "newLinks": 2,
+            "links": 6,
+            "newLinks": 3,
             "resolvedUrl": "https://www.3fvape.com/148-rekavape?p=8"
           },
           {
             "page": 9,
             "fetched": true,
-            "links": 6,
-            "newLinks": 3,
+            "links": 4,
+            "newLinks": 2,
             "resolvedUrl": "https://www.3fvape.com/148-rekavape?p=9"
           },
           {
@@ -745,7 +757,7 @@
         "pagesWithLinks": 24,
         "pagesWithNewLinks": 7,
         "highestPageWithNewLinks": 7,
-        "uniqueLinks": 177,
+        "uniqueLinks": 174,
         "detail": [
           {
             "page": 1,
@@ -785,15 +797,15 @@
           {
             "page": 6,
             "fetched": true,
-            "links": 55,
-            "newLinks": 29,
+            "links": 53,
+            "newLinks": 28,
             "resolvedUrl": "https://www.3fvape.com/115-rta?p=6"
           },
           {
             "page": 7,
             "fetched": true,
-            "links": 40,
-            "newLinks": 20,
+            "links": 36,
+            "newLinks": 18,
             "resolvedUrl": "https://www.3fvape.com/115-rta?p=7"
           },
           {
@@ -918,39 +930,41 @@
         ]
       }
     ],
-    "currentVendorCatalogPages": 80,
-    "currentVendorRtaLinks": 182,
-    "currentVendorProductPages": 182,
+    "currentVendorCatalogPages": 79,
+    "currentVendorRtaLinks": 179,
+    "currentVendorProductPages": 177,
     "currentVendorPhraseHits": 0,
     "currentVendorPhraseSample": [],
     "currentVendorEvents": 0,
-    "upstreamEvidenceEvents": 54,
-    "upstreamEventsAccepted": 6,
-    "upstreamRejectedTitle": 51,
+    "upstreamEvidenceEvents": 81,
+    "upstreamEventsAccepted": 8,
+    "upstreamRejectedTitle": 84,
     "upstreamRejectedOld": 0,
     "upstreamRejectedAfterSource": 0,
     "upstreamRejectedAfterCorroboration": 0,
-    "finalCategoryRejected": 5,
+    "finalCategoryRejected": 7,
     "finalCategoryRejectedSample": [
+      "VAPORESSO » Premium Vape Brand Manufacture",
       "All Product To Get The Best Vape Kits",
       "vaporesso| By YIGUO SEO Perf.Opt v1.0",
       "VOOPOO VAPE - World's First 3-in-1 Pod & Innovative Vape Devices",
       "GeekVape Store, USA& UK Vape - best online vape store near me",
-      "VAPORESSO » Premium Vape Brand Manufacture"
+      "Geekvape Vape Kits",
+      "Wotofo nexPOD, the Pod-Based Disposables! Electronic Cigarette"
     ],
     "recentReleaseObserver": {
-      "reference": "2026-12-07T04:00:00.000Z",
+      "reference": "2026-12-08T04:00:00.000Z",
       "profiles": 4,
-      "indexWorking": 1,
-      "links": 0,
-      "pagesFetched": 0,
+      "indexWorking": 2,
+      "links": 47,
+      "pagesFetched": 21,
       "candidates": 0,
       "eventsAppended": 0,
-      "rejectedDate": 0,
+      "rejectedDate": 21,
       "rejectedReleaseTerm": 0,
       "rejectedTitle": 0
     },
-    "retailObserverCatalogProducts": 314,
+    "retailObserverCatalogProducts": 311,
     "retailObserverNewCandidates": 0,
     "retailObserverFirstSaleEvents": 0,
     "directCatalogs": {
@@ -959,16 +973,16 @@
       "sourcesRecoveredByRetry": 0,
       "sourcesWithPartialCatalog": 0,
       "sourcesUsingFallback": 6,
-      "productsFetched": 7920,
-      "productsClassified": 2254,
+      "productsFetched": 7919,
+      "productsClassified": 2253,
       "preservedItemsFromFailedSources": 50,
       "preservedEventsFromFailedSources": 0,
-      "recentEvents": 35,
-      "relistedExcluded": 10,
-      "rtaModAdded": 17,
+      "recentEvents": 33,
+      "relistedExcluded": 8,
+      "rtaModAdded": 15,
       "podsAdded": 18,
       "sourceMix": {
-        "official": 1178,
+        "official": 1177,
         "original-retailer": 700,
         "clone": 399
       },
@@ -980,27 +994,27 @@
         "html-navigation-products": 1
       },
       "categoryEvents": {
-        "RTA": 1,
+        "RTA": 0,
         "MODURI": 14,
-        "ACCESORII": 2,
+        "ACCESORII": 1,
         "POD": 18
       }
     },
     "datedNews": {
       "newsQueries": 48,
-      "newsQueriesWorking": 45,
+      "newsQueriesWorking": 48,
       "wordpressSources": 23,
       "wordpressSourcesWorking": 19,
       "wordpressRequestsWorking": 72,
-      "datedItems": 48,
+      "datedItems": 52,
       "concreteSignals": 37,
-      "rejected": 7,
-      "rtaModAdded": 3,
-      "podsAdded": 33
+      "rejected": 10,
+      "rtaModAdded": 4,
+      "podsAdded": 31
     },
     "preorderCatalogsRequested": 52,
-    "preorderPagesFetched": 43,
-    "preorderRtaLinks": 172,
+    "preorderPagesFetched": 34,
+    "preorderRtaLinks": 160,
     "preorderContextEvents": 0,
     "preorderPageFallbackEvents": 0,
     "preorderRecoveredSample": [],
@@ -1021,34 +1035,34 @@
       "podsAdded": 0
     },
     "productBackfill": {
-      "candidates": 214,
-      "queries": 428,
-      "queriesWorking": 428,
-      "indexedMatches": 73,
-      "pagesFetched": 52,
-      "pagesMatched": 52,
+      "candidates": 212,
+      "queries": 424,
+      "queriesWorking": 424,
+      "indexedMatches": 70,
+      "pagesFetched": 50,
+      "pagesMatched": 50,
       "datedEvents": 0,
       "groupedEvents": 0,
       "rtaModAdded": 0,
       "podsAdded": 0,
-      "undated": 52
+      "undated": 50
     },
     "categoryCoverage": {
       "RTA": {
-        "monitored": 2,
-        "events": 1,
+        "monitored": 1,
+        "events": 0,
         "signals": 1,
         "queued": 3
       },
       "MODURI": {
-        "monitored": 20,
+        "monitored": 21,
         "events": 13,
-        "signals": 7,
+        "signals": 8,
         "queued": 0
       },
       "ACCESORII": {
-        "monitored": 3,
-        "events": 1,
+        "monitored": 2,
+        "events": 0,
         "signals": 2,
         "queued": 0
       }
@@ -1068,11 +1082,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-12-04T07:00:54.000Z",
       "stageEvidenceAt": "2026-12-04T07:00:54.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:53:57.105Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:24:55.448Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-12-07T14:53:57.105Z",
-      "lastSeenAt": "2026-12-07T14:53:57.105Z",
-      "ageHours": 69,
+      "firstSeenAt": "2026-12-08T15:24:55.448Z",
+      "lastSeenAt": "2026-12-08T15:24:55.448Z",
+      "ageHours": 93,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1091,7 +1105,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "google-news-rss-pubdate",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-12-07T14:53:57.105Z"
+          "observedAt": "2026-12-08T15:24:55.448Z"
         }
       ],
       "id": "9746d764b0017055592b",
@@ -1117,8 +1131,8 @@
       "eventDate": "2026-12-03T01:38:00.000Z",
       "dateConfidence": "release-observed",
       "firstSeenAt": "2026-12-03T01:38:00.000Z",
-      "lastSeenAt": "2026-12-07T08:43:00.000Z",
-      "ageHours": 98.4,
+      "lastSeenAt": "2026-12-08T08:56:00.000Z",
+      "ageHours": 122.4,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1126,7 +1140,7 @@
           "sourceType": "manufacturer-official",
           "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/collections/vape-kits",
-          "title": "Vape Kits 2026: Starter, Pod, Mod & Tank Kits | Vaporesso ...",
+          "title": "Vape Kits 2026: Starter, Pod, Mod & Tank Kits | Vaporesso Official",
           "publishedAt": "2026-12-03T01:38:00.000Z",
           "eventDate": "2026-12-03T01:38:00.000Z",
           "stage": "lansat",
@@ -1163,11 +1177,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-12-01T05:21:50.000Z",
       "stageEvidenceAt": "2026-12-01T05:21:50.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 142.6,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 166.6,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1184,7 +1198,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-Silver_1_b612f560-b89b-4d83-9916-47267fdb9407.png?v=1796102441",
           "price": 36.9,
           "currency": null,
@@ -1216,11 +1230,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-12-01T05:21:49.000Z",
       "stageEvidenceAt": "2026-12-01T05:21:49.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 142.6,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 166.6,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1237,7 +1251,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-Green_1_33dc286b-5bcd-45a0-ac19-f1cf3b14d420.png?v=1796102439",
           "price": 36.9,
           "currency": null,
@@ -1269,11 +1283,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-12-01T05:21:48.000Z",
       "stageEvidenceAt": "2026-12-01T05:21:48.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 142.6,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 166.6,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1290,7 +1304,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-CamoBrown_1c0f3f0b-1106-4000-bfd2-18cf66823a85.png?v=1796102434",
           "price": 36.9,
           "currency": null,
@@ -1322,11 +1336,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-12-01T05:21:48.000Z",
       "stageEvidenceAt": "2026-12-01T05:21:48.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 142.6,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 166.6,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1343,7 +1357,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0071/4758/5626/files/ARMOURSmod-CamoBlue_7f5355f7-449e-4adc-bd3c-749316672d6a.png?v=1796102434",
           "price": 36.9,
           "currency": null,
@@ -1375,11 +1389,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-29T22:58:16.000Z",
       "stageEvidenceAt": "2026-11-29T22:58:16.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 173,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 197,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1396,7 +1410,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/IMG_0928_8ad61b76-0c7b-4b90-b2a9-bd28a9360612.jpg?v=1607559385",
           "price": 130,
           "currency": null,
@@ -1428,11 +1442,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-29T22:58:15.000Z",
       "stageEvidenceAt": "2026-11-29T22:58:15.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 173,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 197,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1449,7 +1463,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/Signature-Mods-Clutch-x18-Limited-Edition-Red-Doors-1080px.jpg?v=1625529254",
           "price": 99.99,
           "currency": null,
@@ -1481,11 +1495,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-29T20:40:58.000Z",
       "stageEvidenceAt": "2026-11-29T20:40:58.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 175.3,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 199.3,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1502,7 +1516,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/SQ-217-Blue-Camo.JPG?v=1544237859",
           "price": 235,
           "currency": null,
@@ -1534,11 +1548,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-29T20:40:57.000Z",
       "stageEvidenceAt": "2026-11-29T20:40:57.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 175.3,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 199.3,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1555,7 +1569,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/MG_0162.JPG?v=1544236307",
           "price": 175,
           "currency": null,
@@ -1587,11 +1601,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-29T20:40:57.000Z",
       "stageEvidenceAt": "2026-11-29T20:40:57.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 175.3,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 199.3,
       "sourceCount": 2,
       "eligibleSources": 1,
       "sources": [
@@ -1608,7 +1622,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/files/SQ217LEFULLBRUSHED-23.jpg?v=1726698342",
           "price": 175,
           "currency": null,
@@ -1627,7 +1641,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/b46cd9e44b7952ae94cee3c16a106034.jpg?v=1542727126",
           "price": 165,
           "currency": null,
@@ -1659,11 +1673,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-29T19:15:10.000Z",
       "stageEvidenceAt": "2026-11-29T19:15:10.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 176.7,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 200.7,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1680,7 +1694,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/47e600fb12f979751c4410bbadbc20e5.jpg?v=1542726785",
           "price": 220,
           "currency": null,
@@ -1712,11 +1726,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-29T19:15:09.000Z",
       "stageEvidenceAt": "2026-11-29T19:15:09.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 176.7,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 200.7,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1733,7 +1747,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/8f14d970ea84b55b75b605d464fc3fb3.jpg?v=1542726444",
           "price": 160,
           "currency": null,
@@ -1765,11 +1779,11 @@
       "confidenceTier": "reported",
       "eventDate": "2026-11-29T19:15:08.000Z",
       "stageEvidenceAt": "2026-11-29T19:15:08.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 176.7,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 200.7,
       "sourceCount": 2,
       "eligibleSources": 1,
       "sources": [
@@ -1786,7 +1800,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/6f8c78d2a01b2cf437d56df0bdd89296.jpg?v=1548985044",
           "price": 170,
           "currency": null,
@@ -1805,7 +1819,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare oficiala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0027/9776/4708/products/1614ab02d823736da3716efff82bf1b9.jpg?v=1542725511",
           "price": 150,
           "currency": null,
@@ -1837,11 +1851,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:55:12.494Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-07T14:55:12.494Z",
-      "lastSeenAt": "2026-12-07T14:55:12.494Z",
-      "ageHours": 256,
+      "firstSeenAt": "2026-12-08T15:26:10.872Z",
+      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1860,7 +1874,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-07T14:55:12.494Z"
+          "observedAt": "2026-12-08T15:26:10.872Z"
         }
       ],
       "id": "00454d60842f8f03bc1d",
@@ -1888,11 +1902,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:55:12.494Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-07T14:55:12.494Z",
-      "lastSeenAt": "2026-12-07T14:55:12.494Z",
-      "ageHours": 256,
+      "firstSeenAt": "2026-12-08T15:26:10.872Z",
+      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1911,7 +1925,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-07T14:55:12.494Z"
+          "observedAt": "2026-12-08T15:26:10.872Z"
         }
       ],
       "id": "20124a41ecd4e5271573",
@@ -1939,11 +1953,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:55:12.494Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-07T14:55:12.494Z",
-      "lastSeenAt": "2026-12-07T14:55:12.494Z",
-      "ageHours": 256,
+      "firstSeenAt": "2026-12-08T15:26:10.872Z",
+      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -1962,7 +1976,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-07T14:55:12.494Z"
+          "observedAt": "2026-12-08T15:26:10.872Z"
         }
       ],
       "id": "a2dd06fa6f1781105b33",
@@ -1990,11 +2004,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:55:12.494Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-07T14:55:12.494Z",
-      "lastSeenAt": "2026-12-07T14:55:12.494Z",
-      "ageHours": 256,
+      "firstSeenAt": "2026-12-08T15:26:10.872Z",
+      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2013,7 +2027,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-07T14:55:12.494Z"
+          "observedAt": "2026-12-08T15:26:10.872Z"
         }
       ],
       "id": "2345d81f057680358b2d",
@@ -2041,11 +2055,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-26T12:00:00.000Z",
       "stageEvidenceAt": "2026-11-26T12:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:55:12.494Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:26:10.872Z",
       "dateConfidence": "dated-retail-campaign",
-      "firstSeenAt": "2026-12-07T14:55:12.494Z",
-      "lastSeenAt": "2026-12-07T14:55:12.494Z",
-      "ageHours": 256,
+      "firstSeenAt": "2026-12-08T15:26:10.872Z",
+      "lastSeenAt": "2026-12-08T15:26:10.872Z",
+      "ageHours": 280,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2064,7 +2078,7 @@
           "dateConfidence": "dated-retail-campaign",
           "dateQuality": "utm-campaign-date",
           "stage": "promovare recenta pentru model existent, nu lansare",
-          "observedAt": "2026-12-07T14:55:12.494Z"
+          "observedAt": "2026-12-08T15:26:10.872Z"
         }
       ],
       "id": "647bc5c39d965abed2e0",
@@ -2092,11 +2106,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-25T14:00:00.000Z",
       "stageEvidenceAt": "2026-11-25T14:00:00.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:53:57.342Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:24:55.769Z",
       "dateConfidence": "dated-public-evidence",
-      "firstSeenAt": "2026-12-07T14:53:57.342Z",
-      "lastSeenAt": "2026-12-07T14:53:57.342Z",
-      "ageHours": 278,
+      "firstSeenAt": "2026-12-08T15:24:55.769Z",
+      "lastSeenAt": "2026-12-08T15:24:55.769Z",
+      "ageHours": 302,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2115,7 +2129,7 @@
           "dateConfidence": "dated-public-evidence",
           "dateQuality": "wordpress-date-gmt",
           "stage": "aparitie publica datata",
-          "observedAt": "2026-12-07T14:53:57.342Z"
+          "observedAt": "2026-12-08T15:24:55.769Z"
         }
       ],
       "id": "9bc23388581f4b5bb279",
@@ -2143,11 +2157,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-16T10:16:45.000Z",
       "stageEvidenceAt": "2026-11-16T10:16:45.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 497.7,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 521.7,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2164,7 +2178,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0043/9189/5140/files/pro-tool-kit-thunder-cloud-x-vaperz-cloud.webp?v=1794497407",
           "price": 56.9,
           "currency": null,
@@ -2184,6 +2198,79 @@
       "variantCount": 1
     },
     {
+      "productName": "VOOPOO DRAG 6",
+      "brand": "Voopoo",
+      "category": "MODURI",
+      "segment": null,
+      "typology": "dual battery",
+      "window": "after",
+      "stage": "FIRST_PUBLIC",
+      "stageLabel": "aparitie publica datata",
+      "signalKind": "dated-public-coverage",
+      "confidenceTier": "public-signal",
+      "eventDate": "2026-11-16T08:00:00.000Z",
+      "stageEvidenceAt": "2026-11-16T08:00:00.000Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:24:55.424Z",
+      "dateConfidence": "dated-public-evidence",
+      "firstSeenAt": "2026-12-08T15:24:55.424Z",
+      "lastSeenAt": "2026-12-08T15:24:55.920Z",
+      "ageHours": 524,
+      "sourceCount": 2,
+      "eligibleSources": 2,
+      "sources": [
+        {
+          "host": "igeekphone.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV28yZEtjSm5kWEF4UXJNWVpJSmRyY0VXYjRtNTgtX2ZkcTBWN1A5MXBGeGxXUDVET194a1c0cmMyTXBsX0tRYnpWMm5vdC1jWWkwXzBfcXQyM0ZfeHpOcWotNkJQUy03TVo1N2N5dlhxRFZPTHZ2UU5BdW12S2dZM2lpUEFHM0JXd3MyMHFzeTYxT3QwMUV0X0dyaG5ONjktYTl3b24yT1pmQllOUWg5U1o5b2hGRGhWVzBLMVpWZVdLbU9TMTl3TEluYWZsem5jeUFZ?oc=5",
+          "title": "Vaporesso ARMOUR G2 vs VOOPOO DRAG 6: Full Comparison - Igeekphone.com",
+          "sourceName": "Igeekphone.com",
+          "sourceUrl": "https://www.igeekphone.com",
+          "sourceType": "dated-publication",
+          "collector": "dated-publication",
+          "decisionEligible": true,
+          "discoveryOnly": false,
+          "evidenceScope": "dated-public-coverage",
+          "eventDate": "2026-11-16T08:00:00.000Z",
+          "dateConfidence": "dated-public-evidence",
+          "dateQuality": "google-news-rss-pubdate",
+          "stage": "aparitie publica datata",
+          "observedAt": "2026-12-08T15:24:55.424Z"
+        },
+        {
+          "host": "igeekphone.com",
+          "url": "https://www.igeekphone.com/vaporesso-armour-g2-vs-voopoo-drag-6-review-which-vape-kit-offers-better-control-battery-life-and-performance/",
+          "title": "Vaporesso ARMOUR G2 vs VOOPOO DRAG 6 Review: Which Vape Kit Offers Better Control, Battery Life and Performance?",
+          "sourceName": "iGeekPhone",
+          "sourceUrl": "https://www.igeekphone.com",
+          "sourceType": "independent-vape-news",
+          "collector": "dated-publication",
+          "decisionEligible": true,
+          "discoveryOnly": false,
+          "evidenceScope": "dated-public-coverage",
+          "eventDate": "2026-12-07T10:15:55.000Z",
+          "dateConfidence": "dated-public-evidence",
+          "dateQuality": "wordpress-date-gmt",
+          "stage": "aparitie publica datata",
+          "observedAt": "2026-12-08T15:24:55.920Z"
+        }
+      ],
+      "id": "f821a2b8fe011fb002da",
+      "familyKey": "MODURI|AUTHENTIC|voopoo|drag 6",
+      "authenticityState": "AUTHENTIC",
+      "variants": [
+        {
+          "productName": "Vaporesso ARMOUR G2 vs DRAG 6: Full Comparison - Igeekphone.com",
+          "brand": "Vaporesso",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV28yZEtjSm5kWEF4UXJNWVpJSmRyY0VXYjRtNTgtX2ZkcTBWN1A5MXBGeGxXUDVET194a1c0cmMyTXBsX0tRYnpWMm5vdC1jWWkwXzBfcXQyM0ZfeHpOcWotNkJQUy03TVo1N2N5dlhxRFZPTHZ2UU5BdW12S2dZM2lpUEFHM0JXd3MyMHFzeTYxT3QwMUV0X0dyaG5ONjktYTl3b24yT1pmQllOUWg5U1o5b2hGRGhWVzBLMVpWZVdLbU9TMTl3TEluYWZsem5jeUFZ?oc=5"
+        },
+        {
+          "productName": "Vaporesso ARMOUR G2 vs DRAG 6 Review: Which Offers Better Control, Battery Life and Performance?",
+          "brand": "Vaporesso",
+          "url": "https://www.igeekphone.com/vaporesso-armour-g2-vs-voopoo-drag-6-review-which-vape-kit-offers-better-control-battery-life-and-performance/"
+        }
+      ],
+      "variantCount": 2
+    },
+    {
       "productName": "Oxva - Xlim Pro 4 Pod Mod",
       "brand": "OXVA",
       "category": "MODURI",
@@ -2196,11 +2283,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-11T18:18:10.000Z",
       "stageEvidenceAt": "2026-11-11T18:18:10.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 609.7,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 633.7,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2217,7 +2304,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0043/9189/5140/files/IMG-20261111-WA0008.jpg?v=1794419365",
           "price": 32.9,
           "currency": null,
@@ -2249,11 +2336,11 @@
       "confidenceTier": "public-signal",
       "eventDate": "2026-11-11T18:16:56.000Z",
       "stageEvidenceAt": "2026-11-11T18:16:56.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
+      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 609.7,
+      "firstSeenAt": "2026-12-08T15:21:02.164Z",
+      "lastSeenAt": "2026-12-08T15:21:02.164Z",
+      "ageHours": 633.7,
       "sourceCount": 1,
       "eligibleSources": 1,
       "sources": [
@@ -2270,7 +2357,7 @@
           "dateConfidence": "catalog-published-at",
           "dateQuality": "shopify-published-at",
           "stage": "prima listare comerciala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
+          "observedAt": "2026-12-08T15:21:02.164Z",
           "image": "https://cdn.shopify.com/s/files/1/0043/9189/5140/files/ModinottoneconconfezioniSkill.png?v=1794420624",
           "price": 150,
           "currency": null,
@@ -2288,128 +2375,20 @@
         }
       ],
       "variantCount": 1
-    },
-    {
-      "productName": "YFTK Stack Armor 510 Drip Tip",
-      "brand": "YFTK",
-      "category": "ACCESORII",
-      "segment": null,
-      "typology": "drip tip",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare comerciala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-08T02:37:21.000Z",
-      "stageEvidenceAt": "2026-11-08T02:37:21.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 697.4,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
-        {
-          "host": "beast-8888.myshopify.com",
-          "url": "https://beast-8888.myshopify.com/products/yftk-stack-armor-510-drip-tip",
-          "title": "YFTK Stack Armor 510 Drip Tip",
-          "sourceType": "clone-retailer-direct",
-          "collector": "direct-catalog",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-11-08T02:37:21.000Z",
-          "dateConfidence": "catalog-published-at",
-          "dateQuality": "shopify-published-at",
-          "stage": "prima listare comerciala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
-          "image": "https://cdn.shopify.com/s/files/1/0730/2719/1103/files/IMG_7326.jpg?v=1794105413",
-          "price": 250,
-          "currency": null,
-          "available": true
-        }
-      ],
-      "id": "43da6e113e9f8e964c64",
-      "familyKey": "ACCESORII|CLONE|stack armor 510 drip tip",
-      "authenticityState": "CLONE",
-      "variants": [
-        {
-          "productName": "YFTK Stack Armor 510 Drip Tip",
-          "brand": "YFTK",
-          "url": "https://beast-8888.myshopify.com/products/yftk-stack-armor-510-drip-tip"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "Vandy Vape Berserker BSKR V2 24mm MTL RTA",
-      "brand": "Vandy Vape",
-      "category": "RTA",
-      "segment": null,
-      "typology": "MTL single",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare comerciala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-07T17:46:49.000Z",
-      "stageEvidenceAt": "2026-11-07T17:46:49.000Z",
-      "firstPublicEvidenceAt": "2026-12-07T14:49:01.675Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-07T14:49:01.675Z",
-      "lastSeenAt": "2026-12-07T14:49:01.675Z",
-      "ageHours": 706.2,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
-        {
-          "host": "beast-8888.myshopify.com",
-          "url": "https://beast-8888.myshopify.com/products/vandy-vape-berserker-bskr-v2-24mm-mtl-rta",
-          "title": "Vandy Vape Berserker BSKR V2 24mm MTL RTA",
-          "sourceType": "clone-retailer-direct",
-          "collector": "direct-catalog",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "evidenceScope": "catalog-publication-date",
-          "eventDate": "2026-11-07T17:46:49.000Z",
-          "dateConfidence": "catalog-published-at",
-          "dateQuality": "shopify-published-at",
-          "stage": "prima listare comerciala datata",
-          "observedAt": "2026-12-07T14:49:01.675Z",
-          "image": "https://cdn.shopify.com/s/files/1/0730/2719/1103/files/IMG_1861.jpg?v=1794073584",
-          "price": 880,
-          "currency": null,
-          "available": true
-        }
-      ],
-      "id": "da9b5831569d46014f3c",
-      "familyKey": "RTA|CLONE|berserker bskr v2",
-      "authenticityState": "CLONE",
-      "variants": [
-        {
-          "productName": "Vandy Vape Berserker BSKR V2",
-          "brand": "Vandy Vape",
-          "url": "https://beast-8888.myshopify.com/products/vandy-vape-berserker-bskr-v2-24mm-mtl-rta"
-        }
-      ],
-      "variantCount": 1
     }
   ],
   "summary": {
-    "total": 15,
-    "allConcrete": 25,
+    "total": 13,
+    "allConcrete": 24,
     "before": 0,
-    "after": 15,
-    "explicitDatedAfter": 15,
+    "after": 13,
+    "explicitDatedAfter": 13,
     "confirmed": 0,
-    "reported": 15,
-    "publicSignals": 10,
+    "reported": 13,
+    "publicSignals": 11,
     "candidatesUnderVerification": 3,
     "categoryEvents": {
-      "MODURI": 13,
-      "ACCESORII": 1,
-      "RTA": 1
+      "MODURI": 13
     }
   },
   "discoveryContextDays": 180,
@@ -2475,6 +2454,6 @@
       "status": "NEEDS_DATE_OR_ETA"
     }
   ],
-  "snapshotReferenceAt": "2026-12-07T04:00:00.000Z",
+  "snapshotReferenceAt": "2026-12-08T04:00:00.000Z",
   "dailyWindowTimezone": "Europe/Bucharest"
 }
