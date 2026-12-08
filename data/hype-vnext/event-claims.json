@@ -1,16 +1,107 @@
 {
-  "count": 74,
+  "count": 80,
   "entitySchemaVersion": 1,
   "entityType": "event_claim",
   "eventTypes": {
-    "FIRST_RETAIL_OBSERVATION": 38,
-    "OFFICIAL_RELEASE": 1,
-    "RETAIL_PROMOTION": 5,
+    "FIRST_RETAIL_OBSERVATION": 14,
+    "PRIOR_EXISTENCE": 8,
+    "RETAIL_PROMOTION": 28,
     "REVIEWER_FIRST_LOOK": 30
   },
-  "generatedAt": "2026-12-08T15:26:22.660Z",
-  "recentReleaseWindowActive": 1,
+  "generatedAt": "2026-12-08T20:21:48.387Z",
+  "recentReleaseWindowActive": 0,
   "rows": [
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare armour s mod gr",
+      "claimedEventAt": "2026-12-01T05:21:49.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_2ec9d6eee343ffe379dcfa47",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_022f845f2dce329cc5b2ac2f",
+      "identityConfidence": {
+        "basis": "product-level source URL",
+        "level": "HIGH",
+        "score": 88
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_ce1244a164dcdea8c68a5201",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
+      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated 2023 product discussion",
+      "claimedEventAt": "2023-04-05T00:00:00.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": false,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 20,
+        "semantic": "UNKNOWN_DATE_SEMANTIC"
+      },
+      "entityType": "event_claim",
+      "eventType": "PRIOR_EXISTENCE",
+      "evidenceId": "ev_74bcf3579f531f2d8221e8cc",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_05e5cdee64cd1f251779d3db",
+      "identityConfidence": {
+        "basis": "product-level source URL",
+        "level": "HIGH",
+        "score": 88
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_f15f11ebb09db462053e72ad",
+      "region": "GLOBAL",
+      "relation": "establishes_prior_existence",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "DISCOVERY_ONLY",
+        "KNOWN_BEFORE_WINDOW",
+        "RELISTING"
+      ],
+      "weightRole": "DISCOVERY_ONLY"
+    },
     {
       "candidateEntityId": null,
       "claimState": "active",
@@ -23,7 +114,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -56,50 +147,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods sq217 skull edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T20:40:57.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_242ebe8f4dc8a13d7aa1ca78",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_084333e1a5013d4954ef43d1",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_74a08e986dd3736d196dda7a",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata top best design pod system 2026 voopoo vmate max 2",
       "claimedEventAt": "2026-11-10T03:54:52.000Z",
       "clocks": {
@@ -109,7 +156,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -142,6 +189,52 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated retailer listing before current 30-day window",
+      "claimedEventAt": "2026-09-28T00:00:00.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 20,
+        "semantic": "UNKNOWN_DATE_SEMANTIC"
+      },
+      "entityType": "event_claim",
+      "eventType": "PRIOR_EXISTENCE",
+      "evidenceId": "ev_5fbc62e5d5d4c91627bdc09a",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_0ba4f5bbd9680ee16a249338",
+      "identityConfidence": {
+        "basis": "product-level source URL",
+        "level": "HIGH",
+        "score": 88
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_6a52069b9c54054ca004351a",
+      "region": "GLOBAL",
+      "relation": "establishes_prior_existence",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "DISCOVERY_ONLY",
+        "KNOWN_BEFORE_WINDOW",
+        "RELISTING"
+      ],
+      "weightRole": "DISCOVERY_ONLY"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata ske air pro pod vape review an ultra-slim design with a 7 000-puff pod system",
       "claimedEventAt": "2026-12-05T09:12:34.000Z",
       "clocks": {
@@ -151,7 +244,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -193,7 +286,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -226,50 +319,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods sq18650 limited edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T19:15:09.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_94a3d985bc6b6f4caa894b9e",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_0f0d4692478dda5dce425944",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_85661bdd1260beb0bb5f42e0",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "promovare recenta pentru model existent nu lansare promovare recenta pentru model existent nu lansare sxk bb style 60w all in one vw box mod 2024",
       "claimedEventAt": "2026-11-26T12:00:00.000Z",
       "clocks": {
@@ -279,7 +328,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 35,
         "semantic": "RETAIL_CAMPAIGN_PUBLICATION"
@@ -314,8 +363,8 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods clutch 21700 limited edition mechanical mod",
-      "claimedEventAt": "2026-11-29T22:58:16.000Z",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq18650 skull edition mechanical squonk mod",
+      "claimedEventAt": "2026-11-29T19:15:09.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
@@ -323,17 +372,17 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_5ed137284f60f487936091f9",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_f5120433befc8638789ae5e9",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_1ad9d0ee7e97d86ec0d2bc17",
+      "id": "cl_1001f940b5327d1e91f7d79d",
       "identityConfidence": {
         "basis": "direct product title match",
         "level": "HIGH",
@@ -341,17 +390,108 @@
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_6a9405f7fe09bb3032da53c3",
+      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "contextualizes",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods clutch x18 limited edition dual 18650 mechanical mod",
+      "claimedEventAt": "2026-11-29T22:58:15.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_d9024500a1d2442c300c865e",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_15d09575e74e4b7268473219",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_f15f11ebb09db462053e72ad",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
+      "claimTextNormalized": "prima listare comerciala datata listare recenta pentru model existent nu lansare uwell caliburn g5 pro pod kit",
+      "claimedEventAt": "2026-11-30T14:47:05.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_cb4d48f4d5b767736ecef9cb",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_19794570c89ab97f6d10c28a",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_6a52069b9c54054ca004351a",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
       ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
@@ -367,7 +507,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -402,6 +542,96 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare armour g gkt",
+      "claimedEventAt": "2026-12-01T02:25:41.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_93e21193c4933e54f605c9fc",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_1eb1c1eaaf607f3bea299d9c",
+      "identityConfidence": {
+        "basis": "product-level source URL",
+        "level": "HIGH",
+        "score": 88
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_93e59e0200d7b0b437f91877",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare luxe x3 sr",
+      "claimedEventAt": "2026-11-30T09:07:11.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_9955999e9f87e40080db25c8",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_1ec8dc6d23ebbf366e15d5b1",
+      "identityConfidence": {
+        "basis": "product-level source URL",
+        "level": "HIGH",
+        "score": 88
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_a46302d0c2431ce5850f7943",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata vaporesso armour g2 vs voopoo drag 6 review which vape kit offers better control battery life and performance",
       "claimedEventAt": "2026-12-07T10:15:55.000Z",
       "clocks": {
@@ -411,7 +641,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -444,6 +674,51 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq217 limited edition mechanical squonk mod",
+      "claimedEventAt": "2026-11-29T20:40:58.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_f112c55097d1f74349123179",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_226ee14b9904fcfed3f9bebf",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_a7c05e157b5f9a18893dbfec",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata geekvape sonder q pod system kit review a compact refillable device with adjustable airflow",
       "claimedEventAt": "2026-12-03T12:27:32.000Z",
       "clocks": {
@@ -453,7 +728,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -486,46 +761,48 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods clutch x18 limited edition dual 18650 mechanical mod",
-      "claimedEventAt": "2026-11-29T22:58:15.000Z",
+      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated 2023 retailer listing",
+      "claimedEventAt": "2023-09-09T00:00:00.000Z",
       "clocks": {
         "forecastBand": "PAST",
-        "historyMemoryActive": true,
+        "historyMemoryActive": false,
         "materialObservedAt": "2026-12-08T15:21:02.164Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
+        "score": 20,
+        "semantic": "UNKNOWN_DATE_SEMANTIC"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_d9024500a1d2442c300c865e",
+      "eventType": "PRIOR_EXISTENCE",
+      "evidenceId": "ev_9cb44c499686129f80689968",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_24a94b7b5847833d86f19b20",
+      "id": "cl_248a2a103c0b64b6330aa935",
       "identityConfidence": {
-        "basis": "direct product title match",
+        "basis": "product-level source URL",
         "level": "HIGH",
-        "score": 96
+        "score": 88
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_f15f11ebb09db462053e72ad",
+      "productId": "pr_ce1244a164dcdea8c68a5201",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "establishes_prior_existence",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "DISCOVERY_ONLY",
+        "KNOWN_BEFORE_WINDOW",
+        "RELISTING"
       ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
+      "weightRole": "DISCOVERY_ONLY"
     },
     {
       "candidateEntityId": null,
@@ -539,7 +816,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -572,50 +849,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata armour g gkt",
-      "claimedEventAt": "2026-12-01T02:25:41.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_b26c173b3a47f269cb603a62",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_29ed958851cc7a3358d0f593",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_bd2f6974ade76f8954d32a6a",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata voopoo drag neo pod mod kit review 3000mah battery 60w output and a new pnp x platform",
       "claimedEventAt": "2026-12-02T08:26:56.000Z",
       "clocks": {
@@ -625,7 +858,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -658,94 +891,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods sq18650 camo splash edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T19:15:10.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_a7c7703c0611b9d85c7b33eb",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_2c5b1245328cd7059ca1b947",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_8fe10269915b4ddc924c7805",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata vast pod 2pcs",
-      "claimedEventAt": "2026-11-24T02:36:11.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_d66e6a9b650c02a3ebe5c1c6",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_2e6daa212988530e74283e70",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_47976c5a62c51d121d4afbfa",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "prima listare comerciala datata listare comerciala datata noutate in verificare aspire gotek pro 2 pod kit",
       "claimedEventAt": "2026-11-18T16:59:50.000Z",
       "clocks": {
@@ -755,7 +900,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -790,6 +935,51 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq217 mechanical squonk mod",
+      "claimedEventAt": "2026-11-29T20:40:57.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_d0a657d8a4cc023fcb8db8fa",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_30e7f14857734d3bf4018732",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_a7c05e157b5f9a18893dbfec",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata lost vape nesa pod system kit review 35w adjustable output 1600mah battery and top-fill design",
       "claimedEventAt": "2026-11-30T08:23:53.000Z",
       "clocks": {
@@ -799,7 +989,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -841,7 +1031,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -876,6 +1066,51 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare luxe x3 gs",
+      "claimedEventAt": "2026-11-30T09:07:12.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_34e309c223dfe7ce4ab1ef22",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_3371b1ba63ec6715783d49c8",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_a46302d0c2431ce5850f7943",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata joyetech widewick-c review 1100mah removable battery pod kit - igeekphone.com",
       "claimedEventAt": "2026-11-27T08:50:46.000Z",
       "clocks": {
@@ -885,7 +1120,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -918,94 +1153,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata armour g r",
-      "claimedEventAt": "2026-12-01T02:35:47.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_446e0e7bf6148192248c1451",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_382d392d721ec79a36940309",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_485f45cbadac612bf9e0e0d2",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata luxe x3 fp",
-      "claimedEventAt": "2026-11-30T09:07:10.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_b1f0c6db23de2e667d0ee2cb",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_38deab40287389d5cd895835",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_384c66a0bfae550d34b0d0ef",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "promovare recenta pentru model existent nu lansare promovare recenta pentru model existent nu lansare mechvape paramour v2 100w vw sbs box mod",
       "claimedEventAt": "2026-11-26T12:00:00.000Z",
       "clocks": {
@@ -1015,7 +1162,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 35,
         "semantic": "RETAIL_CAMPAIGN_PUBLICATION"
@@ -1059,7 +1206,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1101,7 +1248,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1134,50 +1281,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata armour s mod cbr",
-      "claimedEventAt": "2026-12-01T05:21:48.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_d12dd5f9efcb274afaaf9983",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_4255e9978dce2e730bb1cede",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_edfe6083a73cd54b847350f3",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata smok arco s2 pod system kit review a replaceable battery changes the pod vape formula",
       "claimedEventAt": "2026-11-12T08:25:03.000Z",
       "clocks": {
@@ -1187,7 +1290,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1220,6 +1323,51 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods clutch 21700 limited edition mechanical mod",
+      "claimedEventAt": "2026-11-29T22:58:16.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_5ed137284f60f487936091f9",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_436e5524c3d6dfceeb402cc6",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_6a9405f7fe09bb3032da53c3",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "prima prezentare publica listare comerciala datata noutate in verificare oxva xlim pro 4 unboxing first look sleek design large hd display",
       "claimedEventAt": "2026-11-21T06:31:44.000Z",
       "clocks": {
@@ -1229,7 +1377,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1264,8 +1412,8 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata luxe x3 gs",
-      "claimedEventAt": "2026-11-30T09:07:12.000Z",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare armour s mod s",
+      "claimedEventAt": "2026-12-01T05:21:50.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
@@ -1273,17 +1421,17 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_34e309c223dfe7ce4ab1ef22",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_ba70b5c04e4ae20ce4b87077",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_45d11b3ba9f628a556d6edd1",
+      "id": "cl_4d74aab81cbe6406a4817528",
       "identityConfidence": {
         "basis": "direct product title match",
         "level": "HIGH",
@@ -1291,68 +1439,116 @@
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_ce1244a164dcdea8c68a5201",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare luxe x3 gsk",
+      "claimedEventAt": "2026-11-30T09:07:09.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_3c2ed82db4e7559714bb087a",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_4e320d0faa86e5807b4c5996",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
       "productId": "pr_a46302d0c2431ce5850f7943",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "contextualizes",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "NOT_A_RELEASE",
+        "RELISTING"
       ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods sq217 limited edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T20:40:58.000Z",
+      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated 2020 sq217 listing conservative year-end bound",
+      "claimedEventAt": "2020-12-31T00:00:00.000Z",
       "clocks": {
         "forecastBand": "PAST",
-        "historyMemoryActive": true,
+        "historyMemoryActive": false,
         "materialObservedAt": "2026-12-08T15:21:02.164Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
+        "score": 20,
+        "semantic": "UNKNOWN_DATE_SEMANTIC"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_21509d013f65a058e9b0cf6d",
+      "eventType": "PRIOR_EXISTENCE",
+      "evidenceId": "ev_92b92d9caf728fbe10f52b90",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_4b210842636cd4f6dd8da250",
+      "id": "cl_4e7d69f61424b9e9543d852f",
       "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
+        "basis": "current canonical product association",
+        "level": "MEDIUM",
+        "score": 72
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_7839df97237855311017696e",
+      "productId": "pr_a7c05e157b5f9a18893dbfec",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "establishes_prior_existence",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "DISCOVERY_ONLY",
+        "KNOWN_BEFORE_WINDOW",
+        "RELISTING"
       ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
+      "weightRole": "DISCOVERY_ONLY"
     },
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods sq217 mechanical squonk mod",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq217 skull edition mechanical squonk mod",
       "claimedEventAt": "2026-11-29T20:40:57.000Z",
       "clocks": {
         "forecastBand": "PAST",
@@ -1361,17 +1557,17 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_00e3ed9b2e4b5fe018294bff",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_62d8e5cba119162c1fd210b5",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_50e515f93011d763eb8a573e",
+      "id": "cl_51993853bca0f11a92e9958c",
       "identityConfidence": {
         "basis": "direct product title match",
         "level": "HIGH",
@@ -1379,25 +1575,26 @@
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_7839df97237855311017696e",
+      "productId": "pr_a7c05e157b5f9a18893dbfec",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "contextualizes",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "NOT_A_RELEASE",
+        "RELISTING"
       ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods sq18650 24mm mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T19:15:08.000Z",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare armour s mod cbl",
+      "claimedEventAt": "2026-12-01T05:21:48.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
@@ -1405,78 +1602,82 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_0ae39274e9fbe4a5db5c3dfe",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_aa9416312055d0efadcd151d",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_615656104bceb723a34fc09a",
+      "id": "cl_5b799fd5f4dd22f636e900c5",
       "identityConfidence": {
-        "basis": "direct product title match",
+        "basis": "product-level source URL",
         "level": "HIGH",
-        "score": 96
+        "score": 88
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_85661bdd1260beb0bb5f42e0",
+      "productId": "pr_ce1244a164dcdea8c68a5201",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "contextualizes",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "NOT_A_RELEASE",
+        "RELISTING"
       ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "lansat lansat vape kits 2026 starter pod mod tank kits vaporesso official",
-      "claimedEventAt": "2026-12-03T01:38:00.000Z",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare armour g r",
+      "claimedEventAt": "2026-12-01T02:35:47.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-03T01:38:00.000Z",
-        "recentReleaseWindowActive": true,
-        "signalWindowActive": true
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
-        "score": 72,
-        "semantic": "OBSERVED_RELEASE_CLAIM"
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "OFFICIAL_RELEASE",
-      "evidenceId": "ev_3465cc16151bff74030b188c",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_7a3f0205362f23d4422df775",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_64cc5d2c6b3cf6bf5fc3186d",
+      "id": "cl_5d75889960985da7d5c2c423",
       "identityConfidence": {
-        "basis": "direct product title match",
+        "basis": "product-level source URL",
         "level": "HIGH",
-        "score": 96
+        "score": 88
       },
       "migration": {
-        "legacyDateConfidence": "release-observed",
-        "legacyStage": "RELEASED",
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-03T01:38:00.000Z",
-      "productId": "pr_9c0b8a2dd1fb141e4396b7fc",
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_93e59e0200d7b0b437f91877",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "contextualizes",
       "schemaVersion": 1,
-      "sourcePublishedAt": "2026-12-03T01:38:00.000Z",
-      "warnings": [],
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
     {
@@ -1491,7 +1692,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1533,7 +1734,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1575,7 +1776,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1619,7 +1820,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1661,7 +1862,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1694,8 +1895,8 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods sq18650 skull edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T19:15:09.000Z",
+      "claimTextNormalized": "prima listare comerciala datata listare recenta pentru model existent nu lansare uwell caliburn g5 pro pod kit",
+      "claimedEventAt": "2026-11-20T15:08:58.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
@@ -1703,17 +1904,17 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_f5120433befc8638789ae5e9",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_cda1d74a069d09d65d3690da",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_7448d199aa8d3d2c1553a638",
+      "id": "cl_7436198858cbb662f3dbf2da",
       "identityConfidence": {
         "basis": "direct product title match",
         "level": "HIGH",
@@ -1721,17 +1922,18 @@
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
+      "productId": "pr_6a52069b9c54054ca004351a",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "contextualizes",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "NOT_A_RELEASE",
+        "RELISTING"
       ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
@@ -1747,7 +1949,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1780,6 +1982,98 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated 2024 manufacturer announcement",
+      "claimedEventAt": "2024-09-25T00:00:00.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": false,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 20,
+        "semantic": "UNKNOWN_DATE_SEMANTIC"
+      },
+      "entityType": "event_claim",
+      "eventType": "PRIOR_EXISTENCE",
+      "evidenceId": "ev_fb3a98a9f891954e39c34392",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_759c54f172263fd600c95f6b",
+      "identityConfidence": {
+        "basis": "product-level source URL",
+        "level": "HIGH",
+        "score": 88
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_93e59e0200d7b0b437f91877",
+      "region": "GLOBAL",
+      "relation": "establishes_prior_existence",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "DISCOVERY_ONLY",
+        "KNOWN_BEFORE_WINDOW",
+        "RELISTING"
+      ],
+      "weightRole": "DISCOVERY_ONLY"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
+      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare manufacturer page carries a 2021 date conservative year-end bound",
+      "claimedEventAt": "2021-12-31T00:00:00.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": false,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 20,
+        "semantic": "UNKNOWN_DATE_SEMANTIC"
+      },
+      "entityType": "event_claim",
+      "eventType": "PRIOR_EXISTENCE",
+      "evidenceId": "ev_88e8d5f622fdb13c747f5823",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_77141d6f3661cde70f5ba27b",
+      "identityConfidence": {
+        "basis": "product-level source URL",
+        "level": "HIGH",
+        "score": 88
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
+      "region": "GLOBAL",
+      "relation": "establishes_prior_existence",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "DISCOVERY_ONLY",
+        "KNOWN_BEFORE_WINDOW",
+        "RELISTING"
+      ],
+      "weightRole": "DISCOVERY_ONLY"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata oxva xlim go lite vs sp2s sen x open pod kit review which open pod system makes more sense",
       "claimedEventAt": "2026-12-01T13:12:56.000Z",
       "clocks": {
@@ -1789,7 +2083,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1831,7 +2125,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1875,7 +2169,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1908,50 +2202,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata luxe x3 sr",
-      "claimedEventAt": "2026-11-30T09:07:11.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_0365813277d3f0d6324bb5ec",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_85b910d816c903b19ae4debb",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_83d908393c98c3d378b290d9",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata oxva xlim go lite vs sp2s sen x open pod kit review which open pod system makes more sense",
       "claimedEventAt": "2026-12-01T13:12:56.000Z",
       "clocks": {
@@ -1961,7 +2211,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2003,7 +2253,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -2047,7 +2297,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2089,7 +2339,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2133,7 +2383,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2175,7 +2425,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 35,
         "semantic": "RETAIL_CAMPAIGN_PUBLICATION"
@@ -2219,7 +2469,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2254,8 +2504,8 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata signature mods sq217 camo splash mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T20:40:58.000Z",
+      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated product launch report",
+      "claimedEventAt": "2026-01-19T00:00:00.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
@@ -2263,43 +2513,45 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
+        "score": 20,
+        "semantic": "UNKNOWN_DATE_SEMANTIC"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_194a6641c75b98d3db7fcf3f",
+      "eventType": "PRIOR_EXISTENCE",
+      "evidenceId": "ev_8a8a9382b8dc21969e17b8bb",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_a29d77771a59ffe6c6d24b62",
+      "id": "cl_a54055255cb9c6e0998b17d7",
       "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
+        "basis": "current canonical product association",
+        "level": "MEDIUM",
+        "score": 72
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_a7c05e157b5f9a18893dbfec",
+      "productId": "pr_a46302d0c2431ce5850f7943",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "establishes_prior_existence",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "DISCOVERY_ONLY",
+        "KNOWN_BEFORE_WINDOW",
+        "RELISTING"
       ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
+      "weightRole": "DISCOVERY_ONLY"
     },
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata armour g s",
-      "claimedEventAt": "2026-12-01T04:41:17.000Z",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq18650 camo splash edition mechanical squonk mod",
+      "claimedEventAt": "2026-11-29T19:15:10.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
@@ -2307,17 +2559,17 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_e450439c16fa7f85c7a004c5",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_d38816ea0f9c7f74a48c277d",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_a8de6884a79784c97117b88a",
+      "id": "cl_ad4fad2a13cd277578ab0166",
       "identityConfidence": {
         "basis": "direct product title match",
         "level": "HIGH",
@@ -2325,61 +2577,18 @@
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_93e59e0200d7b0b437f91877",
+      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "contextualizes",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata armour s mod gr",
-      "claimedEventAt": "2026-12-01T05:21:49.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_31c4395459d87b1706d17480",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_adffc4dec5d64b10e314266d",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_1637a2810a5bb0ebd86ec466",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "NOT_A_RELEASE",
+        "RELISTING"
       ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
@@ -2395,7 +2604,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2428,50 +2637,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata armour s mod cbl",
-      "claimedEventAt": "2026-12-01T05:21:48.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_192c08b678bff901d360b17b",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_b29fc8e2b77c77bbfa51253a",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_fcbb5151e7ed35f0bbe50b65",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "prima listare comerciala datata listare comerciala datata noutate in verificare aspire gotek one pod kit",
       "claimedEventAt": "2026-12-04T16:11:44.000Z",
       "clocks": {
@@ -2481,7 +2646,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -2516,6 +2681,51 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq18650 limited edition mechanical squonk mod",
+      "claimedEventAt": "2026-11-29T19:15:09.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_2cd0f3082ce9af0e0853af88",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_b5d238b7463c60be2d206b9d",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata oxva xlim go lite vs sp2s sen x open pod kit comparison - igeekphone.com",
       "claimedEventAt": "2026-12-01T13:12:56.000Z",
       "clocks": {
@@ -2525,7 +2735,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2567,7 +2777,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2609,7 +2819,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -2644,6 +2854,51 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq217 camo splash mechanical squonk mod",
+      "claimedEventAt": "2026-11-29T20:40:58.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_194a6641c75b98d3db7fcf3f",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_c3d61a52afe77222730772d3",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_a7c05e157b5f9a18893dbfec",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata smok arco digi lite pod kit review display adjustable power and airflow",
       "claimedEventAt": "2026-12-07T09:35:48.000Z",
       "clocks": {
@@ -2653,7 +2908,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2686,50 +2941,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata luxe x3 gsk",
-      "claimedEventAt": "2026-11-30T09:07:09.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_1a2c39b38613c252817a1a33",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_c752d0ed2c6b5e30322e6e14",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_e9e0048b5ad6d77f79ca31a5",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "prima listare comerciala datata listare comerciala datata noutate in verificare geekvape sonder q max pod vape kit",
       "claimedEventAt": "2026-11-20T17:14:41.000Z",
       "clocks": {
@@ -2739,7 +2950,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -2783,7 +2994,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2827,7 +3038,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 35,
         "semantic": "RETAIL_CAMPAIGN_PUBLICATION"
@@ -2862,8 +3073,8 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata armour s mod s",
-      "claimedEventAt": "2026-12-01T05:21:50.000Z",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare luxe x3 fp",
+      "claimedEventAt": "2026-11-30T09:07:10.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
@@ -2871,43 +3082,44 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_ba70b5c04e4ae20ce4b87077",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_123088488065363343bbc6f2",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_cfca8f48ed3cc90a9e41b9f9",
+      "id": "cl_d449cddb48d994f88cdb2a48",
       "identityConfidence": {
-        "basis": "direct product title match",
+        "basis": "product-level source URL",
         "level": "HIGH",
-        "score": 96
+        "score": 88
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_ce1244a164dcdea8c68a5201",
+      "productId": "pr_a46302d0c2431ce5850f7943",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "contextualizes",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "NOT_A_RELEASE",
+        "RELISTING"
       ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare comerciala datata prima listare comerciala datata uwell caliburn g5 pro pod kit",
-      "claimedEventAt": "2026-11-30T14:47:05.000Z",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare armour s mod cbr",
+      "claimedEventAt": "2026-12-01T05:21:48.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
@@ -2915,17 +3127,62 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_cb4d48f4d5b767736ecef9cb",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_6ccec9633f83617799efaa92",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_d76c10e9359b3c6ab3db43af",
+      "id": "cl_d9df33ab540bf02bd671eb24",
+      "identityConfidence": {
+        "basis": "product-level source URL",
+        "level": "HIGH",
+        "score": 88
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_ce1244a164dcdea8c68a5201",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq18650 24mm mechanical squonk mod",
+      "claimedEventAt": "2026-11-29T19:15:08.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_ec9cdecda2668aeb7a16c5de",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_dc9cb88985c7365c2ca5315d",
       "identityConfidence": {
         "basis": "direct product title match",
         "level": "HIGH",
@@ -2933,17 +3190,18 @@
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
+        "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
       "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_6a52069b9c54054ca004351a",
+      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
       "region": "GLOBAL",
-      "relation": "supports",
+      "relation": "contextualizes",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+        "NOT_A_RELEASE",
+        "RELISTING"
       ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
@@ -2959,7 +3217,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -3001,7 +3259,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -3034,50 +3292,6 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare comerciala datata prima listare comerciala datata uwell caliburn g5 pro pod kit",
-      "claimedEventAt": "2026-11-20T15:08:58.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-08T15:21:02.164Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-08T15:26:22.660Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "FIRST_RETAIL_OBSERVATION",
-      "evidenceId": "ev_cda1d74a069d09d65d3690da",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_ebec82197fa1a4c86d5f0afa",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "FIRST_RETAIL",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-08T15:21:02.164Z",
-      "productId": "pr_6a52069b9c54054ca004351a",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "prima listare comerciala datata listare comerciala datata noutate in verificare mech mod skill - svoemesto x vapersmd",
       "claimedEventAt": "2026-11-11T18:16:56.000Z",
       "clocks": {
@@ -3087,7 +3301,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -3122,6 +3336,51 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare armour g s",
+      "claimedEventAt": "2026-12-01T04:41:17.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "RETAIL_PROMOTION",
+      "evidenceId": "ev_e450439c16fa7f85c7a004c5",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_f5dbb892c91c141f1c13fceb",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_93e59e0200d7b0b437f91877",
+      "region": "GLOBAL",
+      "relation": "contextualizes",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "NOT_A_RELEASE",
+        "RELISTING"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "promovare recenta pentru model existent nu lansare promovare recenta pentru model existent nu lansare thunder cloud bonza pro mech mod new colors",
       "claimedEventAt": "2026-11-26T12:00:00.000Z",
       "clocks": {
@@ -3131,7 +3390,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 35,
         "semantic": "RETAIL_CAMPAIGN_PUBLICATION"
@@ -3166,6 +3425,52 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated 2020 product discussion",
+      "claimedEventAt": "2020-01-23T00:00:00.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": false,
+        "materialObservedAt": "2026-12-08T15:21:02.164Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-08T20:21:48.387Z",
+      "dateConfidence": {
+        "score": 20,
+        "semantic": "UNKNOWN_DATE_SEMANTIC"
+      },
+      "entityType": "event_claim",
+      "eventType": "PRIOR_EXISTENCE",
+      "evidenceId": "ev_d0e42ab8c91517db0412ccb4",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_f8893e372923b5532fa3a890",
+      "identityConfidence": {
+        "basis": "product-level source URL",
+        "level": "HIGH",
+        "score": 88
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "RETAIL_PROMOTION",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-08T15:21:02.164Z",
+      "productId": "pr_6a9405f7fe09bb3032da53c3",
+      "region": "GLOBAL",
+      "relation": "establishes_prior_existence",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "DISCOVERY_ONLY",
+        "KNOWN_BEFORE_WINDOW",
+        "RELISTING"
+      ],
+      "weightRole": "DISCOVERY_ONLY"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata vaporesso armour g2 vs voopoo drag 6 full comparison - igeekphone.com",
       "claimedEventAt": "2026-11-16T08:00:00.000Z",
       "clocks": {
@@ -3175,7 +3480,7 @@
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-08T15:26:22.660Z",
+      "createdAt": "2026-12-08T20:21:48.387Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -3207,28 +3512,28 @@
     }
   ],
   "schemaVersion": "hype-vnext.phase1.v1",
-  "signalWindowActive": 1,
+  "signalWindowActive": 0,
   "sourceSnapshots": {
     "data/market-hype-evidence-2026.json": {
-      "sha256": "15663bdcca0405739de8f9e80c7d9bbf18f428846961313cc363802cd5ef653e"
+      "sha256": "5d3081c3e35a5ee867be73267cdc55fc1e1d24fcce5e08430e8135640de3045d"
     },
     "data/market-hype-heartbeat-2026.json": {
-      "sha256": "f26bea2026d458d39beb29f000f43bd601ed26690bea43e7233075b61b9c040d"
+      "sha256": "63c6ccaefc11143780e8abebc35446337bbc579962a8300b1ee796509805a1ab"
     },
     "data/market-hype-heartbeat-evidence-2026.json": {
-      "sha256": "bf18aedfb391b55c65dd7d7b92db21cf6f8831c7415fdc69a07b3895f30f356a"
+      "sha256": "d78399138a85d04d7f0c83589603e46603dc2271079aab8ffe45d84fca3c8341"
     },
     "data/market-hype-known-history-2026.json": {
-      "sha256": "f7ca724f48cf1879541a213ca86da523dd1b600e88cb8ad7c6deb21afdc8d774"
+      "sha256": "b406c61d5a7dd66b8191937408bd518ccd09842add20b144450cfe2c4590da83"
     },
     "data/market-hype-pods-2026.json": {
-      "sha256": "bd92dc22757fef967d0d48d871b298af535a3c0a45dc7dc5d7e4237ebe41430f"
+      "sha256": "03296aae80cf3a2599b78b1a2c894d36847a077f975eb1d1c422f6be1b56a91a"
     },
     "data/market-hype-products-2026.json": {
-      "sha256": "07ce499b0cb1cac65e337bf38e3cd000c9c8d125f9b8cccd2cdff90a090c16be"
+      "sha256": "5910163c49ed31699da23ddb0eb8c354fd5e3b80fc18c450cda69db56d643d11"
     },
     "data/market-hype-radar-2026.json": {
-      "sha256": "f27ce5fb1c98c6c9fdec1cc84fb19a6c5f5f29dad92a0f6325b05c4917793746"
+      "sha256": "3ef5303370a235e660ed171b375d5987434f37e381f93a0f1b8f6b7ce5cf54fe"
     },
     "data/market-hype-retail-memory-2026.json": {
       "sha256": "d86c742fa3b17182a0468af74262395ab3d1ffe986dab9c2dcfcb7b0f2c432c6"

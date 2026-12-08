@@ -3,7 +3,7 @@
   "scopeYear": 2026,
   "scope": "GLOBAL RTA + clone RTA",
   "windowDays": 30,
-  "generatedAt": "2026-12-08T15:26:22.543Z",
+  "generatedAt": "2026-12-08T20:21:48.295Z",
   "pendingRefresh": false,
   "truth": {
     "productLevelOnly": true,
@@ -1055,9 +1055,9 @@
         "queued": 3
       },
       "MODURI": {
-        "monitored": 21,
-        "events": 13,
-        "signals": 8,
+        "monitored": 13,
+        "events": 0,
+        "signals": 13,
         "queued": 0
       },
       "ACCESORII": {
@@ -1121,68 +1121,24 @@
       "variantCount": 1
     },
     {
-      "productName": "Vape Kits 2026: Starter, Pod, Mod & Tank Kits",
-      "brand": "",
-      "category": "MODURI",
-      "typology": "dual battery",
-      "window": "after",
-      "stage": "RELEASED",
-      "stageLabel": "lansat",
-      "eventDate": "2026-12-03T01:38:00.000Z",
-      "dateConfidence": "release-observed",
-      "firstSeenAt": "2026-12-03T01:38:00.000Z",
-      "lastSeenAt": "2026-12-08T08:56:00.000Z",
-      "ageHours": 122.4,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
-        {
-          "sourceType": "manufacturer-official",
-          "host": "store.vaporesso.com",
-          "url": "https://store.vaporesso.com/collections/vape-kits",
-          "title": "Vape Kits 2026: Starter, Pod, Mod & Tank Kits | Vaporesso Official",
-          "publishedAt": "2026-12-03T01:38:00.000Z",
-          "eventDate": "2026-12-03T01:38:00.000Z",
-          "stage": "lansat",
-          "decisionEligible": true,
-          "discoveryOnly": false,
-          "dateConfidence": "release-observed"
-        }
-      ],
-      "id": "57d634eba8fb6ea2b9fa",
-      "stageEvidenceAt": "2026-12-03T01:38:00.000Z",
-      "confidenceTier": "reported",
-      "familyKey": "MODURI|AUTHENTIC|kits 2026 starter kits",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Vaporesso Kits 2026: Starter,, & Kits",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/collections/vape-kits"
-        }
-      ],
-      "variantCount": 1,
-      "firstPublicEvidenceAt": "2026-12-03T01:38:00.000Z"
-    },
-    {
       "productName": "ARMOUR S Mod (S)",
       "brand": "Vaporesso",
       "category": "MODURI",
       "segment": null,
       "typology": "single battery",
       "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-12-01T05:21:50.000Z",
-      "stageEvidenceAt": "2026-12-01T05:21:50.000Z",
+      "stage": "RETAIL_PROMOTION",
+      "stageLabel": "listare recentă pentru model existent, nu lansare",
+      "signalKind": "recent-listing-known-model",
+      "confidenceTier": "public-signal",
+      "eventDate": "2026-12-01T05:21:48.000Z",
+      "stageEvidenceAt": "2026-12-01T05:21:48.000Z",
       "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
       "firstSeenAt": "2026-12-08T15:21:02.164Z",
       "lastSeenAt": "2026-12-08T15:21:02.164Z",
       "ageHours": 166.6,
-      "sourceCount": 1,
+      "sourceCount": 5,
       "eligibleSources": 1,
       "sources": [
         {
@@ -1203,41 +1159,19 @@
           "price": 36.9,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "08e3065328b7152129d3",
-      "familyKey": "MODURI|AUTHENTIC|vaporesso|armour s s",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
+        },
         {
-          "productName": "Vaporesso ARMOUR S (S)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/armour-s-mod-s"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "ARMOUR S Mod (GR)",
-      "brand": "Vaporesso",
-      "category": "MODURI",
-      "segment": null,
-      "typology": "single battery",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-12-01T05:21:49.000Z",
-      "stageEvidenceAt": "2026-12-01T05:21:49.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 166.6,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+          "host": "sourcemore.com",
+          "url": "https://www.sourcemore.com/vaporesso-armour-s-mod.html",
+          "title": "Dated 2023 retailer listing",
+          "sourceType": "prior-existence-evidence",
+          "decisionEligible": false,
+          "discoveryOnly": true,
+          "eventDate": "2023-09-09T00:00:00.000Z",
+          "dateConfidence": "prior-public-evidence",
+          "stage": "model existent înaintea ferestrei active",
+          "collector": "known-history"
+        },
         {
           "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/products/armour-s-mod-gr",
@@ -1256,41 +1190,7 @@
           "price": 36.9,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "8a7f094aada7db5c2510",
-      "familyKey": "MODURI|AUTHENTIC|vaporesso|armour s gr",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Vaporesso ARMOUR S (GR)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/armour-s-mod-gr"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "ARMOUR S Mod (CBR)",
-      "brand": "Vaporesso",
-      "category": "MODURI",
-      "segment": null,
-      "typology": "single battery",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-12-01T05:21:48.000Z",
-      "stageEvidenceAt": "2026-12-01T05:21:48.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 166.6,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+        },
         {
           "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/products/armour-s-mod-cbr",
@@ -1309,41 +1209,7 @@
           "price": 36.9,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "f9e25bfc57a5b241c4a8",
-      "familyKey": "MODURI|AUTHENTIC|vaporesso|armour s cbr",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Vaporesso ARMOUR S (CBR)",
-          "brand": "Vaporesso",
-          "url": "https://store.vaporesso.com/products/armour-s-mod-cbr"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "ARMOUR S Mod (CBL)",
-      "brand": "Vaporesso",
-      "category": "MODURI",
-      "segment": null,
-      "typology": "single battery",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-12-01T05:21:48.000Z",
-      "stageEvidenceAt": "2026-12-01T05:21:48.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 166.6,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+        },
         {
           "host": "store.vaporesso.com",
           "url": "https://store.vaporesso.com/products/armour-s-mod-cbl",
@@ -1364,17 +1230,38 @@
           "available": false
         }
       ],
-      "id": "9a9acdafaed277d8fffc",
-      "familyKey": "MODURI|AUTHENTIC|vaporesso|armour s cbl",
+      "id": "d6f11765cdbec799beb7",
+      "familyKey": "MODURI|AUTHENTIC|vaporesso|armour s",
       "authenticityState": "AUTHENTIC",
       "variants": [
+        {
+          "productName": "Vaporesso ARMOUR S (S)",
+          "brand": "Vaporesso",
+          "url": "https://store.vaporesso.com/products/armour-s-mod-s"
+        },
+        {
+          "productName": "Vaporesso ARMOUR S (GR)",
+          "brand": "Vaporesso",
+          "url": "https://store.vaporesso.com/products/armour-s-mod-gr"
+        },
+        {
+          "productName": "Vaporesso ARMOUR S (CBR)",
+          "brand": "Vaporesso",
+          "url": "https://store.vaporesso.com/products/armour-s-mod-cbr"
+        },
         {
           "productName": "Vaporesso ARMOUR S (CBL)",
           "brand": "Vaporesso",
           "url": "https://store.vaporesso.com/products/armour-s-mod-cbl"
         }
       ],
-      "variantCount": 1
+      "variantCount": 4,
+      "knownBeforeWindowAt": "2023-09-09T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://www.sourcemore.com/vaporesso-armour-s-mod.html",
+      "lifecycleEvidence": [
+        "after",
+        "RETAIL_PROMOTION"
+      ]
     },
     {
       "productName": "Signature Mods Clutch 21700 Limited Edition Mechanical Mod",
@@ -1383,10 +1270,10 @@
       "segment": null,
       "typology": "single battery",
       "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
+      "stage": "RETAIL_PROMOTION",
+      "stageLabel": "listare recentă pentru model existent, nu lansare",
+      "signalKind": "recent-listing-known-model",
+      "confidenceTier": "public-signal",
       "eventDate": "2026-11-29T22:58:16.000Z",
       "stageEvidenceAt": "2026-11-29T22:58:16.000Z",
       "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
@@ -1394,7 +1281,7 @@
       "firstSeenAt": "2026-12-08T15:21:02.164Z",
       "lastSeenAt": "2026-12-08T15:21:02.164Z",
       "ageHours": 197,
-      "sourceCount": 1,
+      "sourceCount": 2,
       "eligibleSources": 1,
       "sources": [
         {
@@ -1415,10 +1302,22 @@
           "price": 130,
           "currency": null,
           "available": true
+        },
+        {
+          "host": "forum.planetofthevapes.co.uk",
+          "url": "https://forum.planetofthevapes.co.uk/threads/clutch-21700-mechanical-box-mod-by-signature-tips-x-mike-vapes-x-dovpo-tech.191629/",
+          "title": "Dated 2020 product discussion",
+          "sourceType": "prior-existence-evidence",
+          "decisionEligible": false,
+          "discoveryOnly": true,
+          "eventDate": "2020-01-23T00:00:00.000Z",
+          "dateConfidence": "prior-public-evidence",
+          "stage": "model existent înaintea ferestrei active",
+          "collector": "known-history"
         }
       ],
-      "id": "5399047d3778d2eaba39",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|mods clutch",
+      "id": "5fe2818b8296854147c2",
+      "familyKey": "MODURI|AUTHENTIC|signature tips|clutch",
       "authenticityState": "AUTHENTIC",
       "variants": [
         {
@@ -1427,7 +1326,9 @@
           "url": "https://www.signaturetips.com/products/signature-mods-clutch-21700-limited-edition-mechanical-mod"
         }
       ],
-      "variantCount": 1
+      "variantCount": 1,
+      "knownBeforeWindowAt": "2020-01-23T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://forum.planetofthevapes.co.uk/threads/clutch-21700-mechanical-box-mod-by-signature-tips-x-mike-vapes-x-dovpo-tech.191629/"
     },
     {
       "productName": "Signature Mods Clutch X18 Limited Edition Dual 18650 Mechanical Mod",
@@ -1436,10 +1337,10 @@
       "segment": null,
       "typology": "dual battery",
       "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
+      "stage": "RETAIL_PROMOTION",
+      "stageLabel": "listare recentă pentru model existent, nu lansare",
+      "signalKind": "recent-listing-known-model",
+      "confidenceTier": "public-signal",
       "eventDate": "2026-11-29T22:58:15.000Z",
       "stageEvidenceAt": "2026-11-29T22:58:15.000Z",
       "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
@@ -1447,7 +1348,7 @@
       "firstSeenAt": "2026-12-08T15:21:02.164Z",
       "lastSeenAt": "2026-12-08T15:21:02.164Z",
       "ageHours": 197,
-      "sourceCount": 1,
+      "sourceCount": 2,
       "eligibleSources": 1,
       "sources": [
         {
@@ -1468,10 +1369,22 @@
           "price": 99.99,
           "currency": null,
           "available": true
+        },
+        {
+          "host": "forum.planetofthevapes.co.uk",
+          "url": "https://forum.planetofthevapes.co.uk/threads/signature-mods-dovpo-clutch-x18.216651/",
+          "title": "Dated 2023 product discussion",
+          "sourceType": "prior-existence-evidence",
+          "decisionEligible": false,
+          "discoveryOnly": true,
+          "eventDate": "2023-04-05T00:00:00.000Z",
+          "dateConfidence": "prior-public-evidence",
+          "stage": "model existent înaintea ferestrei active",
+          "collector": "known-history"
         }
       ],
-      "id": "449abb5cd7814409b75f",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|mods clutch x18",
+      "id": "e9b34f43f3c902f88434",
+      "familyKey": "MODURI|AUTHENTIC|signature tips|clutch x18",
       "authenticityState": "AUTHENTIC",
       "variants": [
         {
@@ -1480,7 +1393,9 @@
           "url": "https://www.signaturetips.com/products/signature-mods-clutch-x18-limited-edition-mechanical-mod"
         }
       ],
-      "variantCount": 1
+      "variantCount": 1,
+      "knownBeforeWindowAt": "2023-04-05T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://forum.planetofthevapes.co.uk/threads/signature-mods-dovpo-clutch-x18.216651/"
     },
     {
       "productName": "Signature Mods SQ217 Camo & Splash Mechanical Squonk Mod",
@@ -1489,18 +1404,18 @@
       "segment": null,
       "typology": "squonk",
       "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-29T20:40:58.000Z",
-      "stageEvidenceAt": "2026-11-29T20:40:58.000Z",
+      "stage": "RETAIL_PROMOTION",
+      "stageLabel": "listare recentă pentru model existent, nu lansare",
+      "signalKind": "recent-listing-known-model",
+      "confidenceTier": "public-signal",
+      "eventDate": "2026-11-29T20:40:57.000Z",
+      "stageEvidenceAt": "2026-11-29T20:40:57.000Z",
       "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
       "firstSeenAt": "2026-12-08T15:21:02.164Z",
       "lastSeenAt": "2026-12-08T15:21:02.164Z",
       "ageHours": 199.3,
-      "sourceCount": 1,
+      "sourceCount": 5,
       "eligibleSources": 1,
       "sources": [
         {
@@ -1521,41 +1436,19 @@
           "price": 235,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "4bccd22cc0e4a792f0cb",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|mods sq217 camo splash",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
+        },
         {
-          "productName": "Signature Tips Mods SQ217 Camo & Splash",
-          "brand": "Signature Tips",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq217-camo-splash-mechanical-squonk-mod"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "Signature Mods SQ217 Skull Edition Mechanical Squonk Mod",
-      "brand": "Signature Tips",
-      "category": "MODURI",
-      "segment": null,
-      "typology": "squonk",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-29T20:40:57.000Z",
-      "stageEvidenceAt": "2026-11-29T20:40:57.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 199.3,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+          "host": "reddit.com",
+          "url": "https://www.reddit.com/r/ecigclassifieds/comments/if8rx3/",
+          "title": "Dated 2020 SQ217 listing; conservative year-end bound",
+          "sourceType": "prior-existence-evidence",
+          "decisionEligible": false,
+          "discoveryOnly": true,
+          "eventDate": "2020-12-31T00:00:00.000Z",
+          "dateConfidence": "prior-public-evidence",
+          "stage": "model existent înaintea ferestrei active",
+          "collector": "known-history"
+        },
         {
           "host": "signaturetips.com",
           "url": "https://www.signaturetips.com/products/signature-mods-sq217-skull-edition-mechanical-squonk-mod",
@@ -1574,41 +1467,7 @@
           "price": 175,
           "currency": null,
           "available": false
-        }
-      ],
-      "id": "ea3778bce87892dd563b",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|mods sq217 skull edition",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Signature Tips Mods SQ217 Skull Edition",
-          "brand": "Signature Tips",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq217-skull-edition-mechanical-squonk-mod"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "Signature Mods SQ217 Limited Edition Mechanical Squonk Mod",
-      "brand": "Signature Tips",
-      "category": "MODURI",
-      "segment": null,
-      "typology": "squonk",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-29T20:40:57.000Z",
-      "stageEvidenceAt": "2026-11-29T20:40:57.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 199.3,
-      "sourceCount": 2,
-      "eligibleSources": 1,
-      "sources": [
+        },
         {
           "host": "signaturetips.com",
           "url": "https://www.signaturetips.com/products/signature-mods-sq217-limited-edition-mechanical-squonk-mod-21700",
@@ -1648,37 +1507,53 @@
           "available": false
         }
       ],
-      "id": "83224a982155a9891771",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|mods sq217",
+      "id": "833b74ef92302ff00cee",
+      "familyKey": "MODURI|AUTHENTIC|signature tips|sq217",
       "authenticityState": "AUTHENTIC",
       "variants": [
+        {
+          "productName": "Signature Tips Mods SQ217 Camo & Splash",
+          "brand": "Signature Tips",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq217-camo-splash-mechanical-squonk-mod"
+        },
+        {
+          "productName": "Signature Tips Mods SQ217 Skull Edition",
+          "brand": "Signature Tips",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq217-skull-edition-mechanical-squonk-mod"
+        },
         {
           "productName": "Signature Tips Mods SQ217",
           "brand": "Signature Tips",
           "url": "https://www.signaturetips.com/products/signature-mods-sq217-limited-edition-mechanical-squonk-mod-21700"
         }
       ],
-      "variantCount": 1
+      "variantCount": 3,
+      "knownBeforeWindowAt": "2020-12-31T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://www.reddit.com/r/ecigclassifieds/comments/if8rx3/",
+      "lifecycleEvidence": [
+        "after",
+        "RETAIL_PROMOTION"
+      ]
     },
     {
-      "productName": "Signature Mods SQ18650 Camo & Splash Edition Mechanical Squonk Mod",
+      "productName": "Signature Mods SQ18650 Skull Edition Mechanical Squonk Mod",
       "brand": "Signature Tips",
       "category": "MODURI",
       "segment": null,
       "typology": "squonk",
       "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-29T19:15:10.000Z",
-      "stageEvidenceAt": "2026-11-29T19:15:10.000Z",
+      "stage": "RETAIL_PROMOTION",
+      "stageLabel": "listare recentă pentru model existent, nu lansare",
+      "signalKind": "recent-listing-known-model",
+      "confidenceTier": "public-signal",
+      "eventDate": "2026-11-29T19:15:08.000Z",
+      "stageEvidenceAt": "2026-11-29T19:15:08.000Z",
       "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
       "dateConfidence": "catalog-published-at",
       "firstSeenAt": "2026-12-08T15:21:02.164Z",
       "lastSeenAt": "2026-12-08T15:21:02.164Z",
       "ageHours": 200.7,
-      "sourceCount": 1,
+      "sourceCount": 5,
       "eligibleSources": 1,
       "sources": [
         {
@@ -1699,41 +1574,19 @@
           "price": 220,
           "currency": null,
           "available": true
-        }
-      ],
-      "id": "3f0473d56550984ac389",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|mods sq18650 camo splash edition",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
+        },
         {
-          "productName": "Signature Tips Mods SQ18650 Camo & Splash Edition",
-          "brand": "Signature Tips",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-camo-splash-edition-mechanical-squonk-mod"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "Signature Mods SQ18650 Skull Edition Mechanical Squonk Mod",
-      "brand": "Signature Tips",
-      "category": "MODURI",
-      "segment": null,
-      "typology": "squonk",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-29T19:15:09.000Z",
-      "stageEvidenceAt": "2026-11-29T19:15:09.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 200.7,
-      "sourceCount": 1,
-      "eligibleSources": 1,
-      "sources": [
+          "host": "signaturetips.com",
+          "url": "https://www.signaturetips.com/collections/signature-tips/products/fu-limited-edition-sq-mechanical-squonk-mod",
+          "title": "Manufacturer page carries a 2021 date; conservative year-end bound",
+          "sourceType": "prior-existence-evidence",
+          "decisionEligible": false,
+          "discoveryOnly": true,
+          "eventDate": "2021-12-31T00:00:00.000Z",
+          "dateConfidence": "prior-public-evidence",
+          "stage": "model existent înaintea ferestrei active",
+          "collector": "known-history"
+        },
         {
           "host": "signaturetips.com",
           "url": "https://www.signaturetips.com/products/signature-mods-sq18650-skull-edition-mechanical-squonk-mod",
@@ -1752,41 +1605,7 @@
           "price": 160,
           "currency": null,
           "available": true
-        }
-      ],
-      "id": "31d02bec0f3219f2f057",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|mods sq18650 skull edition",
-      "authenticityState": "AUTHENTIC",
-      "variants": [
-        {
-          "productName": "Signature Tips Mods SQ18650 Skull Edition",
-          "brand": "Signature Tips",
-          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-skull-edition-mechanical-squonk-mod"
-        }
-      ],
-      "variantCount": 1
-    },
-    {
-      "productName": "Signature Mods SQ18650 Limited Edition Mechanical Squonk Mod",
-      "brand": "Signature Tips",
-      "category": "MODURI",
-      "segment": null,
-      "typology": "squonk",
-      "window": "after",
-      "stage": "FIRST_RETAIL",
-      "stageLabel": "prima listare oficiala datata",
-      "signalKind": "dated-retail-listing",
-      "confidenceTier": "reported",
-      "eventDate": "2026-11-29T19:15:08.000Z",
-      "stageEvidenceAt": "2026-11-29T19:15:08.000Z",
-      "firstPublicEvidenceAt": "2026-12-08T15:21:02.164Z",
-      "dateConfidence": "catalog-published-at",
-      "firstSeenAt": "2026-12-08T15:21:02.164Z",
-      "lastSeenAt": "2026-12-08T15:21:02.164Z",
-      "ageHours": 200.7,
-      "sourceCount": 2,
-      "eligibleSources": 1,
-      "sources": [
+        },
         {
           "host": "signaturetips.com",
           "url": "https://www.signaturetips.com/products/signature-mods-sq18650-limited-edition-mechanical-squonk-mod",
@@ -1826,17 +1645,33 @@
           "available": true
         }
       ],
-      "id": "cac6f77ba66ab5a8ad92",
-      "familyKey": "MODURI|AUTHENTIC|signature tips|mods sq18650",
+      "id": "266dfd371bfe0429e123",
+      "familyKey": "MODURI|AUTHENTIC|signature tips|sq18650",
       "authenticityState": "AUTHENTIC",
       "variants": [
+        {
+          "productName": "Signature Tips Mods SQ18650 Camo & Splash Edition",
+          "brand": "Signature Tips",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-camo-splash-edition-mechanical-squonk-mod"
+        },
+        {
+          "productName": "Signature Tips Mods SQ18650 Skull Edition",
+          "brand": "Signature Tips",
+          "url": "https://www.signaturetips.com/products/signature-mods-sq18650-skull-edition-mechanical-squonk-mod"
+        },
         {
           "productName": "Signature Tips Mods SQ18650",
           "brand": "Signature Tips",
           "url": "https://www.signaturetips.com/products/signature-mods-sq18650-limited-edition-mechanical-squonk-mod"
         }
       ],
-      "variantCount": 1
+      "variantCount": 3,
+      "knownBeforeWindowAt": "2021-12-31T00:00:00.000Z",
+      "knownBeforeWindowSource": "https://www.signaturetips.com/collections/signature-tips/products/fu-limited-edition-sq-mechanical-squonk-mod",
+      "lifecycleEvidence": [
+        "after",
+        "RETAIL_PROMOTION"
+      ]
     },
     {
       "productName": "YFTK Flash e-Vapor V4.5S+ Style RTA",
@@ -2378,18 +2213,16 @@
     }
   ],
   "summary": {
-    "total": 13,
-    "allConcrete": 24,
+    "total": 0,
+    "allConcrete": 16,
     "before": 0,
-    "after": 13,
-    "explicitDatedAfter": 13,
+    "after": 0,
+    "explicitDatedAfter": 0,
     "confirmed": 0,
-    "reported": 13,
-    "publicSignals": 11,
+    "reported": 0,
+    "publicSignals": 16,
     "candidatesUnderVerification": 3,
-    "categoryEvents": {
-      "MODURI": 13
-    }
+    "categoryEvents": {}
   },
   "discoveryContextDays": 180,
   "verificationQueue": [
