@@ -10,7 +10,7 @@
     "completeFromRequestedStart": false,
     "historicalBackfillInvented": false
   },
-  "updatedAt": "2026-12-12T19:44:56.201Z",
+  "updatedAt": "2026-12-12T20:32:43.062Z",
   "methodology": {
     "actualSalesOnly": true,
     "noStockInference": true,
@@ -57,7 +57,7 @@
       "source": "https://vaperia.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
       "rankingCount": 0,
       "actualSalesCount": 0,
-      "error": "HTTP 404",
+      "error": "HTTP 429",
       "evidenceWindow": "lifetime-cumulative"
     },
     {
@@ -3674,9 +3674,30 @@
     },
     {
       "retailerId": "epotion",
+      "category": "accesoriu RTA/mod",
+      "product": "Elf Bar Capsulă ă ELFA",
+      "rank": 74,
+      "observedAt": "2026-12-12",
+      "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
+      "productUrl": "https://e-potion.ro/elf-bar-elfa-pro-capsula-reincarcabila/",
+      "evidence": "woocommerce-public-popularity-order",
+      "evidenceTier": "B",
+      "evidenceWindow": "lifetime-cumulative",
+      "popularityBasis": "woocommerce-total_sales",
+      "periodSales": false,
+      "brand": "Elf Bar",
+      "rawProduct": "Capsulă reîncărcabilă Elf Bar ELFA 2 ml",
+      "canonicalProductKey": "elf bar|capsula a elfa",
+      "rawProducts": [
+        "Capsulă reîncărcabilă Elf Bar ELFA 2 ml"
+      ],
+      "variantCount": 1
+    },
+    {
+      "retailerId": "epotion",
       "category": "coil prebuilt",
       "product": "Geekvape Rezistență Mesh Z 0.15Ω",
-      "rank": 74,
+      "rank": 75,
       "observedAt": "2026-12-12",
       "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
       "productUrl": "https://e-potion.ro/rezistenta-geekvape-sub-ohm-mesh-z-0-15-ohm/",
@@ -3697,7 +3718,7 @@
       "retailerId": "epotion",
       "category": "accesoriu RTA/mod",
       "product": "VEEV Capsulă One Peach 1,8%",
-      "rank": 75,
+      "rank": 76,
       "observedAt": "2026-12-12",
       "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
       "productUrl": "https://e-potion.ro/capsula-veev-one-peach/",
@@ -3711,27 +3732,6 @@
       "canonicalProductKey": "veev|capsula one peach 1 8",
       "rawProducts": [
         "Capsulă VEEV One Peach 1,8% 2ml"
-      ],
-      "variantCount": 1
-    },
-    {
-      "retailerId": "epotion",
-      "category": "accesoriu RTA/mod",
-      "product": "Elf Bar Capsulă ă ELFA",
-      "rank": 76,
-      "observedAt": "2026-12-12",
-      "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
-      "productUrl": "https://e-potion.ro/elf-bar-elfa-pro-capsula-reincarcabila/",
-      "evidence": "woocommerce-public-popularity-order",
-      "evidenceTier": "B",
-      "evidenceWindow": "lifetime-cumulative",
-      "popularityBasis": "woocommerce-total_sales",
-      "periodSales": false,
-      "brand": "Elf Bar",
-      "rawProduct": "Capsulă reîncărcabilă Elf Bar ELFA 2 ml",
-      "canonicalProductKey": "elf bar|capsula a elfa",
-      "rawProducts": [
-        "Capsulă reîncărcabilă Elf Bar ELFA 2 ml"
       ],
       "variantCount": 1
     },
@@ -10938,91 +10938,91 @@
     },
     {
       "retailerId": "vaperia",
-      "category": "lichid tutunos/NET/DIY",
-      "product": "Aroma New York - Tobacco Masters, Drops",
+      "category": "coil prebuilt",
+      "product": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
       "rank": 1,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
-      "productUrl": "https://vaperia.ro/drops-/aroma-new-york-tobacco-masters-5ml-drops.html",
+      "productUrl": "https://vaperia.ro/atomizoare-rezistente/coil-mtl-fused-clapton-2x30ga-38ga-ni80-0-70%CF%89-2-5mm-10pcs-yachtvape.html",
       "evidence": "verified-html-popularity-sort",
       "evidenceTier": "B",
-      "rawProduct": "Aroma New York - Tobacco Masters 5ml, Drops",
-      "canonicalProductKey": "aroma new york tobacco masters drops",
+      "rawProduct": "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape",
+      "canonicalProductKey": "yachtvape|coil fused clapton 2x30ga 38ga ni80 0 70 10pcs",
+      "brand": "Yachtvape",
+      "rawProducts": [
+        "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape"
+      ],
+      "variantCount": 1
+    },
+    {
+      "retailerId": "vaperia",
+      "category": "lichid tutunos/NET/DIY",
+      "product": "Tobacco Butterscotch, Ohf! Salts",
+      "rank": 2,
+      "observedAt": "2026-12-12",
+      "source": "https://vaperia.ro/?orderby=popularity",
+      "productUrl": "https://vaperia.ro/lichide-80-4/tobacco-butterscotch-ohf-salts-10ml.html",
+      "evidence": "verified-html-popularity-sort",
+      "evidenceTier": "B",
+      "rawProduct": "Tobacco Butterscotch, Ohf! Salts 10ml",
+      "canonicalProductKey": "tobacco butterscotch ohf salts",
       "brand": "",
       "rawProducts": [
-        "Aroma New York - Tobacco Masters 5ml, Drops"
+        "Tobacco Butterscotch, Ohf! Salts 10ml"
       ],
       "variantCount": 1
     },
     {
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
-      "product": "Cartus VeeX, Veepon - 1.0 ohm",
-      "rank": 2,
-      "observedAt": "2026-12-12",
-      "source": "https://vaperia.ro/?orderby=popularity",
-      "productUrl": "https://vaperia.ro/atomizoare-rezistente/cartus-veex-2ml-veepon-1-0-ohm.html",
-      "evidence": "verified-html-popularity-sort",
-      "evidenceTier": "B",
-      "rawProduct": "Cartus VeeX 2ml, Veepon - 1.0 ohm",
-      "canonicalProductKey": "cartus veex veepon 1 0 ohm",
-      "brand": "",
-      "rawProducts": [
-        "Cartus VeeX 2ml, Veepon - 1.0 ohm"
-      ],
-      "variantCount": 1
-    },
-    {
-      "retailerId": "vaperia",
-      "category": "mod",
-      "product": "Vaporesso GTX One Pro",
+      "product": "Cartus eRoll Nano - 0.8ohm, Joyetech",
       "rank": 3,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
-      "productUrl": "https://vaperia.ro/avansat-36-4/mod-gtx-one-pro-vaporesso-black.html",
+      "productUrl": "https://vaperia.ro/joyetech/cartus-eroll-nano-2ml-0-8ohm-joyetech.html",
       "evidence": "verified-html-popularity-sort",
       "evidenceTier": "B",
-      "rawProduct": "Mod GTX One Pro , Vaporesso - Black",
-      "canonicalProductKey": "vaporesso|gtx one pro",
-      "brand": "Vaporesso",
+      "rawProduct": "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech",
+      "canonicalProductKey": "cartus eroll nano 0 8ohm joyetech",
+      "brand": "",
       "rawProducts": [
-        "Mod GTX One Pro , Vaporesso - Black"
+        "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech"
       ],
       "variantCount": 1
     },
     {
       "retailerId": "vaperia",
-      "category": "lichid tutunos/NET/DIY",
-      "product": "La Tabaccheria Aroma LATAKIA Deluxe Gran Riserva",
+      "category": "componente RTA",
+      "product": "Auguse Geam Radiator, - Clear",
       "rank": 4,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
-      "productUrl": "https://vaperia.ro/lichide-80-4/aroma-latakia-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+      "productUrl": "https://vaperia.ro/geamuri/geam-radiator-mtl-rta-4ml-auguse-clear.html",
       "evidence": "verified-html-popularity-sort",
       "evidenceTier": "B",
-      "rawProduct": "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria",
-      "canonicalProductKey": "la tabaccheria|aroma latakia deluxe gran riserva",
-      "brand": "La Tabaccheria",
+      "rawProduct": "Geam Radiator MTL RTA 4ml, Auguse - Clear",
+      "canonicalProductKey": "auguse|geam radiator clear",
+      "brand": "Auguse",
       "rawProducts": [
-        "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria"
+        "Geam Radiator MTL RTA 4ml, Auguse - Clear"
       ],
       "variantCount": 1
     },
     {
       "retailerId": "vaperia",
       "category": "lichid tutunos/NET/DIY",
-      "product": "La Tabaccheria Aroma KENTUCKY Deluxe Gran Riserva",
+      "product": "Aroma Manila - Tobacco Masters, Drops",
       "rank": 5,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
-      "productUrl": "https://vaperia.ro/lichide-80-4/aroma-kentucky-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+      "productUrl": "https://vaperia.ro/lichide-80-4/aroma-manila-tobacco-masters-6ml-drops.html",
       "evidence": "verified-html-popularity-sort",
       "evidenceTier": "B",
-      "rawProduct": "Aroma KENTUCKY Deluxe Gran Riserva 20ml, La Tabaccheria",
-      "canonicalProductKey": "la tabaccheria|aroma kentucky deluxe gran riserva",
-      "brand": "La Tabaccheria",
+      "rawProduct": "Aroma Manila - Tobacco Masters 6ml, Drops",
+      "canonicalProductKey": "aroma manila tobacco masters drops",
+      "brand": "",
       "rawProducts": [
-        "Aroma KENTUCKY Deluxe Gran Riserva 20ml, La Tabaccheria"
+        "Aroma Manila - Tobacco Masters 6ml, Drops"
       ],
       "variantCount": 1
     },
@@ -11047,8 +11047,26 @@
     {
       "retailerId": "vaperia",
       "category": "lichid tutunos/NET/DIY",
-      "product": "La Tabaccheria Aroma VIRGINIA Deluxe Gran Riserva",
+      "product": "La Tabaccheria Aroma KENTUCKY Deluxe Gran Riserva",
       "rank": 7,
+      "observedAt": "2026-12-12",
+      "source": "https://vaperia.ro/?orderby=popularity",
+      "productUrl": "https://vaperia.ro/lichide-80-4/aroma-kentucky-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+      "evidence": "verified-html-popularity-sort",
+      "evidenceTier": "B",
+      "rawProduct": "Aroma KENTUCKY Deluxe Gran Riserva 20ml, La Tabaccheria",
+      "canonicalProductKey": "la tabaccheria|aroma kentucky deluxe gran riserva",
+      "brand": "La Tabaccheria",
+      "rawProducts": [
+        "Aroma KENTUCKY Deluxe Gran Riserva 20ml, La Tabaccheria"
+      ],
+      "variantCount": 1
+    },
+    {
+      "retailerId": "vaperia",
+      "category": "lichid tutunos/NET/DIY",
+      "product": "La Tabaccheria Aroma VIRGINIA Deluxe Gran Riserva",
+      "rank": 8,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/lichide-80-4/aroma-virginia-deluxe-gran-riserva-20ml-la-tabaccheria.html",
@@ -11064,9 +11082,27 @@
     },
     {
       "retailerId": "vaperia",
+      "category": "lichid tutunos/NET/DIY",
+      "product": "La Tabaccheria Aroma LATAKIA Deluxe Gran Riserva",
+      "rank": 9,
+      "observedAt": "2026-12-12",
+      "source": "https://vaperia.ro/?orderby=popularity",
+      "productUrl": "https://vaperia.ro/lichide-80-4/aroma-latakia-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+      "evidence": "verified-html-popularity-sort",
+      "evidenceTier": "B",
+      "rawProduct": "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria",
+      "canonicalProductKey": "la tabaccheria|aroma latakia deluxe gran riserva",
+      "brand": "La Tabaccheria",
+      "rawProducts": [
+        "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria"
+      ],
+      "variantCount": 1
+    },
+    {
+      "retailerId": "vaperia",
       "category": "POD",
       "product": "Vaporesso XROS 6",
-      "rank": 8,
+      "rank": 10,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-xros-6-1800mah-vaporesso-chrono-black.html",
@@ -11084,7 +11120,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Vaporesso XROS 6 Mini",
-      "rank": 9,
+      "rank": 11,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-xros-6-mini-1600mah-vaporesso-titanium-silver.html",
@@ -11103,7 +11139,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Uwell Caliburn G5 Vision",
-      "rank": 11,
+      "rank": 13,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-caliburn-g5-vision-1600mah-uwell-night-black.html",
@@ -11121,7 +11157,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Vaporesso Apex",
-      "rank": 12,
+      "rank": 14,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-apex-pod-vaporesso-gild-black.html",
@@ -11139,7 +11175,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "OXVA Slim Stick X",
-      "rank": 13,
+      "rank": 15,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-slim-stick-x-pod-black-oxva.html",
@@ -11157,7 +11193,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "OXVA Xlim Pro 3 Leather",
-      "rank": 14,
+      "rank": 16,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-xlim-pro-3-pod-black-leather-oxva.html",
@@ -11175,7 +11211,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Geekvape Wenax M2 Leather Edition",
-      "rank": 15,
+      "rank": 17,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-wenax-m2-leather-edition-1200mah-geekvape-oak-grey.html",
@@ -11196,7 +11232,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Voopoo DORIC GO",
-      "rank": 16,
+      "rank": 18,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-doric-go-voopoo-spray-black.html",
@@ -11214,7 +11250,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Aspire Vilter Max",
-      "rank": 17,
+      "rank": 19,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-vilter-max-1800mah-aspire-shadow-black.html",
@@ -11233,7 +11269,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Aspire TUBINO",
-      "rank": 22,
+      "rank": 24,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/pod-tubino-1200mah-aspire-black.html",
@@ -11251,7 +11287,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Voopoo Drag S3 PnP X",
-      "rank": 23,
+      "rank": 25,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-drag-s3-pnp-x-voopoo-spray-black.html",
@@ -11269,7 +11305,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Geekvape Wenax Q2",
-      "rank": 24,
+      "rank": 26,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-wenax-q2-geekvape-lilac-purple.html",
@@ -11287,7 +11323,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Innokin NE-MO",
-      "rank": 25,
+      "rank": 27,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-pod-ne-mo-4ml-innokin-ice-blue.html",
@@ -11306,7 +11342,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Geekvape Soul 2",
-      "rank": 27,
+      "rank": 29,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-soul-2-2100mah-black-geekvape.html",
@@ -11324,7 +11360,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Voopoo Argus G3 Midnight",
-      "rank": 28,
+      "rank": 30,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-argus-g3-1500mah-midnight-black-voopoo.html",
@@ -11342,7 +11378,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Geekvape Wenax M2",
-      "rank": 29,
+      "rank": 31,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-wenax-m2-geekvape-iron-silver.html",
@@ -11360,7 +11396,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Geekvape Wenax Q Ultra",
-      "rank": 30,
+      "rank": 32,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-wenax-q-ultra-3ml-geekvape-champagne-gold.html",
@@ -11378,7 +11414,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Q16 Pro Plus, Justfog",
-      "rank": 31,
+      "rank": 33,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-q16-pro-plus-1500mah-justfog-black.html",
@@ -11396,7 +11432,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Geekvape Wenax S3 Evo",
-      "rank": 32,
+      "rank": 34,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-wenax-s3-evo-1100mah-geekvape-black.html",
@@ -11414,7 +11450,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Geekvape Aegis Hero Q",
-      "rank": 33,
+      "rank": 35,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-aegis-hero-q-1300mah-green-geekvape.html",
@@ -11432,7 +11468,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Uwell Caliburn G3 Pro",
-      "rank": 34,
+      "rank": 36,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-caliburn-g3-pro-uwell-rose-gold.html",
@@ -11450,7 +11486,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Aspire Vilter 2",
-      "rank": 35,
+      "rank": 37,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/kit-vilter-2-red-aspire.html",
@@ -11468,7 +11504,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Geekvape Soul",
-      "rank": 36,
+      "rank": 38,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/soul-pod-geekvape-1500mah-4ml-pink.html",
@@ -11486,7 +11522,7 @@
       "retailerId": "vaperia",
       "category": "mod",
       "product": "MechVape Paramour V2",
-      "rank": 37,
+      "rank": 39,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/mod-paramour-v2-sbs-100w-18650-21700-mechvape-silver-black.html",
@@ -11504,7 +11540,7 @@
       "retailerId": "vaperia",
       "category": "mod",
       "product": "MechVape Paramour V2, - Full",
-      "rank": 38,
+      "rank": 40,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/mod-paramour-v2-sbs-100w-18650-21700-mechvape-full-silver.html",
@@ -11522,7 +11558,7 @@
       "retailerId": "vaperia",
       "category": "mod",
       "product": "Nitrous Pocket Edition, Nitrous X VRK",
-      "rank": 39,
+      "rank": 41,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/mod-nitrous-pocket-black-edition-80w-18650-nitrous-x-vrk-black.html",
@@ -11540,7 +11576,7 @@
       "retailerId": "vaperia",
       "category": "mod",
       "product": "Blade DNA60, Vypers Vapes X Wick'd",
-      "rank": 40,
+      "rank": 42,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/mod-blade-dna60-vypers-vapes-x-wick-d-black-silver.html",
@@ -11558,7 +11594,7 @@
       "retailerId": "vaperia",
       "category": "mod",
       "product": "Eleaf iStick Pico Plus",
-      "rank": 41,
+      "rank": 43,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/mod-istick-pico-plus-eleaf-silver.html",
@@ -11577,7 +11613,7 @@
       "retailerId": "vaperia",
       "category": "mod",
       "product": "Cthulhu Craftsman",
-      "rank": 43,
+      "rank": 45,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/mod-craftsman-cthulhu-5452-4.html",
@@ -11595,7 +11631,7 @@
       "retailerId": "vaperia",
       "category": "mod",
       "product": "Eleaf iStick i40",
-      "rank": 44,
+      "rank": 46,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/mod-istick-i40-2600mah-eleaf-4917-4.html",
@@ -11613,7 +11649,7 @@
       "retailerId": "vaperia",
       "category": "mod",
       "product": "Notion 18350, Timesvape",
-      "rank": 45,
+      "rank": 47,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/mod-notion-mtl-18350-timesvape-4541-4.html",
@@ -11631,7 +11667,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Cartus VeeX, Veepon - 1.2 ohm",
-      "rank": 46,
+      "rank": 48,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-veex-2ml-veepon-1-2-ohm.html",
@@ -11648,8 +11684,26 @@
     {
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
+      "product": "Cartus VeeX, Veepon - 1.0 ohm",
+      "rank": 49,
+      "observedAt": "2026-12-12",
+      "source": "https://vaperia.ro/?orderby=popularity",
+      "productUrl": "https://vaperia.ro/cartus-veex-2ml-veepon-1-0-ohm.html",
+      "evidence": "verified-html-popularity-sort",
+      "evidenceTier": "B",
+      "rawProduct": "Cartus VeeX 2ml, Veepon - 1.0 ohm",
+      "canonicalProductKey": "cartus veex veepon 1 0 ohm",
+      "brand": "",
+      "rawProducts": [
+        "Cartus VeeX 2ml, Veepon - 1.0 ohm"
+      ],
+      "variantCount": 1
+    },
+    {
+      "retailerId": "vaperia",
+      "category": "accesoriu RTA/mod",
       "product": "Cartus VeeX, Veepon - 0.8 ohm",
-      "rank": 48,
+      "rank": 50,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-veex-2ml-veepon-0-8-ohm.html",
@@ -11667,7 +11721,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Cartus VeeX, Veepon - 0.6 ohm",
-      "rank": 49,
+      "rank": 51,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-veex-2ml-veepon-0-6-ohm.html",
@@ -11703,7 +11757,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Uwell Cartus GPP ALPHA 0.6Ω",
-      "rank": 51,
+      "rank": 53,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-gpp-alpha-0-6%CF%89-3ml-uwell.html",
@@ -11721,7 +11775,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Uwell Cartus GPP ALPHA 0.9Ω",
-      "rank": 52,
+      "rank": 54,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-gpp-alpha-0-9%CF%89-3ml-uwell.html",
@@ -11737,27 +11791,9 @@
     },
     {
       "retailerId": "vaperia",
-      "category": "coil prebuilt",
-      "product": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
-      "rank": 9,
-      "observedAt": "2026-12-12",
-      "source": "https://vaperia.ro/rezistente-d-i-y?orderby=popularity",
-      "productUrl": "https://vaperia.ro/rezistente-d-i-y/coil-mtl-fused-clapton-2x30ga-38ga-ni80-0-70%CF%89-2-5mm-10pcs-yachtvape.html",
-      "evidence": "verified-html-popularity-sort",
-      "evidenceTier": "B",
-      "rawProduct": "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape",
-      "canonicalProductKey": "yachtvape|coil fused clapton 2x30ga 38ga ni80 0 70 10pcs",
-      "brand": "Yachtvape",
-      "rawProducts": [
-        "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape"
-      ],
-      "variantCount": 1
-    },
-    {
-      "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "OXVA Cartus Nexlim 1.2ohm",
-      "rank": 54,
+      "rank": 56,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-nexlim-4ml-1-2ohm-oxva.html",
@@ -11775,7 +11811,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "OXVA Cartus Nexlim 0.8ohm",
-      "rank": 55,
+      "rank": 57,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-nexlim-4ml-0-8ohm-oxva.html",
@@ -11793,7 +11829,7 @@
       "retailerId": "vaperia",
       "category": "coil prebuilt",
       "product": "Aspire Rezistenta Flexus AF Mesh 0.8ohm",
-      "rank": 56,
+      "rank": 58,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/rezistenta-flexus-af-mesh-0-8ohm-aspire.html",
@@ -11811,7 +11847,7 @@
       "retailerId": "vaperia",
       "category": "coil prebuilt",
       "product": "Vaporesso Rezistenta GTX Mesh 1.2ohm",
-      "rank": 57,
+      "rank": 59,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/rezistenta-gtx-mesh-1-2ohm-vaporesso.html",
@@ -11829,7 +11865,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "OXVA Slim Stick X 1.0ohm",
-      "rank": 58,
+      "rank": 60,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/pod-slim-stick-x-1-0ohm-2ml-oxva.html",
@@ -11847,7 +11883,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Cartus PX Pro 4 PureMax 1.2 ohm, Sx Mini",
-      "rank": 59,
+      "rank": 61,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-px-pro-4-puremax-1-2-ohm-sx-mini.html",
@@ -11865,7 +11901,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "LVE Cartus ORION II PRO",
-      "rank": 60,
+      "rank": 62,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-orion-ii-pro-lve.html",
@@ -11901,7 +11937,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Geekvape Cartus Wenax Q 0.8ohm Mesh",
-      "rank": 62,
+      "rank": 64,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-wenax-q-0-8ohm-mesh-3ml-geekvape.html",
@@ -11919,7 +11955,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "OXVA Cartus Xlim V3 0.6 ohm",
-      "rank": 63,
+      "rank": 65,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-xlim-v2-0-6-ohm-oxva.html",
@@ -11937,7 +11973,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Voopoo Cartus DORIC GO",
-      "rank": 64,
+      "rank": 66,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-doric-go-1-0mah-voopoo.html",
@@ -11955,7 +11991,7 @@
       "retailerId": "vaperia",
       "category": "coil prebuilt",
       "product": "Lost Vape Rezistenta Mesh Orion II 0.6ohm",
-      "rank": 65,
+      "rank": 67,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/rezistenta-mesh-orion-ii-0-6ohm-lost-vape.html",
@@ -11973,7 +12009,7 @@
       "retailerId": "vaperia",
       "category": "coil prebuilt",
       "product": "Rezistenta P6 0.5ohm, Kamry",
-      "rank": 66,
+      "rank": 68,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/rezistenta-p6-0-5ohm-kamry.html",
@@ -11991,7 +12027,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "OXVA Cartus Xlim V3 Top Fill 1.2ohm",
-      "rank": 67,
+      "rank": 69,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-xlim-v3-top-fill-1-2ohm-oxva.html",
@@ -12009,7 +12045,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "OXVA Cartus Xlim V3 Top Fill 0.8ohm",
-      "rank": 68,
+      "rank": 70,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-xlim-v3-top-fill-0-8ohm-oxva.html",
@@ -12027,7 +12063,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "La Tabaccheria Cartus LION 0.8ohm",
-      "rank": 69,
+      "rank": 71,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-lion-pod-0-8ohm-la-tabaccheria.html",
@@ -12045,7 +12081,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Aspire Cartus Tubino 0.8ohm",
-      "rank": 70,
+      "rank": 72,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-tubino-kit-0-8ohm-aspire.html",
@@ -12064,7 +12100,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Aspire Cartus Tubino 1.1ohm",
-      "rank": 71,
+      "rank": 73,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-tubino-kit-1-1ohm-aspire.html",
@@ -12082,7 +12118,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Aspire Cartus Tubino 1.2ohm",
-      "rank": 73,
+      "rank": 75,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-tubino-pod-1-2ohm-aspire.html",
@@ -12100,7 +12136,7 @@
       "retailerId": "vaperia",
       "category": "coil prebuilt",
       "product": "Voopoo Rezistenta PNP X 1.0ohm",
-      "rank": 74,
+      "rank": 76,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/rezistenta-pnp-x-1-0ohm-voopoo.html",
@@ -12118,7 +12154,7 @@
       "retailerId": "vaperia",
       "category": "RTA",
       "product": "Ennequadro Mods BAYA",
-      "rank": 75,
+      "rank": 77,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/baya-rta-silver-ennequadro-mods.html",
@@ -12136,7 +12172,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Aspire Cartus Nexi Pro 1.2ohm",
-      "rank": 76,
+      "rank": 78,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-nexi-pro-1-2ohm-aspire.html",
@@ -12154,7 +12190,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Innokin Cartus N 0.8ohm",
-      "rank": 77,
+      "rank": 79,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-n-pod-0-8ohm-innokin.html",
@@ -12172,7 +12208,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Geekvape Cartus Wenax Q 0.6ohm Mesh",
-      "rank": 78,
+      "rank": 80,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-wenax-q-0-6ohm-mesh-3ml-geekvape.html",
@@ -12190,7 +12226,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Vaporesso Cartus Luxe Q - 1ohm",
-      "rank": 79,
+      "rank": 81,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-luxe-q-1ohm-vaporesso.html",
@@ -12208,7 +12244,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Voopoo Cartus Argus V2, Top Fill - 0.7ohm",
-      "rank": 80,
+      "rank": 82,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-argus-v2-top-fill-3ml-0-7ohm-voopoo.html",
@@ -12226,7 +12262,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Voopoo Cartus Argus V2, Top Fill - 1.0ohm",
-      "rank": 81,
+      "rank": 83,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-argus-v2-top-fill-3ml-1-0ohm-voopoo.html",
@@ -12244,7 +12280,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Vaporesso Cartus Apex 0.6ohm",
-      "rank": 82,
+      "rank": 84,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-apex-0-6ohm-vaporesso.html",
@@ -12262,7 +12298,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Cartus eRoll Nano - 1.0ohm, Joyetech",
-      "rank": 83,
+      "rank": 85,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-eroll-nano-2ml-1-0ohm-joyetech.html",
@@ -12279,26 +12315,8 @@
     {
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
-      "product": "Cartus eRoll Nano - 0.8ohm, Joyetech",
-      "rank": 84,
-      "observedAt": "2026-12-12",
-      "source": "https://vaperia.ro/?orderby=popularity",
-      "productUrl": "https://vaperia.ro/cartus-eroll-nano-2ml-0-8ohm-joyetech.html",
-      "evidence": "verified-html-popularity-sort",
-      "evidenceTier": "B",
-      "rawProduct": "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech",
-      "canonicalProductKey": "cartus eroll nano 0 8ohm joyetech",
-      "brand": "",
-      "rawProducts": [
-        "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech"
-      ],
-      "variantCount": 1
-    },
-    {
-      "retailerId": "vaperia",
-      "category": "accesoriu RTA/mod",
       "product": "Voopoo Cartus pnp X",
-      "rank": 85,
+      "rank": 87,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-pnp-x-mtl-5ml-voopoo-black.html",
@@ -12316,7 +12334,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Geekvape Cartus Wenax Q 0.4ohm",
-      "rank": 86,
+      "rank": 88,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-wenax-q-0-4ohm-geekvape.html",
@@ -12334,7 +12352,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Geekvape Cartus Wenax M V2 1.2ohm",
-      "rank": 87,
+      "rank": 89,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-wenax-m-v2-1-2ohm-geekvape.html",
@@ -12352,7 +12370,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Geekvape Cartus Wenax M V2 0.8ohm",
-      "rank": 88,
+      "rank": 90,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-wenax-m-v2-0-8ohm-geekvape.html",
@@ -12370,7 +12388,7 @@
       "retailerId": "vaperia",
       "category": "coil prebuilt",
       "product": "Aspire Rezistenta Flexus AF Mesh 0.4ohm",
-      "rank": 89,
+      "rank": 91,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/rezistenta-flexus-af-mesh-0-4ohm-aspire.html",
@@ -12388,7 +12406,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Cartus PX25 Pro 2 PureMax 0.4 ohm, Sx Mini",
-      "rank": 90,
+      "rank": 92,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cartus-px25-pro-2-puremax-0-4-ohm-sx-mini.html",
@@ -12406,7 +12424,7 @@
       "retailerId": "vaperia",
       "category": "POD",
       "product": "Geekvape Mustiuc soft - touch Wenax M1 ( 2buc )",
-      "rank": 91,
+      "rank": 93,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/mustiuc-soft-touch-wenax-m1-2buc-geekvape.html",
@@ -12424,7 +12442,7 @@
       "retailerId": "vaperia",
       "category": "incarcator",
       "product": "Incarcator MC1 V2, Xtar",
-      "rank": 92,
+      "rank": 94,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/incarcator-mc1-v2-xtar.html",
@@ -12442,7 +12460,7 @@
       "retailerId": "vaperia",
       "category": "unelte build",
       "product": "Surubelnita 4-1, Fumytech",
-      "rank": 93,
+      "rank": 95,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/surubelnita-4-1-fumytech.html",
@@ -12460,7 +12478,7 @@
       "retailerId": "vaperia",
       "category": "incarcator",
       "product": "Innokin Incarcator Trine",
-      "rank": 94,
+      "rank": 96,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/incarcator-trine-innokin.html",
@@ -12478,7 +12496,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Voopoo Pachet 20 Filtre Doric Galaxy",
-      "rank": 95,
+      "rank": 97,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/pachet-20-filtre-doric-galaxy-voopoo-alb.html",
@@ -12496,7 +12514,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Carcasa plastic acumulatori 2x21700 / Waves",
-      "rank": 96,
+      "rank": 98,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/carcasa-plastic-acumulatori-2x21700-waves.html",
@@ -12514,7 +12532,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Wrap Folie acumulator Katana",
-      "rank": 97,
+      "rank": 99,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/wrap-folie-acumulator-18650-katana.html",
@@ -12532,7 +12550,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "BP Mods Wrap Model E, X Odb",
-      "rank": 98,
+      "rank": 100,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/wrap-18650-model-e-bp-mods-x-odb.html",
@@ -12550,7 +12568,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Carcasa Vi Class Skull, Sx Mini",
-      "rank": 99,
+      "rank": 101,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/carcasa-vi-class-skull-sx-mini.html",
@@ -12568,7 +12586,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Wrap Brown Skull",
-      "rank": 100,
+      "rank": 102,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/wrap-18650-brown-skull.html",
@@ -12586,7 +12604,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Wrap Military Beige",
-      "rank": 101,
+      "rank": 103,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/wrap-18650-military-beige.html",
@@ -12604,7 +12622,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Wrap 20700/ Suicide Squad",
-      "rank": 102,
+      "rank": 104,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/wrap-20700-21700-suicide-squad.html",
@@ -12622,7 +12640,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "BP Mods Wrap Model C, X Odb",
-      "rank": 103,
+      "rank": 105,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/wrap-18650-model-c-bp-mods-x-odb.html",
@@ -12640,7 +12658,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "BP Mods Wrap Model B, X Odb",
-      "rank": 104,
+      "rank": 106,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/wrap-18650-model-b-bp-mods-x-odb.html",
@@ -12658,7 +12676,7 @@
       "retailerId": "vaperia",
       "category": "incarcator",
       "product": "Incarcator UMS4, Nitecore",
-      "rank": 105,
+      "rank": 107,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/incarcator-ums4-nitecore.html",
@@ -12676,7 +12694,7 @@
       "retailerId": "vaperia",
       "category": "unelte build",
       "product": "Cleste D.I.Y Mini",
-      "rank": 106,
+      "rank": 108,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/cleste-d-i-y-mini.html",
@@ -12694,7 +12712,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Vaporesso Husa Revenger",
-      "rank": 107,
+      "rank": 109,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/husa-revenger-vaporesso-4744-4.html",
@@ -12712,7 +12730,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Vaporesso Husa Luxe Nano",
-      "rank": 108,
+      "rank": 110,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/husa-luxe-nano-vaporesso.html",
@@ -12730,7 +12748,7 @@
       "retailerId": "vaperia",
       "category": "unelte build",
       "product": "Foarfeca pliabila / tip ochelari",
-      "rank": 109,
+      "rank": 111,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/foarfeca-pliabila-tip-ochelari.html",
@@ -12748,7 +12766,7 @@
       "retailerId": "vaperia",
       "category": "accesoriu RTA/mod",
       "product": "Voopoo Husa silicon Drag S",
-      "rank": 110,
+      "rank": 112,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
       "productUrl": "https://vaperia.ro/husa-silicon-drag-s-voopoo.html",
@@ -13480,60 +13498,6 @@
       "brand": "",
       "rawProducts": [
         "Rezistente Fused Clapton 0.35ohm, Scott MTL"
-      ],
-      "variantCount": 1
-    },
-    {
-      "retailerId": "vaperia",
-      "category": "componente RTA",
-      "product": "Ambition Mods Extensie Standard Bi2hop",
-      "rank": 1,
-      "observedAt": "2026-12-12",
-      "source": "https://vaperia.ro/accesorii-60-4?orderby=popularity",
-      "productUrl": "https://vaperia.ro/accesorii-60-4/extensie-standard-bi2hop-mtl-rta-ambition-mods-5414-4.html",
-      "evidence": "verified-html-popularity-sort",
-      "evidenceTier": "B",
-      "rawProduct": "Extensie Standard Bi2hop MTL RTA, Ambition Mods",
-      "canonicalProductKey": "ambition mods|extensie standard bi2hop",
-      "brand": "Ambition Mods",
-      "rawProducts": [
-        "Extensie Standard Bi2hop MTL RTA, Ambition Mods"
-      ],
-      "variantCount": 1
-    },
-    {
-      "retailerId": "vaperia",
-      "category": "componente RTA",
-      "product": "Ambition Mods Geam Bi2hop",
-      "rank": 2,
-      "observedAt": "2026-12-12",
-      "source": "https://vaperia.ro/accesorii-60-4?orderby=popularity",
-      "productUrl": "https://vaperia.ro/accesorii-60-4/geam-ultem-4ml-bi2hop-mtl-rta-ambition-mods.html",
-      "evidence": "verified-html-popularity-sort",
-      "evidenceTier": "B",
-      "rawProduct": "Geam Ultem 4ml Bi2hop MTL RTA, Ambition Mods",
-      "canonicalProductKey": "ambition mods|geam bi2hop",
-      "brand": "Ambition Mods",
-      "rawProducts": [
-        "Geam Ultem 4ml Bi2hop MTL RTA, Ambition Mods"
-      ],
-      "variantCount": 1
-    },
-    {
-      "retailerId": "vaperia",
-      "category": "componente RTA",
-      "product": "Ambition Mods Extensie Top Refill Bi2hop",
-      "rank": 3,
-      "observedAt": "2026-12-12",
-      "source": "https://vaperia.ro/accesorii-60-4?orderby=popularity",
-      "productUrl": "https://vaperia.ro/accesorii-60-4/extensie-top-refill-bi2hop-mtl-rta-ambition-mods.html",
-      "evidence": "verified-html-popularity-sort",
-      "evidenceTier": "B",
-      "rawProduct": "Extensie Top Refill Bi2hop MTL RTA , Ambition Mods",
-      "canonicalProductKey": "ambition mods|extensie top refill bi2hop",
-      "brand": "Ambition Mods",
-      "rawProducts": [
-        "Extensie Top Refill Bi2hop MTL RTA , Ambition Mods"
       ],
       "variantCount": 1
     },
@@ -21231,7 +21195,7 @@
   ],
   "actualSales": [],
   "summary": {
-    "generatedAt": "2026-12-12T19:46:04.645Z",
+    "generatedAt": "2026-12-12T20:34:04.594Z",
     "observedBestsellerIndex": {
       "method": "reciprocal-rank aggregation of Tier-B public popularity/bestseller lists; WooCommerce popularity is lifetime-cumulative total_sales ordering, not sales in the selected period or unit market share",
       "coveragePct": 86.4,
@@ -21240,242 +21204,237 @@
         {
           "name": "Vaporesso Armour G",
           "value": 2,
-          "sharePct": 1.37
+          "sharePct": 1.39
         },
         {
           "name": "RTA - Tank",
           "value": 2,
-          "sharePct": 1.37
+          "sharePct": 1.39
         },
         {
           "name": "Wotofo Gear V2",
           "value": 1.0435,
-          "sharePct": 0.72
+          "sharePct": 0.73
         },
         {
           "name": "BP Mods Warhammer",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Rezistenta TOCC pentru clearomizorul T3s sau MT3s",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Kanthal Suedia",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Kuma",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "BD Vape Acumulator Pro XT37",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "OXVA Cartus Xlim Unitech 3.0 0.8 Ohm",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Aroma El Toro Surfer Longfill",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Vaporesso XROS 4 Mini",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "JAC Vapour Set 5 Rezistente S-Coil 1.0 ohm, Bumbac Organic, Cutie 5 bucati, Tip Capsula",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Capsule Myle V4, Set 4 Rezerve Cu Lichid Premium, 240 Inhalari / Capsula",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Geekvape Wenax Q Ultra - Mint",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Aroma Vapor Cave Macerati 2.0 - Virginia",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
-          "name": "Aroma New York - Tobacco Masters, Drops",
+          "name": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Clearomizor",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Baze",
           "value": 1,
-          "sharePct": 0.69
-        },
-        {
-          "name": "Ambition Mods Extensie Standard Bi2hop",
-          "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Aspire Rezistenta Nautilus BVC 0.7 Ohm",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Rezistente Micro Fused Clapton 0.88 Ohm Ni80 2*30G/42G Fumytech",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Aspire Boxxer",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Acumulator Samsung 25R INR",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Incarcator C1 Plus E-Cig Power",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "rezistenta Ni80 Triple Core Fused Clapton 0.37Ω",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Molicel INR-P42A",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Voopoo Argus G3",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Geekvape Baron",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "BP Mods Bumbac Pro Cotton",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Acumulator SAMSUNG 25R",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "VEEV Vezi toată categoria →",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Baterie Kanger EVOD USB - inox",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "cu capsule sau cu lichid? Cum alegi",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Noname Mods Poledance",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Fir Ni80 - Zivipf - 100m",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Wotofo Bumbac Xfiber ( / 30buc )",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Wrap Acumulator - M7",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Cartuse Elfa Pro 2%",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Cartuse -uri",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Q 0.6 SF",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "capac Griffin TAF",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "GV wire roll SS430 24GA",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "rezistenta G series 0.6",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "JAC Vapour VIM",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Pachet bumbac HOLY FIBER",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Vaporesso Cartus Armour G",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Voopoo Recenzie produs Drag M100S",
           "value": 1,
-          "sharePct": 0.69
+          "sharePct": 0.7
         },
         {
           "name": "Acumulator SONY VTC 5A",
           "value": 0.7,
-          "sharePct": 0.48
+          "sharePct": 0.49
         },
         {
           "name": "Acumulator Samsung 40T",
@@ -21484,231 +21443,236 @@
         },
         {
           "name": "Geekvape Wenax Q Ultra",
-          "value": 0.5333,
+          "value": 0.5313,
           "sharePct": 0.37
+        },
+        {
+          "name": "Voopoo Rezistenta PnP",
+          "value": 0.5182,
+          "sharePct": 0.36
         }
       ],
       "topBrands": [
         {
-          "name": "Vaporesso",
-          "value": 11.291,
-          "sharePct": 14.86
+          "name": "Aspire",
+          "value": 11.0182,
+          "sharePct": 14.78
         },
         {
-          "name": "Aspire",
-          "value": 11.0321,
-          "sharePct": 14.52
+          "name": "Vaporesso",
+          "value": 10.899,
+          "sharePct": 14.62
         },
         {
           "name": "Geekvape",
-          "value": 7.5277,
-          "sharePct": 9.91
+          "value": 7.5028,
+          "sharePct": 10.06
         },
         {
           "name": "Voopoo",
-          "value": 6.2511,
-          "sharePct": 8.23
+          "value": 6.2362,
+          "sharePct": 8.36
         },
         {
           "name": "OXVA",
-          "value": 3.8847,
-          "sharePct": 5.11
+          "value": 3.8623,
+          "sharePct": 5.18
         },
         {
           "name": "JAC Vapour",
           "value": 3.3667,
-          "sharePct": 4.43
-        },
-        {
-          "name": "Ambition Mods",
-          "value": 2.7565,
-          "sharePct": 3.63
+          "sharePct": 4.51
         },
         {
           "name": "Wotofo",
           "value": 2.5435,
-          "sharePct": 3.35
+          "sharePct": 3.41
         },
         {
           "name": "BP Mods",
-          "value": 2.5426,
-          "sharePct": 3.35
+          "value": 2.5421,
+          "sharePct": 3.41
         },
         {
           "name": "Hellvape",
           "value": 2.3104,
-          "sharePct": 3.04
+          "sharePct": 3.1
         },
         {
           "name": "Innokin",
-          "value": 2.2,
-          "sharePct": 2.9
+          "value": 2.1964,
+          "sharePct": 2.95
         },
         {
           "name": "Fumytech",
-          "value": 2.0957,
-          "sharePct": 2.76
+          "value": 2.0954,
+          "sharePct": 2.81
         },
         {
           "name": "Wick N Vape",
           "value": 1.7929,
-          "sharePct": 2.36
+          "sharePct": 2.4
         },
         {
           "name": "Eleaf",
-          "value": 1.6953,
-          "sharePct": 2.23
+          "value": 1.6931,
+          "sharePct": 2.27
         },
         {
           "name": "VEEV",
-          "value": 1.5732,
-          "sharePct": 2.07
+          "value": 1.573,
+          "sharePct": 2.11
         },
         {
           "name": "Vozol",
           "value": 1.5143,
-          "sharePct": 1.99
+          "sharePct": 2.03
         },
         {
           "name": "Elf Bar",
-          "value": 1.1951,
-          "sharePct": 1.57
+          "value": 1.1954,
+          "sharePct": 1.6
+        },
+        {
+          "name": "Yachtvape",
+          "value": 1.1667,
+          "sharePct": 1.56
         },
         {
           "name": "BD Vape",
           "value": 1.0435,
-          "sharePct": 1.37
-        },
-        {
-          "name": "Uwell",
-          "value": 0.9658,
-          "sharePct": 1.27
+          "sharePct": 1.4
         },
         {
           "name": "Lost Vape",
-          "value": 0.9603,
-          "sharePct": 1.26
+          "value": 0.9598,
+          "sharePct": 1.29
         },
         {
-          "name": "La Tabaccheria",
-          "value": 0.9418,
+          "name": "Uwell",
+          "value": 0.9487,
+          "sharePct": 1.27
+        },
+        {
+          "name": "Ambition Mods",
+          "value": 0.9232,
           "sharePct": 1.24
         },
         {
           "name": "UD",
           "value": 0.9167,
-          "sharePct": 1.21
+          "sharePct": 1.23
+        },
+        {
+          "name": "La Tabaccheria",
+          "value": 0.7276,
+          "sharePct": 0.98
         },
         {
           "name": "Vandy Vape",
           "value": 0.6259,
-          "sharePct": 0.82
+          "sharePct": 0.84
         },
         {
           "name": "LVE",
-          "value": 0.5518,
-          "sharePct": 0.73
+          "value": 0.5513,
+          "sharePct": 0.74
         },
         {
           "name": "SMOK",
           "value": 0.5394,
-          "sharePct": 0.71
+          "sharePct": 0.72
         },
         {
           "name": "SvoëMesto",
           "value": 0.45,
-          "sharePct": 0.59
+          "sharePct": 0.6
         },
         {
           "name": "ThunderCloud",
           "value": 0.4444,
-          "sharePct": 0.58
+          "sharePct": 0.6
+        },
+        {
+          "name": "Auguse",
+          "value": 0.3409,
+          "sharePct": 0.46
         },
         {
           "name": "Taifun",
           "value": 0.3333,
-          "sharePct": 0.44
-        },
-        {
-          "name": "QP Design",
-          "value": 0.3333,
-          "sharePct": 0.44
-        },
-        {
-          "name": "Lost Mary",
-          "value": 0.3202,
-          "sharePct": 0.42
+          "sharePct": 0.45
         }
       ],
       "topCategories": [
         {
           "name": "accesoriu RTA/mod",
-          "value": 29.3228,
-          "sharePct": 20.14
+          "value": 29.1483,
+          "sharePct": 20.28
         },
         {
           "name": "coil prebuilt",
-          "value": 20.7107,
-          "sharePct": 14.22
+          "value": 21.5966,
+          "sharePct": 15.03
         },
         {
           "name": "POD",
-          "value": 18.9121,
-          "sharePct": 12.99
+          "value": 18.7672,
+          "sharePct": 13.06
         },
         {
           "name": "acumulator",
           "value": 12.6915,
-          "sharePct": 8.72
+          "sharePct": 8.83
         },
         {
           "name": "lichid tutunos/NET/DIY",
-          "value": 11.2111,
-          "sharePct": 7.7
+          "value": 10.6972,
+          "sharePct": 7.44
         },
         {
           "name": "RTA",
-          "value": 10.1439,
-          "sharePct": 6.97
+          "value": 10.1436,
+          "sharePct": 7.06
         },
         {
           "name": "mod",
-          "value": 9.1523,
-          "sharePct": 6.29
+          "value": 8.8097,
+          "sharePct": 6.13
         },
         {
           "name": "sarma",
           "value": 8.4539,
-          "sharePct": 5.81
+          "sharePct": 5.88
         },
         {
           "name": "bumbac/wick",
           "value": 8.1378,
-          "sharePct": 5.59
+          "sharePct": 5.66
         },
         {
           "name": "incarcator",
-          "value": 5.1845,
-          "sharePct": 3.56
+          "value": 5.1838,
+          "sharePct": 3.61
         },
         {
           "name": "RDA/RDTA",
           "value": 5.0646,
-          "sharePct": 3.48
+          "sharePct": 3.52
         },
         {
           "name": "componente RTA",
-          "value": 4.5043,
-          "sharePct": 3.09
+          "value": 2.9209,
+          "sharePct": 2.03
         },
         {
           "name": "RBA/bridge",
           "value": 1.5595,
-          "sharePct": 1.07
+          "sharePct": 1.09
         },
         {
           "name": "unelte build",
-          "value": 0.552,
+          "value": 0.5514,
           "sharePct": 0.38
         }
       ]
@@ -21908,7 +21872,12 @@
             "sharePct": 0
           },
           {
-            "name": "Aroma New York - Tobacco Masters, Drops",
+            "name": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
+            "value": 0,
+            "sharePct": 0
+          },
+          {
+            "name": "Clearomizor",
             "value": 0,
             "sharePct": 0
           },
@@ -21976,6 +21945,11 @@
           },
           {
             "name": "Innokin",
+            "value": 0,
+            "sharePct": 0
+          },
+          {
+            "name": "Yachtvape",
             "value": 0,
             "sharePct": 0
           }
@@ -22218,7 +22192,12 @@
             "sharePct": 0
           },
           {
-            "name": "Aroma New York - Tobacco Masters, Drops",
+            "name": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
+            "value": 0,
+            "sharePct": 0
+          },
+          {
+            "name": "Clearomizor",
             "value": 0,
             "sharePct": 0
           },
@@ -22298,6 +22277,11 @@
             "name": "Fumytech",
             "value": 0,
             "sharePct": 0
+          },
+          {
+            "name": "Yachtvape",
+            "value": 0,
+            "sharePct": 0
           }
         ],
         "topCategories": [
@@ -22362,14 +22346,19 @@
       "wishlistCount": {
         "topProducts": [
           {
-            "name": "Aroma New York - Tobacco Masters, Drops",
+            "name": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
             "value": 980,
-            "sharePct": 50
+            "sharePct": 33.33
+          },
+          {
+            "name": "Clearomizor",
+            "value": 980,
+            "sharePct": 33.33
           },
           {
             "name": "Baze",
             "value": 980,
-            "sharePct": 50
+            "sharePct": 33.33
           },
           {
             "name": "OXVA Cartus NeXLIM Unitech 3.0 - 0.8 Ohm",
@@ -22554,6 +22543,11 @@
         ],
         "topBrands": [
           {
+            "name": "Yachtvape",
+            "value": 980,
+            "sharePct": 100
+          },
+          {
             "name": "OXVA",
             "value": 0,
             "sharePct": 0
@@ -22616,19 +22610,19 @@
         ],
         "topCategories": [
           {
-            "name": "lichid tutunos/NET/DIY",
+            "name": "accesoriu RTA/mod",
             "value": 980,
-            "sharePct": 50
+            "sharePct": 33.33
+          },
+          {
+            "name": "coil prebuilt",
+            "value": 980,
+            "sharePct": 33.33
           },
           {
             "name": "RBA/bridge",
             "value": 980,
-            "sharePct": 50
-          },
-          {
-            "name": "accesoriu RTA/mod",
-            "value": 0,
-            "sharePct": 0
+            "sharePct": 33.33
           },
           {
             "name": "RTA",
@@ -22656,7 +22650,7 @@
             "sharePct": 0
           },
           {
-            "name": "coil prebuilt",
+            "name": "lichid tutunos/NET/DIY",
             "value": 0,
             "sharePct": 0
           },
@@ -22671,7 +22665,7 @@
             "sharePct": 0
           }
         ],
-        "totalObserved": 1960
+        "totalObserved": 2940
       }
     },
     "rankMovers": [
@@ -22679,7 +22673,7 @@
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Geekvape Mustiuc soft - touch Wenax M1 ( 2buc )",
-        "rank": 91,
+        "rank": 93,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/mustiuc-soft-touch-wenax-m1-2buc-geekvape.html",
@@ -22693,13 +22687,33 @@
         ],
         "variantCount": 1,
         "previousRank": 3,
-        "rankChange": -88
+        "rankChange": -90
+      },
+      {
+        "retailerId": "vaperia",
+        "category": "accesoriu RTA/mod",
+        "product": "Cartus eRoll Nano - 0.8ohm, Joyetech",
+        "rank": 3,
+        "observedAt": "2026-12-12",
+        "source": "https://vaperia.ro/?orderby=popularity",
+        "productUrl": "https://vaperia.ro/joyetech/cartus-eroll-nano-2ml-0-8ohm-joyetech.html",
+        "evidence": "verified-html-popularity-sort",
+        "evidenceTier": "B",
+        "rawProduct": "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech",
+        "canonicalProductKey": "cartus eroll nano 0 8ohm joyetech",
+        "brand": "",
+        "rawProducts": [
+          "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech"
+        ],
+        "variantCount": 1,
+        "previousRank": 85,
+        "rankChange": 82
       },
       {
         "retailerId": "vaperia",
         "category": "accesoriu RTA/mod",
         "product": "Cartus VeeX, Veepon - 0.6 ohm",
-        "rank": 49,
+        "rank": 51,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/cartus-veex-2ml-veepon-0-6-ohm.html",
@@ -22713,27 +22727,7 @@
         ],
         "variantCount": 1,
         "previousRank": 2,
-        "rankChange": -47
-      },
-      {
-        "retailerId": "vaperia",
-        "category": "accesoriu RTA/mod",
-        "product": "Cartus VeeX, Veepon - 1.0 ohm",
-        "rank": 2,
-        "observedAt": "2026-12-12",
-        "source": "https://vaperia.ro/?orderby=popularity",
-        "productUrl": "https://vaperia.ro/atomizoare-rezistente/cartus-veex-2ml-veepon-1-0-ohm.html",
-        "evidence": "verified-html-popularity-sort",
-        "evidenceTier": "B",
-        "rawProduct": "Cartus VeeX 2ml, Veepon - 1.0 ohm",
-        "canonicalProductKey": "cartus veex veepon 1 0 ohm",
-        "brand": "",
-        "rawProducts": [
-          "Cartus VeeX 2ml, Veepon - 1.0 ohm"
-        ],
-        "variantCount": 1,
-        "previousRank": 48,
-        "rankChange": 46
+        "rankChange": -49
       },
       {
         "retailerId": "smokee",
@@ -22756,6 +22750,26 @@
         ],
         "variantCount": 1,
         "previousRank": 73,
+        "rankChange": 8
+      },
+      {
+        "retailerId": "vaperia",
+        "category": "coil prebuilt",
+        "product": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
+        "rank": 1,
+        "observedAt": "2026-12-12",
+        "source": "https://vaperia.ro/?orderby=popularity",
+        "productUrl": "https://vaperia.ro/atomizoare-rezistente/coil-mtl-fused-clapton-2x30ga-38ga-ni80-0-70%CF%89-2-5mm-10pcs-yachtvape.html",
+        "evidence": "verified-html-popularity-sort",
+        "evidenceTier": "B",
+        "rawProduct": "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape",
+        "canonicalProductKey": "yachtvape|coil fused clapton 2x30ga 38ga ni80 0 70 10pcs",
+        "brand": "Yachtvape",
+        "rawProducts": [
+          "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape"
+        ],
+        "variantCount": 1,
+        "previousRank": 9,
         "rankChange": 8
       },
       {
@@ -22785,7 +22799,7 @@
         "retailerId": "vaperia",
         "category": "lichid tutunos/NET/DIY",
         "product": "La Tabaccheria Aroma KENTUCKY Deluxe Gran Riserva",
-        "rank": 5,
+        "rank": 7,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/lichide-80-4/aroma-kentucky-deluxe-gran-riserva-20ml-la-tabaccheria.html",
@@ -22799,7 +22813,7 @@
         ],
         "variantCount": 1,
         "previousRank": 1,
-        "rankChange": -4
+        "rankChange": -6
       },
       {
         "retailerId": "epotion",
@@ -22820,6 +22834,26 @@
         "variantCount": 1,
         "previousRank": 19,
         "rankChange": 4
+      },
+      {
+        "retailerId": "vaperia",
+        "category": "lichid tutunos/NET/DIY",
+        "product": "La Tabaccheria Aroma LATAKIA Deluxe Gran Riserva",
+        "rank": 9,
+        "observedAt": "2026-12-12",
+        "source": "https://vaperia.ro/?orderby=popularity",
+        "productUrl": "https://vaperia.ro/lichide-80-4/aroma-latakia-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+        "evidence": "verified-html-popularity-sort",
+        "evidenceTier": "B",
+        "rawProduct": "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria",
+        "canonicalProductKey": "la tabaccheria|aroma latakia deluxe gran riserva",
+        "brand": "La Tabaccheria",
+        "rawProducts": [
+          "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria"
+        ],
+        "variantCount": 1,
+        "previousRank": 6,
+        "rankChange": -3
       },
       {
         "retailerId": "smokee",
@@ -22889,46 +22923,6 @@
         "variantCount": 1,
         "previousRank": 72,
         "rankChange": -2
-      },
-      {
-        "retailerId": "vaperia",
-        "category": "mod",
-        "product": "Vaporesso GTX One Pro",
-        "rank": 3,
-        "observedAt": "2026-12-12",
-        "source": "https://vaperia.ro/?orderby=popularity",
-        "productUrl": "https://vaperia.ro/avansat-36-4/mod-gtx-one-pro-vaporesso-black.html",
-        "evidence": "verified-html-popularity-sort",
-        "evidenceTier": "B",
-        "rawProduct": "Mod GTX One Pro , Vaporesso - Black",
-        "canonicalProductKey": "vaporesso|gtx one pro",
-        "brand": "Vaporesso",
-        "rawProducts": [
-          "Mod GTX One Pro , Vaporesso - Black"
-        ],
-        "variantCount": 1,
-        "previousRank": 5,
-        "rankChange": 2
-      },
-      {
-        "retailerId": "vaperia",
-        "category": "lichid tutunos/NET/DIY",
-        "product": "La Tabaccheria Aroma LATAKIA Deluxe Gran Riserva",
-        "rank": 4,
-        "observedAt": "2026-12-12",
-        "source": "https://vaperia.ro/?orderby=popularity",
-        "productUrl": "https://vaperia.ro/lichide-80-4/aroma-latakia-deluxe-gran-riserva-20ml-la-tabaccheria.html",
-        "evidence": "verified-html-popularity-sort",
-        "evidenceTier": "B",
-        "rawProduct": "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria",
-        "canonicalProductKey": "la tabaccheria|aroma latakia deluxe gran riserva",
-        "brand": "La Tabaccheria",
-        "rawProducts": [
-          "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria"
-        ],
-        "variantCount": 1,
-        "previousRank": 6,
-        "rankChange": 2
       },
       {
         "retailerId": "vaperia",
@@ -23045,31 +23039,8 @@
       {
         "retailerId": "epotion",
         "category": "accesoriu RTA/mod",
-        "product": "VEEV Capsulă One Peach 1,8%",
-        "rank": 75,
-        "observedAt": "2026-12-12",
-        "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
-        "productUrl": "https://e-potion.ro/capsula-veev-one-peach/",
-        "evidence": "woocommerce-public-popularity-order",
-        "evidenceTier": "B",
-        "evidenceWindow": "lifetime-cumulative",
-        "popularityBasis": "woocommerce-total_sales",
-        "periodSales": false,
-        "brand": "VEEV",
-        "rawProduct": "Capsulă VEEV One Peach 1,8% 2ml",
-        "canonicalProductKey": "veev|capsula one peach 1 8",
-        "rawProducts": [
-          "Capsulă VEEV One Peach 1,8% 2ml"
-        ],
-        "variantCount": 1,
-        "previousRank": 76,
-        "rankChange": 1
-      },
-      {
-        "retailerId": "epotion",
-        "category": "accesoriu RTA/mod",
         "product": "Elf Bar Capsulă ă ELFA",
-        "rank": 76,
+        "rank": 74,
         "observedAt": "2026-12-12",
         "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
         "productUrl": "https://e-potion.ro/elf-bar-elfa-pro-capsula-reincarcabila/",
@@ -23086,6 +23057,29 @@
         ],
         "variantCount": 1,
         "previousRank": 75,
+        "rankChange": 1
+      },
+      {
+        "retailerId": "epotion",
+        "category": "coil prebuilt",
+        "product": "Geekvape Rezistență Mesh Z 0.15Ω",
+        "rank": 75,
+        "observedAt": "2026-12-12",
+        "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
+        "productUrl": "https://e-potion.ro/rezistenta-geekvape-sub-ohm-mesh-z-0-15-ohm/",
+        "evidence": "woocommerce-public-popularity-order",
+        "evidenceTier": "B",
+        "evidenceWindow": "lifetime-cumulative",
+        "popularityBasis": "woocommerce-total_sales",
+        "periodSales": false,
+        "brand": "Geekvape",
+        "rawProduct": "Rezistență Geekvape Mesh Z 0.15Ω",
+        "canonicalProductKey": "geekvape|rezistenta mesh z 0 15",
+        "rawProducts": [
+          "Rezistență Geekvape Mesh Z 0.15Ω"
+        ],
+        "variantCount": 1,
+        "previousRank": 74,
         "rankChange": -1
       },
       {
@@ -23272,9 +23266,29 @@
       },
       {
         "retailerId": "vaperia",
+        "category": "lichid tutunos/NET/DIY",
+        "product": "La Tabaccheria Aroma VIRGINIA Deluxe Gran Riserva",
+        "rank": 8,
+        "observedAt": "2026-12-12",
+        "source": "https://vaperia.ro/?orderby=popularity",
+        "productUrl": "https://vaperia.ro/lichide-80-4/aroma-virginia-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+        "evidence": "verified-html-popularity-sort",
+        "evidenceTier": "B",
+        "rawProduct": "Aroma VIRGINIA Deluxe Gran Riserva 20ml, La Tabaccheria",
+        "canonicalProductKey": "la tabaccheria|aroma virginia deluxe gran riserva",
+        "brand": "La Tabaccheria",
+        "rawProducts": [
+          "Aroma VIRGINIA Deluxe Gran Riserva 20ml, La Tabaccheria"
+        ],
+        "variantCount": 1,
+        "previousRank": 7,
+        "rankChange": -1
+      },
+      {
+        "retailerId": "vaperia",
         "category": "POD",
         "product": "Vaporesso XROS 6",
-        "rank": 8,
+        "rank": 10,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-xros-6-1800mah-vaporesso-chrono-black.html",
@@ -23288,13 +23302,13 @@
         ],
         "variantCount": 1,
         "previousRank": 9,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Vaporesso XROS 6 Mini",
-        "rank": 9,
+        "rank": 11,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-xros-6-mini-1600mah-vaporesso-titanium-silver.html",
@@ -23309,13 +23323,13 @@
         ],
         "variantCount": 2,
         "previousRank": 10,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Uwell Caliburn G5 Vision",
-        "rank": 11,
+        "rank": 13,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-caliburn-g5-vision-1600mah-uwell-night-black.html",
@@ -23329,13 +23343,13 @@
         ],
         "variantCount": 1,
         "previousRank": 12,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Vaporesso Apex",
-        "rank": 12,
+        "rank": 14,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-apex-pod-vaporesso-gild-black.html",
@@ -23349,13 +23363,13 @@
         ],
         "variantCount": 1,
         "previousRank": 13,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "OXVA Slim Stick X",
-        "rank": 13,
+        "rank": 15,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-slim-stick-x-pod-black-oxva.html",
@@ -23369,13 +23383,13 @@
         ],
         "variantCount": 1,
         "previousRank": 14,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "OXVA Xlim Pro 3 Leather",
-        "rank": 14,
+        "rank": 16,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-xlim-pro-3-pod-black-leather-oxva.html",
@@ -23389,13 +23403,13 @@
         ],
         "variantCount": 1,
         "previousRank": 15,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Geekvape Wenax M2 Leather Edition",
-        "rank": 15,
+        "rank": 17,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-wenax-m2-leather-edition-1200mah-geekvape-oak-grey.html",
@@ -23412,13 +23426,13 @@
         ],
         "variantCount": 4,
         "previousRank": 16,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Voopoo DORIC GO",
-        "rank": 16,
+        "rank": 18,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-doric-go-voopoo-spray-black.html",
@@ -23432,13 +23446,13 @@
         ],
         "variantCount": 1,
         "previousRank": 17,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Aspire Vilter Max",
-        "rank": 17,
+        "rank": 19,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-vilter-max-1800mah-aspire-shadow-black.html",
@@ -23453,13 +23467,13 @@
         ],
         "variantCount": 2,
         "previousRank": 18,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Aspire TUBINO",
-        "rank": 22,
+        "rank": 24,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/pod-tubino-1200mah-aspire-black.html",
@@ -23473,13 +23487,13 @@
         ],
         "variantCount": 1,
         "previousRank": 23,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Voopoo Drag S3 PnP X",
-        "rank": 23,
+        "rank": 25,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-drag-s3-pnp-x-voopoo-spray-black.html",
@@ -23493,13 +23507,13 @@
         ],
         "variantCount": 1,
         "previousRank": 24,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Geekvape Wenax Q2",
-        "rank": 24,
+        "rank": 26,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-wenax-q2-geekvape-lilac-purple.html",
@@ -23513,13 +23527,13 @@
         ],
         "variantCount": 1,
         "previousRank": 25,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Innokin NE-MO",
-        "rank": 25,
+        "rank": 27,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-pod-ne-mo-4ml-innokin-ice-blue.html",
@@ -23534,13 +23548,13 @@
         ],
         "variantCount": 2,
         "previousRank": 26,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Geekvape Soul 2",
-        "rank": 27,
+        "rank": 29,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-soul-2-2100mah-black-geekvape.html",
@@ -23554,13 +23568,13 @@
         ],
         "variantCount": 1,
         "previousRank": 28,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Voopoo Argus G3 Midnight",
-        "rank": 28,
+        "rank": 30,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-argus-g3-1500mah-midnight-black-voopoo.html",
@@ -23574,13 +23588,13 @@
         ],
         "variantCount": 1,
         "previousRank": 29,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Geekvape Wenax M2",
-        "rank": 29,
+        "rank": 31,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-wenax-m2-geekvape-iron-silver.html",
@@ -23594,13 +23608,13 @@
         ],
         "variantCount": 1,
         "previousRank": 30,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Geekvape Wenax Q Ultra",
-        "rank": 30,
+        "rank": 32,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-wenax-q-ultra-3ml-geekvape-champagne-gold.html",
@@ -23614,13 +23628,13 @@
         ],
         "variantCount": 1,
         "previousRank": 31,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Q16 Pro Plus, Justfog",
-        "rank": 31,
+        "rank": 33,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-q16-pro-plus-1500mah-justfog-black.html",
@@ -23634,13 +23648,13 @@
         ],
         "variantCount": 1,
         "previousRank": 32,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Geekvape Wenax S3 Evo",
-        "rank": 32,
+        "rank": 34,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-wenax-s3-evo-1100mah-geekvape-black.html",
@@ -23654,13 +23668,13 @@
         ],
         "variantCount": 1,
         "previousRank": 33,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Geekvape Aegis Hero Q",
-        "rank": 33,
+        "rank": 35,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-aegis-hero-q-1300mah-green-geekvape.html",
@@ -23674,13 +23688,13 @@
         ],
         "variantCount": 1,
         "previousRank": 34,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Uwell Caliburn G3 Pro",
-        "rank": 34,
+        "rank": 36,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-caliburn-g3-pro-uwell-rose-gold.html",
@@ -23694,13 +23708,13 @@
         ],
         "variantCount": 1,
         "previousRank": 35,
-        "rankChange": 1
+        "rankChange": -1
       },
       {
         "retailerId": "vaperia",
         "category": "POD",
         "product": "Aspire Vilter 2",
-        "rank": 35,
+        "rank": 37,
         "observedAt": "2026-12-12",
         "source": "https://vaperia.ro/?orderby=popularity",
         "productUrl": "https://vaperia.ro/kit-vilter-2-red-aspire.html",
@@ -23714,27 +23728,7 @@
         ],
         "variantCount": 1,
         "previousRank": 36,
-        "rankChange": 1
-      },
-      {
-        "retailerId": "vaperia",
-        "category": "POD",
-        "product": "Geekvape Soul",
-        "rank": 36,
-        "observedAt": "2026-12-12",
-        "source": "https://vaperia.ro/?orderby=popularity",
-        "productUrl": "https://vaperia.ro/soul-pod-geekvape-1500mah-4ml-pink.html",
-        "evidence": "verified-html-popularity-sort",
-        "evidenceTier": "B",
-        "rawProduct": "Soul Pod, GeekVape 1500mAh 4ml - Pink",
-        "canonicalProductKey": "geekvape|soul",
-        "brand": "Geekvape",
-        "rawProducts": [
-          "Soul Pod, GeekVape 1500mAh 4ml - Pink"
-        ],
-        "variantCount": 1,
-        "previousRank": 37,
-        "rankChange": 1
+        "rankChange": -1
       }
     ]
   },
@@ -1877296,9 +1877290,30 @@
         },
         {
           "retailerId": "epotion",
+          "category": "accesoriu RTA/mod",
+          "product": "Elf Bar Capsulă ă ELFA",
+          "rank": 74,
+          "observedAt": "2026-12-12",
+          "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
+          "productUrl": "https://e-potion.ro/elf-bar-elfa-pro-capsula-reincarcabila/",
+          "evidence": "woocommerce-public-popularity-order",
+          "evidenceTier": "B",
+          "evidenceWindow": "lifetime-cumulative",
+          "popularityBasis": "woocommerce-total_sales",
+          "periodSales": false,
+          "brand": "Elf Bar",
+          "rawProduct": "Capsulă reîncărcabilă Elf Bar ELFA 2 ml",
+          "canonicalProductKey": "elf bar|capsula a elfa",
+          "rawProducts": [
+            "Capsulă reîncărcabilă Elf Bar ELFA 2 ml"
+          ],
+          "variantCount": 1
+        },
+        {
+          "retailerId": "epotion",
           "category": "coil prebuilt",
           "product": "Geekvape Rezistență Mesh Z 0.15Ω",
-          "rank": 74,
+          "rank": 75,
           "observedAt": "2026-12-12",
           "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
           "productUrl": "https://e-potion.ro/rezistenta-geekvape-sub-ohm-mesh-z-0-15-ohm/",
@@ -1877319,7 +1877334,7 @@
           "retailerId": "epotion",
           "category": "accesoriu RTA/mod",
           "product": "VEEV Capsulă One Peach 1,8%",
-          "rank": 75,
+          "rank": 76,
           "observedAt": "2026-12-12",
           "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
           "productUrl": "https://e-potion.ro/capsula-veev-one-peach/",
@@ -1877333,27 +1877348,6 @@
           "canonicalProductKey": "veev|capsula one peach 1 8",
           "rawProducts": [
             "Capsulă VEEV One Peach 1,8% 2ml"
-          ],
-          "variantCount": 1
-        },
-        {
-          "retailerId": "epotion",
-          "category": "accesoriu RTA/mod",
-          "product": "Elf Bar Capsulă ă ELFA",
-          "rank": 76,
-          "observedAt": "2026-12-12",
-          "source": "https://e-potion.ro/wp-json/wc/store/v1/products?orderby=popularity&order=desc&per_page=100&page=1",
-          "productUrl": "https://e-potion.ro/elf-bar-elfa-pro-capsula-reincarcabila/",
-          "evidence": "woocommerce-public-popularity-order",
-          "evidenceTier": "B",
-          "evidenceWindow": "lifetime-cumulative",
-          "popularityBasis": "woocommerce-total_sales",
-          "periodSales": false,
-          "brand": "Elf Bar",
-          "rawProduct": "Capsulă reîncărcabilă Elf Bar ELFA 2 ml",
-          "canonicalProductKey": "elf bar|capsula a elfa",
-          "rawProducts": [
-            "Capsulă reîncărcabilă Elf Bar ELFA 2 ml"
           ],
           "variantCount": 1
         },
@@ -1884560,91 +1884554,91 @@
         },
         {
           "retailerId": "vaperia",
-          "category": "lichid tutunos/NET/DIY",
-          "product": "Aroma New York - Tobacco Masters, Drops",
+          "category": "coil prebuilt",
+          "product": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
           "rank": 1,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
-          "productUrl": "https://vaperia.ro/drops-/aroma-new-york-tobacco-masters-5ml-drops.html",
+          "productUrl": "https://vaperia.ro/atomizoare-rezistente/coil-mtl-fused-clapton-2x30ga-38ga-ni80-0-70%CF%89-2-5mm-10pcs-yachtvape.html",
           "evidence": "verified-html-popularity-sort",
           "evidenceTier": "B",
-          "rawProduct": "Aroma New York - Tobacco Masters 5ml, Drops",
-          "canonicalProductKey": "aroma new york tobacco masters drops",
+          "rawProduct": "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape",
+          "canonicalProductKey": "yachtvape|coil fused clapton 2x30ga 38ga ni80 0 70 10pcs",
+          "brand": "Yachtvape",
+          "rawProducts": [
+            "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape"
+          ],
+          "variantCount": 1
+        },
+        {
+          "retailerId": "vaperia",
+          "category": "lichid tutunos/NET/DIY",
+          "product": "Tobacco Butterscotch, Ohf! Salts",
+          "rank": 2,
+          "observedAt": "2026-12-12",
+          "source": "https://vaperia.ro/?orderby=popularity",
+          "productUrl": "https://vaperia.ro/lichide-80-4/tobacco-butterscotch-ohf-salts-10ml.html",
+          "evidence": "verified-html-popularity-sort",
+          "evidenceTier": "B",
+          "rawProduct": "Tobacco Butterscotch, Ohf! Salts 10ml",
+          "canonicalProductKey": "tobacco butterscotch ohf salts",
           "brand": "",
           "rawProducts": [
-            "Aroma New York - Tobacco Masters 5ml, Drops"
+            "Tobacco Butterscotch, Ohf! Salts 10ml"
           ],
           "variantCount": 1
         },
         {
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
-          "product": "Cartus VeeX, Veepon - 1.0 ohm",
-          "rank": 2,
-          "observedAt": "2026-12-12",
-          "source": "https://vaperia.ro/?orderby=popularity",
-          "productUrl": "https://vaperia.ro/atomizoare-rezistente/cartus-veex-2ml-veepon-1-0-ohm.html",
-          "evidence": "verified-html-popularity-sort",
-          "evidenceTier": "B",
-          "rawProduct": "Cartus VeeX 2ml, Veepon - 1.0 ohm",
-          "canonicalProductKey": "cartus veex veepon 1 0 ohm",
-          "brand": "",
-          "rawProducts": [
-            "Cartus VeeX 2ml, Veepon - 1.0 ohm"
-          ],
-          "variantCount": 1
-        },
-        {
-          "retailerId": "vaperia",
-          "category": "mod",
-          "product": "Vaporesso GTX One Pro",
+          "product": "Cartus eRoll Nano - 0.8ohm, Joyetech",
           "rank": 3,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
-          "productUrl": "https://vaperia.ro/avansat-36-4/mod-gtx-one-pro-vaporesso-black.html",
+          "productUrl": "https://vaperia.ro/joyetech/cartus-eroll-nano-2ml-0-8ohm-joyetech.html",
           "evidence": "verified-html-popularity-sort",
           "evidenceTier": "B",
-          "rawProduct": "Mod GTX One Pro , Vaporesso - Black",
-          "canonicalProductKey": "vaporesso|gtx one pro",
-          "brand": "Vaporesso",
+          "rawProduct": "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech",
+          "canonicalProductKey": "cartus eroll nano 0 8ohm joyetech",
+          "brand": "",
           "rawProducts": [
-            "Mod GTX One Pro , Vaporesso - Black"
+            "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech"
           ],
           "variantCount": 1
         },
         {
           "retailerId": "vaperia",
-          "category": "lichid tutunos/NET/DIY",
-          "product": "La Tabaccheria Aroma LATAKIA Deluxe Gran Riserva",
+          "category": "componente RTA",
+          "product": "Auguse Geam Radiator, - Clear",
           "rank": 4,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
-          "productUrl": "https://vaperia.ro/lichide-80-4/aroma-latakia-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+          "productUrl": "https://vaperia.ro/geamuri/geam-radiator-mtl-rta-4ml-auguse-clear.html",
           "evidence": "verified-html-popularity-sort",
           "evidenceTier": "B",
-          "rawProduct": "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria",
-          "canonicalProductKey": "la tabaccheria|aroma latakia deluxe gran riserva",
-          "brand": "La Tabaccheria",
+          "rawProduct": "Geam Radiator MTL RTA 4ml, Auguse - Clear",
+          "canonicalProductKey": "auguse|geam radiator clear",
+          "brand": "Auguse",
           "rawProducts": [
-            "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria"
+            "Geam Radiator MTL RTA 4ml, Auguse - Clear"
           ],
           "variantCount": 1
         },
         {
           "retailerId": "vaperia",
           "category": "lichid tutunos/NET/DIY",
-          "product": "La Tabaccheria Aroma KENTUCKY Deluxe Gran Riserva",
+          "product": "Aroma Manila - Tobacco Masters, Drops",
           "rank": 5,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
-          "productUrl": "https://vaperia.ro/lichide-80-4/aroma-kentucky-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+          "productUrl": "https://vaperia.ro/lichide-80-4/aroma-manila-tobacco-masters-6ml-drops.html",
           "evidence": "verified-html-popularity-sort",
           "evidenceTier": "B",
-          "rawProduct": "Aroma KENTUCKY Deluxe Gran Riserva 20ml, La Tabaccheria",
-          "canonicalProductKey": "la tabaccheria|aroma kentucky deluxe gran riserva",
-          "brand": "La Tabaccheria",
+          "rawProduct": "Aroma Manila - Tobacco Masters 6ml, Drops",
+          "canonicalProductKey": "aroma manila tobacco masters drops",
+          "brand": "",
           "rawProducts": [
-            "Aroma KENTUCKY Deluxe Gran Riserva 20ml, La Tabaccheria"
+            "Aroma Manila - Tobacco Masters 6ml, Drops"
           ],
           "variantCount": 1
         },
@@ -1884669,8 +1884663,26 @@
         {
           "retailerId": "vaperia",
           "category": "lichid tutunos/NET/DIY",
-          "product": "La Tabaccheria Aroma VIRGINIA Deluxe Gran Riserva",
+          "product": "La Tabaccheria Aroma KENTUCKY Deluxe Gran Riserva",
           "rank": 7,
+          "observedAt": "2026-12-12",
+          "source": "https://vaperia.ro/?orderby=popularity",
+          "productUrl": "https://vaperia.ro/lichide-80-4/aroma-kentucky-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+          "evidence": "verified-html-popularity-sort",
+          "evidenceTier": "B",
+          "rawProduct": "Aroma KENTUCKY Deluxe Gran Riserva 20ml, La Tabaccheria",
+          "canonicalProductKey": "la tabaccheria|aroma kentucky deluxe gran riserva",
+          "brand": "La Tabaccheria",
+          "rawProducts": [
+            "Aroma KENTUCKY Deluxe Gran Riserva 20ml, La Tabaccheria"
+          ],
+          "variantCount": 1
+        },
+        {
+          "retailerId": "vaperia",
+          "category": "lichid tutunos/NET/DIY",
+          "product": "La Tabaccheria Aroma VIRGINIA Deluxe Gran Riserva",
+          "rank": 8,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/lichide-80-4/aroma-virginia-deluxe-gran-riserva-20ml-la-tabaccheria.html",
@@ -1884686,9 +1884698,27 @@
         },
         {
           "retailerId": "vaperia",
+          "category": "lichid tutunos/NET/DIY",
+          "product": "La Tabaccheria Aroma LATAKIA Deluxe Gran Riserva",
+          "rank": 9,
+          "observedAt": "2026-12-12",
+          "source": "https://vaperia.ro/?orderby=popularity",
+          "productUrl": "https://vaperia.ro/lichide-80-4/aroma-latakia-deluxe-gran-riserva-20ml-la-tabaccheria.html",
+          "evidence": "verified-html-popularity-sort",
+          "evidenceTier": "B",
+          "rawProduct": "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria",
+          "canonicalProductKey": "la tabaccheria|aroma latakia deluxe gran riserva",
+          "brand": "La Tabaccheria",
+          "rawProducts": [
+            "Aroma LATAKIA Deluxe Gran Riserva 20ml, La Tabaccheria"
+          ],
+          "variantCount": 1
+        },
+        {
+          "retailerId": "vaperia",
           "category": "POD",
           "product": "Vaporesso XROS 6",
-          "rank": 8,
+          "rank": 10,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-xros-6-1800mah-vaporesso-chrono-black.html",
@@ -1884706,7 +1884736,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Vaporesso XROS 6 Mini",
-          "rank": 9,
+          "rank": 11,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-xros-6-mini-1600mah-vaporesso-titanium-silver.html",
@@ -1884725,7 +1884755,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Uwell Caliburn G5 Vision",
-          "rank": 11,
+          "rank": 13,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-caliburn-g5-vision-1600mah-uwell-night-black.html",
@@ -1884743,7 +1884773,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Vaporesso Apex",
-          "rank": 12,
+          "rank": 14,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-apex-pod-vaporesso-gild-black.html",
@@ -1884761,7 +1884791,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "OXVA Slim Stick X",
-          "rank": 13,
+          "rank": 15,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-slim-stick-x-pod-black-oxva.html",
@@ -1884779,7 +1884809,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "OXVA Xlim Pro 3 Leather",
-          "rank": 14,
+          "rank": 16,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-xlim-pro-3-pod-black-leather-oxva.html",
@@ -1884797,7 +1884827,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Geekvape Wenax M2 Leather Edition",
-          "rank": 15,
+          "rank": 17,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-wenax-m2-leather-edition-1200mah-geekvape-oak-grey.html",
@@ -1884818,7 +1884848,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Voopoo DORIC GO",
-          "rank": 16,
+          "rank": 18,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-doric-go-voopoo-spray-black.html",
@@ -1884836,7 +1884866,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Aspire Vilter Max",
-          "rank": 17,
+          "rank": 19,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-vilter-max-1800mah-aspire-shadow-black.html",
@@ -1884855,7 +1884885,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Aspire TUBINO",
-          "rank": 22,
+          "rank": 24,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/pod-tubino-1200mah-aspire-black.html",
@@ -1884873,7 +1884903,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Voopoo Drag S3 PnP X",
-          "rank": 23,
+          "rank": 25,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-drag-s3-pnp-x-voopoo-spray-black.html",
@@ -1884891,7 +1884921,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Geekvape Wenax Q2",
-          "rank": 24,
+          "rank": 26,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-wenax-q2-geekvape-lilac-purple.html",
@@ -1884909,7 +1884939,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Innokin NE-MO",
-          "rank": 25,
+          "rank": 27,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-pod-ne-mo-4ml-innokin-ice-blue.html",
@@ -1884928,7 +1884958,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Geekvape Soul 2",
-          "rank": 27,
+          "rank": 29,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-soul-2-2100mah-black-geekvape.html",
@@ -1884946,7 +1884976,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Voopoo Argus G3 Midnight",
-          "rank": 28,
+          "rank": 30,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-argus-g3-1500mah-midnight-black-voopoo.html",
@@ -1884964,7 +1884994,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Geekvape Wenax M2",
-          "rank": 29,
+          "rank": 31,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-wenax-m2-geekvape-iron-silver.html",
@@ -1884982,7 +1885012,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Geekvape Wenax Q Ultra",
-          "rank": 30,
+          "rank": 32,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-wenax-q-ultra-3ml-geekvape-champagne-gold.html",
@@ -1885000,7 +1885030,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Q16 Pro Plus, Justfog",
-          "rank": 31,
+          "rank": 33,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-q16-pro-plus-1500mah-justfog-black.html",
@@ -1885018,7 +1885048,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Geekvape Wenax S3 Evo",
-          "rank": 32,
+          "rank": 34,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-wenax-s3-evo-1100mah-geekvape-black.html",
@@ -1885036,7 +1885066,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Geekvape Aegis Hero Q",
-          "rank": 33,
+          "rank": 35,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-aegis-hero-q-1300mah-green-geekvape.html",
@@ -1885054,7 +1885084,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Uwell Caliburn G3 Pro",
-          "rank": 34,
+          "rank": 36,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-caliburn-g3-pro-uwell-rose-gold.html",
@@ -1885072,7 +1885102,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Aspire Vilter 2",
-          "rank": 35,
+          "rank": 37,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/kit-vilter-2-red-aspire.html",
@@ -1885090,7 +1885120,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Geekvape Soul",
-          "rank": 36,
+          "rank": 38,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/soul-pod-geekvape-1500mah-4ml-pink.html",
@@ -1885108,7 +1885138,7 @@
           "retailerId": "vaperia",
           "category": "mod",
           "product": "MechVape Paramour V2",
-          "rank": 37,
+          "rank": 39,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/mod-paramour-v2-sbs-100w-18650-21700-mechvape-silver-black.html",
@@ -1885126,7 +1885156,7 @@
           "retailerId": "vaperia",
           "category": "mod",
           "product": "MechVape Paramour V2, - Full",
-          "rank": 38,
+          "rank": 40,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/mod-paramour-v2-sbs-100w-18650-21700-mechvape-full-silver.html",
@@ -1885144,7 +1885174,7 @@
           "retailerId": "vaperia",
           "category": "mod",
           "product": "Nitrous Pocket Edition, Nitrous X VRK",
-          "rank": 39,
+          "rank": 41,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/mod-nitrous-pocket-black-edition-80w-18650-nitrous-x-vrk-black.html",
@@ -1885162,7 +1885192,7 @@
           "retailerId": "vaperia",
           "category": "mod",
           "product": "Blade DNA60, Vypers Vapes X Wick'd",
-          "rank": 40,
+          "rank": 42,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/mod-blade-dna60-vypers-vapes-x-wick-d-black-silver.html",
@@ -1885180,7 +1885210,7 @@
           "retailerId": "vaperia",
           "category": "mod",
           "product": "Eleaf iStick Pico Plus",
-          "rank": 41,
+          "rank": 43,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/mod-istick-pico-plus-eleaf-silver.html",
@@ -1885199,7 +1885229,7 @@
           "retailerId": "vaperia",
           "category": "mod",
           "product": "Cthulhu Craftsman",
-          "rank": 43,
+          "rank": 45,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/mod-craftsman-cthulhu-5452-4.html",
@@ -1885217,7 +1885247,7 @@
           "retailerId": "vaperia",
           "category": "mod",
           "product": "Eleaf iStick i40",
-          "rank": 44,
+          "rank": 46,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/mod-istick-i40-2600mah-eleaf-4917-4.html",
@@ -1885235,7 +1885265,7 @@
           "retailerId": "vaperia",
           "category": "mod",
           "product": "Notion 18350, Timesvape",
-          "rank": 45,
+          "rank": 47,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/mod-notion-mtl-18350-timesvape-4541-4.html",
@@ -1885253,7 +1885283,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Cartus VeeX, Veepon - 1.2 ohm",
-          "rank": 46,
+          "rank": 48,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-veex-2ml-veepon-1-2-ohm.html",
@@ -1885270,8 +1885300,26 @@
         {
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
+          "product": "Cartus VeeX, Veepon - 1.0 ohm",
+          "rank": 49,
+          "observedAt": "2026-12-12",
+          "source": "https://vaperia.ro/?orderby=popularity",
+          "productUrl": "https://vaperia.ro/cartus-veex-2ml-veepon-1-0-ohm.html",
+          "evidence": "verified-html-popularity-sort",
+          "evidenceTier": "B",
+          "rawProduct": "Cartus VeeX 2ml, Veepon - 1.0 ohm",
+          "canonicalProductKey": "cartus veex veepon 1 0 ohm",
+          "brand": "",
+          "rawProducts": [
+            "Cartus VeeX 2ml, Veepon - 1.0 ohm"
+          ],
+          "variantCount": 1
+        },
+        {
+          "retailerId": "vaperia",
+          "category": "accesoriu RTA/mod",
           "product": "Cartus VeeX, Veepon - 0.8 ohm",
-          "rank": 48,
+          "rank": 50,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-veex-2ml-veepon-0-8-ohm.html",
@@ -1885289,7 +1885337,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Cartus VeeX, Veepon - 0.6 ohm",
-          "rank": 49,
+          "rank": 51,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-veex-2ml-veepon-0-6-ohm.html",
@@ -1885325,7 +1885373,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Uwell Cartus GPP ALPHA 0.6Ω",
-          "rank": 51,
+          "rank": 53,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-gpp-alpha-0-6%CF%89-3ml-uwell.html",
@@ -1885343,7 +1885391,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Uwell Cartus GPP ALPHA 0.9Ω",
-          "rank": 52,
+          "rank": 54,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-gpp-alpha-0-9%CF%89-3ml-uwell.html",
@@ -1885359,27 +1885407,9 @@
         },
         {
           "retailerId": "vaperia",
-          "category": "coil prebuilt",
-          "product": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
-          "rank": 9,
-          "observedAt": "2026-12-12",
-          "source": "https://vaperia.ro/rezistente-d-i-y?orderby=popularity",
-          "productUrl": "https://vaperia.ro/rezistente-d-i-y/coil-mtl-fused-clapton-2x30ga-38ga-ni80-0-70%CF%89-2-5mm-10pcs-yachtvape.html",
-          "evidence": "verified-html-popularity-sort",
-          "evidenceTier": "B",
-          "rawProduct": "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape",
-          "canonicalProductKey": "yachtvape|coil fused clapton 2x30ga 38ga ni80 0 70 10pcs",
-          "brand": "Yachtvape",
-          "rawProducts": [
-            "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape"
-          ],
-          "variantCount": 1
-        },
-        {
-          "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "OXVA Cartus Nexlim 1.2ohm",
-          "rank": 54,
+          "rank": 56,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-nexlim-4ml-1-2ohm-oxva.html",
@@ -1885397,7 +1885427,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "OXVA Cartus Nexlim 0.8ohm",
-          "rank": 55,
+          "rank": 57,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-nexlim-4ml-0-8ohm-oxva.html",
@@ -1885415,7 +1885445,7 @@
           "retailerId": "vaperia",
           "category": "coil prebuilt",
           "product": "Aspire Rezistenta Flexus AF Mesh 0.8ohm",
-          "rank": 56,
+          "rank": 58,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/rezistenta-flexus-af-mesh-0-8ohm-aspire.html",
@@ -1885433,7 +1885463,7 @@
           "retailerId": "vaperia",
           "category": "coil prebuilt",
           "product": "Vaporesso Rezistenta GTX Mesh 1.2ohm",
-          "rank": 57,
+          "rank": 59,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/rezistenta-gtx-mesh-1-2ohm-vaporesso.html",
@@ -1885451,7 +1885481,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "OXVA Slim Stick X 1.0ohm",
-          "rank": 58,
+          "rank": 60,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/pod-slim-stick-x-1-0ohm-2ml-oxva.html",
@@ -1885469,7 +1885499,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Cartus PX Pro 4 PureMax 1.2 ohm, Sx Mini",
-          "rank": 59,
+          "rank": 61,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-px-pro-4-puremax-1-2-ohm-sx-mini.html",
@@ -1885487,7 +1885517,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "LVE Cartus ORION II PRO",
-          "rank": 60,
+          "rank": 62,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-orion-ii-pro-lve.html",
@@ -1885523,7 +1885553,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Geekvape Cartus Wenax Q 0.8ohm Mesh",
-          "rank": 62,
+          "rank": 64,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-wenax-q-0-8ohm-mesh-3ml-geekvape.html",
@@ -1885541,7 +1885571,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "OXVA Cartus Xlim V3 0.6 ohm",
-          "rank": 63,
+          "rank": 65,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-xlim-v2-0-6-ohm-oxva.html",
@@ -1885559,7 +1885589,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Voopoo Cartus DORIC GO",
-          "rank": 64,
+          "rank": 66,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-doric-go-1-0mah-voopoo.html",
@@ -1885577,7 +1885607,7 @@
           "retailerId": "vaperia",
           "category": "coil prebuilt",
           "product": "Lost Vape Rezistenta Mesh Orion II 0.6ohm",
-          "rank": 65,
+          "rank": 67,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/rezistenta-mesh-orion-ii-0-6ohm-lost-vape.html",
@@ -1885595,7 +1885625,7 @@
           "retailerId": "vaperia",
           "category": "coil prebuilt",
           "product": "Rezistenta P6 0.5ohm, Kamry",
-          "rank": 66,
+          "rank": 68,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/rezistenta-p6-0-5ohm-kamry.html",
@@ -1885613,7 +1885643,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "OXVA Cartus Xlim V3 Top Fill 1.2ohm",
-          "rank": 67,
+          "rank": 69,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-xlim-v3-top-fill-1-2ohm-oxva.html",
@@ -1885631,7 +1885661,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "OXVA Cartus Xlim V3 Top Fill 0.8ohm",
-          "rank": 68,
+          "rank": 70,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-xlim-v3-top-fill-0-8ohm-oxva.html",
@@ -1885649,7 +1885679,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "La Tabaccheria Cartus LION 0.8ohm",
-          "rank": 69,
+          "rank": 71,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-lion-pod-0-8ohm-la-tabaccheria.html",
@@ -1885667,7 +1885697,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Aspire Cartus Tubino 0.8ohm",
-          "rank": 70,
+          "rank": 72,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-tubino-kit-0-8ohm-aspire.html",
@@ -1885686,7 +1885716,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Aspire Cartus Tubino 1.1ohm",
-          "rank": 71,
+          "rank": 73,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-tubino-kit-1-1ohm-aspire.html",
@@ -1885704,7 +1885734,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Aspire Cartus Tubino 1.2ohm",
-          "rank": 73,
+          "rank": 75,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-tubino-pod-1-2ohm-aspire.html",
@@ -1885722,7 +1885752,7 @@
           "retailerId": "vaperia",
           "category": "coil prebuilt",
           "product": "Voopoo Rezistenta PNP X 1.0ohm",
-          "rank": 74,
+          "rank": 76,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/rezistenta-pnp-x-1-0ohm-voopoo.html",
@@ -1885740,7 +1885770,7 @@
           "retailerId": "vaperia",
           "category": "RTA",
           "product": "Ennequadro Mods BAYA",
-          "rank": 75,
+          "rank": 77,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/baya-rta-silver-ennequadro-mods.html",
@@ -1885758,7 +1885788,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Aspire Cartus Nexi Pro 1.2ohm",
-          "rank": 76,
+          "rank": 78,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-nexi-pro-1-2ohm-aspire.html",
@@ -1885776,7 +1885806,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Innokin Cartus N 0.8ohm",
-          "rank": 77,
+          "rank": 79,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-n-pod-0-8ohm-innokin.html",
@@ -1885794,7 +1885824,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Geekvape Cartus Wenax Q 0.6ohm Mesh",
-          "rank": 78,
+          "rank": 80,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-wenax-q-0-6ohm-mesh-3ml-geekvape.html",
@@ -1885812,7 +1885842,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Vaporesso Cartus Luxe Q - 1ohm",
-          "rank": 79,
+          "rank": 81,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-luxe-q-1ohm-vaporesso.html",
@@ -1885830,7 +1885860,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Voopoo Cartus Argus V2, Top Fill - 0.7ohm",
-          "rank": 80,
+          "rank": 82,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-argus-v2-top-fill-3ml-0-7ohm-voopoo.html",
@@ -1885848,7 +1885878,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Voopoo Cartus Argus V2, Top Fill - 1.0ohm",
-          "rank": 81,
+          "rank": 83,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-argus-v2-top-fill-3ml-1-0ohm-voopoo.html",
@@ -1885866,7 +1885896,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Vaporesso Cartus Apex 0.6ohm",
-          "rank": 82,
+          "rank": 84,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-apex-0-6ohm-vaporesso.html",
@@ -1885884,7 +1885914,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Cartus eRoll Nano - 1.0ohm, Joyetech",
-          "rank": 83,
+          "rank": 85,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-eroll-nano-2ml-1-0ohm-joyetech.html",
@@ -1885901,26 +1885931,8 @@
         {
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
-          "product": "Cartus eRoll Nano - 0.8ohm, Joyetech",
-          "rank": 84,
-          "observedAt": "2026-12-12",
-          "source": "https://vaperia.ro/?orderby=popularity",
-          "productUrl": "https://vaperia.ro/cartus-eroll-nano-2ml-0-8ohm-joyetech.html",
-          "evidence": "verified-html-popularity-sort",
-          "evidenceTier": "B",
-          "rawProduct": "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech",
-          "canonicalProductKey": "cartus eroll nano 0 8ohm joyetech",
-          "brand": "",
-          "rawProducts": [
-            "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech"
-          ],
-          "variantCount": 1
-        },
-        {
-          "retailerId": "vaperia",
-          "category": "accesoriu RTA/mod",
           "product": "Voopoo Cartus pnp X",
-          "rank": 85,
+          "rank": 87,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-pnp-x-mtl-5ml-voopoo-black.html",
@@ -1885938,7 +1885950,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Geekvape Cartus Wenax Q 0.4ohm",
-          "rank": 86,
+          "rank": 88,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-wenax-q-0-4ohm-geekvape.html",
@@ -1885956,7 +1885968,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Geekvape Cartus Wenax M V2 1.2ohm",
-          "rank": 87,
+          "rank": 89,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-wenax-m-v2-1-2ohm-geekvape.html",
@@ -1885974,7 +1885986,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Geekvape Cartus Wenax M V2 0.8ohm",
-          "rank": 88,
+          "rank": 90,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-wenax-m-v2-0-8ohm-geekvape.html",
@@ -1885992,7 +1886004,7 @@
           "retailerId": "vaperia",
           "category": "coil prebuilt",
           "product": "Aspire Rezistenta Flexus AF Mesh 0.4ohm",
-          "rank": 89,
+          "rank": 91,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/rezistenta-flexus-af-mesh-0-4ohm-aspire.html",
@@ -1886010,7 +1886022,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Cartus PX25 Pro 2 PureMax 0.4 ohm, Sx Mini",
-          "rank": 90,
+          "rank": 92,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cartus-px25-pro-2-puremax-0-4-ohm-sx-mini.html",
@@ -1886028,7 +1886040,7 @@
           "retailerId": "vaperia",
           "category": "POD",
           "product": "Geekvape Mustiuc soft - touch Wenax M1 ( 2buc )",
-          "rank": 91,
+          "rank": 93,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/mustiuc-soft-touch-wenax-m1-2buc-geekvape.html",
@@ -1886046,7 +1886058,7 @@
           "retailerId": "vaperia",
           "category": "incarcator",
           "product": "Incarcator MC1 V2, Xtar",
-          "rank": 92,
+          "rank": 94,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/incarcator-mc1-v2-xtar.html",
@@ -1886064,7 +1886076,7 @@
           "retailerId": "vaperia",
           "category": "unelte build",
           "product": "Surubelnita 4-1, Fumytech",
-          "rank": 93,
+          "rank": 95,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/surubelnita-4-1-fumytech.html",
@@ -1886082,7 +1886094,7 @@
           "retailerId": "vaperia",
           "category": "incarcator",
           "product": "Innokin Incarcator Trine",
-          "rank": 94,
+          "rank": 96,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/incarcator-trine-innokin.html",
@@ -1886100,7 +1886112,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Voopoo Pachet 20 Filtre Doric Galaxy",
-          "rank": 95,
+          "rank": 97,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/pachet-20-filtre-doric-galaxy-voopoo-alb.html",
@@ -1886118,7 +1886130,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Carcasa plastic acumulatori 2x21700 / Waves",
-          "rank": 96,
+          "rank": 98,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/carcasa-plastic-acumulatori-2x21700-waves.html",
@@ -1886136,7 +1886148,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Wrap Folie acumulator Katana",
-          "rank": 97,
+          "rank": 99,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/wrap-folie-acumulator-18650-katana.html",
@@ -1886154,7 +1886166,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "BP Mods Wrap Model E, X Odb",
-          "rank": 98,
+          "rank": 100,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/wrap-18650-model-e-bp-mods-x-odb.html",
@@ -1886172,7 +1886184,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Carcasa Vi Class Skull, Sx Mini",
-          "rank": 99,
+          "rank": 101,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/carcasa-vi-class-skull-sx-mini.html",
@@ -1886190,7 +1886202,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Wrap Brown Skull",
-          "rank": 100,
+          "rank": 102,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/wrap-18650-brown-skull.html",
@@ -1886208,7 +1886220,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Wrap Military Beige",
-          "rank": 101,
+          "rank": 103,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/wrap-18650-military-beige.html",
@@ -1886226,7 +1886238,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Wrap 20700/ Suicide Squad",
-          "rank": 102,
+          "rank": 104,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/wrap-20700-21700-suicide-squad.html",
@@ -1886244,7 +1886256,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "BP Mods Wrap Model C, X Odb",
-          "rank": 103,
+          "rank": 105,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/wrap-18650-model-c-bp-mods-x-odb.html",
@@ -1886262,7 +1886274,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "BP Mods Wrap Model B, X Odb",
-          "rank": 104,
+          "rank": 106,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/wrap-18650-model-b-bp-mods-x-odb.html",
@@ -1886280,7 +1886292,7 @@
           "retailerId": "vaperia",
           "category": "incarcator",
           "product": "Incarcator UMS4, Nitecore",
-          "rank": 105,
+          "rank": 107,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/incarcator-ums4-nitecore.html",
@@ -1886298,7 +1886310,7 @@
           "retailerId": "vaperia",
           "category": "unelte build",
           "product": "Cleste D.I.Y Mini",
-          "rank": 106,
+          "rank": 108,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/cleste-d-i-y-mini.html",
@@ -1886316,7 +1886328,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Vaporesso Husa Revenger",
-          "rank": 107,
+          "rank": 109,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/husa-revenger-vaporesso-4744-4.html",
@@ -1886334,7 +1886346,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Vaporesso Husa Luxe Nano",
-          "rank": 108,
+          "rank": 110,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/husa-luxe-nano-vaporesso.html",
@@ -1886352,7 +1886364,7 @@
           "retailerId": "vaperia",
           "category": "unelte build",
           "product": "Foarfeca pliabila / tip ochelari",
-          "rank": 109,
+          "rank": 111,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/foarfeca-pliabila-tip-ochelari.html",
@@ -1886370,7 +1886382,7 @@
           "retailerId": "vaperia",
           "category": "accesoriu RTA/mod",
           "product": "Voopoo Husa silicon Drag S",
-          "rank": 110,
+          "rank": 112,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
           "productUrl": "https://vaperia.ro/husa-silicon-drag-s-voopoo.html",
@@ -1887102,60 +1887114,6 @@
           "brand": "",
           "rawProducts": [
             "Rezistente Fused Clapton 0.35ohm, Scott MTL"
-          ],
-          "variantCount": 1
-        },
-        {
-          "retailerId": "vaperia",
-          "category": "componente RTA",
-          "product": "Ambition Mods Extensie Standard Bi2hop",
-          "rank": 1,
-          "observedAt": "2026-12-12",
-          "source": "https://vaperia.ro/accesorii-60-4?orderby=popularity",
-          "productUrl": "https://vaperia.ro/accesorii-60-4/extensie-standard-bi2hop-mtl-rta-ambition-mods-5414-4.html",
-          "evidence": "verified-html-popularity-sort",
-          "evidenceTier": "B",
-          "rawProduct": "Extensie Standard Bi2hop MTL RTA, Ambition Mods",
-          "canonicalProductKey": "ambition mods|extensie standard bi2hop",
-          "brand": "Ambition Mods",
-          "rawProducts": [
-            "Extensie Standard Bi2hop MTL RTA, Ambition Mods"
-          ],
-          "variantCount": 1
-        },
-        {
-          "retailerId": "vaperia",
-          "category": "componente RTA",
-          "product": "Ambition Mods Geam Bi2hop",
-          "rank": 2,
-          "observedAt": "2026-12-12",
-          "source": "https://vaperia.ro/accesorii-60-4?orderby=popularity",
-          "productUrl": "https://vaperia.ro/accesorii-60-4/geam-ultem-4ml-bi2hop-mtl-rta-ambition-mods.html",
-          "evidence": "verified-html-popularity-sort",
-          "evidenceTier": "B",
-          "rawProduct": "Geam Ultem 4ml Bi2hop MTL RTA, Ambition Mods",
-          "canonicalProductKey": "ambition mods|geam bi2hop",
-          "brand": "Ambition Mods",
-          "rawProducts": [
-            "Geam Ultem 4ml Bi2hop MTL RTA, Ambition Mods"
-          ],
-          "variantCount": 1
-        },
-        {
-          "retailerId": "vaperia",
-          "category": "componente RTA",
-          "product": "Ambition Mods Extensie Top Refill Bi2hop",
-          "rank": 3,
-          "observedAt": "2026-12-12",
-          "source": "https://vaperia.ro/accesorii-60-4?orderby=popularity",
-          "productUrl": "https://vaperia.ro/accesorii-60-4/extensie-top-refill-bi2hop-mtl-rta-ambition-mods.html",
-          "evidence": "verified-html-popularity-sort",
-          "evidenceTier": "B",
-          "rawProduct": "Extensie Top Refill Bi2hop MTL RTA , Ambition Mods",
-          "canonicalProductKey": "ambition mods|extensie top refill bi2hop",
-          "brand": "Ambition Mods",
-          "rawProducts": [
-            "Extensie Top Refill Bi2hop MTL RTA , Ambition Mods"
           ],
           "variantCount": 1
         },
@@ -1895277,10 +1895235,10 @@
   ],
   "discoveredSourceStatus": {
     "date": "2026-12-12",
-    "generatedAt": "2026-12-12T19:42:20.884Z",
-    "verifiedSources": 50,
+    "generatedAt": "2026-12-12T20:30:39.986Z",
+    "verifiedSources": 49,
     "totalCandidates": 109,
-    "rankingsAdded": 770,
+    "rankingsAdded": 768,
     "bySource": [
       {
         "retailerId": "smokee",
@@ -1895303,7 +1895261,7 @@
         "source": "https://vaperia.ro/?orderby=popularity",
         "verified": true,
         "evidenceType": "retailer-popularity-sort",
-        "rankings": 109,
+        "rankings": 110,
         "error": null
       },
       {
@@ -1895341,10 +1895299,10 @@
       {
         "retailerId": "vaperia",
         "source": "https://vaperia.ro/accesorii-60-4?orderby=popularity",
-        "verified": true,
-        "evidenceType": "retailer-popularity-sort",
-        "rankings": 3,
-        "error": null
+        "verified": false,
+        "evidenceType": null,
+        "rankings": 0,
+        "error": "HTTP 429"
       },
       {
         "retailerId": "vapepoint",
@@ -1897134,12 +1897092,12 @@
     },
     {
       "retailerId": "vaperia",
-      "category": "lichid tutunos/NET/DIY",
-      "product": "Aroma New York - Tobacco Masters, Drops",
+      "category": "coil prebuilt",
+      "product": "Yachtvape Coil Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω (10pcs)",
       "rank": 1,
       "observedAt": "2026-12-12",
       "source": "https://vaperia.ro/?orderby=popularity",
-      "productUrl": "https://vaperia.ro/drops-/aroma-new-york-tobacco-masters-5ml-drops.html",
+      "productUrl": "https://vaperia.ro/atomizoare-rezistente/coil-mtl-fused-clapton-2x30ga-38ga-ni80-0-70%CF%89-2-5mm-10pcs-yachtvape.html",
       "evidence": "public-product-demand-signals",
       "evidenceTier": "C",
       "reviewCount": 0,
@@ -1897151,11 +1897109,38 @@
       "viewCountDelta": 0,
       "wishlistCountDelta": 0,
       "baseline": true,
-      "rawProduct": "Aroma New York - Tobacco Masters 5ml, Drops",
-      "canonicalProductKey": "aroma new york tobacco masters drops",
+      "rawProduct": "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape",
+      "canonicalProductKey": "yachtvape|coil fused clapton 2x30ga 38ga ni80 0 70 10pcs",
+      "brand": "Yachtvape",
+      "rawProducts": [
+        "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape"
+      ],
+      "variantCount": 1
+    },
+    {
+      "retailerId": "vaperia",
+      "category": "accesoriu RTA/mod",
+      "product": "Clearomizor",
+      "rank": 1,
+      "observedAt": "2026-12-12",
+      "source": "https://vaperia.ro/rta?orderby=popularity",
+      "productUrl": "https://vaperia.ro/clearomizor",
+      "evidence": "public-product-demand-signals",
+      "evidenceTier": "C",
+      "reviewCount": 0,
+      "ratingValue": null,
+      "latestReviewDate": null,
+      "viewCount": 0,
+      "wishlistCount": 980,
+      "reviewCountDelta": 0,
+      "viewCountDelta": 0,
+      "wishlistCountDelta": 0,
+      "baseline": true,
+      "rawProduct": "Clearomizor",
+      "canonicalProductKey": "clearomizor",
       "brand": "",
       "rawProducts": [
-        "Aroma New York - Tobacco Masters 5ml, Drops"
+        "Clearomizor"
       ],
       "variantCount": 1
     },
@@ -1898039,12 +1898024,28 @@
         },
         {
           "retailerId": "vaperia",
-          "category": "lichid tutunos/NET/DIY",
-          "product": "Aroma New York - Tobacco Masters 5ml, Drops",
+          "category": "coil prebuilt",
+          "product": "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape",
           "rank": 1,
           "observedAt": "2026-12-12",
           "source": "https://vaperia.ro/?orderby=popularity",
-          "productUrl": "https://vaperia.ro/drops-/aroma-new-york-tobacco-masters-5ml-drops.html",
+          "productUrl": "https://vaperia.ro/atomizoare-rezistente/coil-mtl-fused-clapton-2x30ga-38ga-ni80-0-70%CF%89-2-5mm-10pcs-yachtvape.html",
+          "evidence": "public-product-demand-signals",
+          "evidenceTier": "C",
+          "reviewCount": null,
+          "ratingValue": null,
+          "latestReviewDate": null,
+          "viewCount": null,
+          "wishlistCount": 980
+        },
+        {
+          "retailerId": "vaperia",
+          "category": "accesoriu RTA/mod",
+          "product": "Clearomizor",
+          "rank": 1,
+          "observedAt": "2026-12-12",
+          "source": "https://vaperia.ro/rta?orderby=popularity",
+          "productUrl": "https://vaperia.ro/clearomizor",
           "evidence": "public-product-demand-signals",
           "evidenceTier": "C",
           "reviewCount": null,
@@ -1898106,7 +1898107,7 @@
   ],
   "productCounterProbeStatus": {
     "date": "2026-12-12",
-    "generatedAt": "2026-12-12T19:44:56.201Z",
+    "generatedAt": "2026-12-12T20:32:43.062Z",
     "pagesProbed": 228,
     "countersFound": 0,
     "retailersWithCounters": 0,
@@ -1899626,8 +1899627,8 @@
       },
       {
         "retailerId": "vaperia",
-        "product": "Aroma New York - Tobacco Masters 5ml, Drops",
-        "source": "https://vaperia.ro/drops-/aroma-new-york-tobacco-masters-5ml-drops.html",
+        "product": "Coil Mtl Fused Clapton 2x30Ga/38Ga Ni80 0.70Ω 2.5mm (10pcs), Yachtvape",
+        "source": "https://vaperia.ro/atomizoare-rezistente/coil-mtl-fused-clapton-2x30ga-38ga-ni80-0-70%CF%89-2-5mm-10pcs-yachtvape.html",
         "found": false,
         "value": null,
         "evidence": null,
@@ -1899640,7 +1899641,7 @@
         "found": false,
         "value": null,
         "evidence": null,
-        "error": "HTTP 429"
+        "error": null
       },
       {
         "retailerId": "vaperia",
@@ -1899653,17 +1899654,8 @@
       },
       {
         "retailerId": "vaperia",
-        "product": "Extensie Standard Bi2hop MTL RTA, Ambition Mods",
-        "source": "https://vaperia.ro/accesorii-60-4/extensie-standard-bi2hop-mtl-rta-ambition-mods-5414-4.html",
-        "found": false,
-        "value": null,
-        "evidence": null,
-        "error": "HTTP 429"
-      },
-      {
-        "retailerId": "vaperia",
-        "product": "Cartus VeeX 2ml, Veepon - 1.0 ohm",
-        "source": "https://vaperia.ro/atomizoare-rezistente/cartus-veex-2ml-veepon-1-0-ohm.html",
+        "product": "Tobacco Butterscotch, Ohf! Salts 10ml",
+        "source": "https://vaperia.ro/lichide-80-4/tobacco-butterscotch-ohf-salts-10ml.html",
         "found": false,
         "value": null,
         "evidence": null,
@@ -1899698,17 +1899690,8 @@
       },
       {
         "retailerId": "vaperia",
-        "product": "Geam Ultem 4ml Bi2hop MTL RTA, Ambition Mods",
-        "source": "https://vaperia.ro/accesorii-60-4/geam-ultem-4ml-bi2hop-mtl-rta-ambition-mods.html",
-        "found": false,
-        "value": null,
-        "evidence": null,
-        "error": "HTTP 429"
-      },
-      {
-        "retailerId": "vaperia",
-        "product": "Mod GTX One Pro , Vaporesso - Black",
-        "source": "https://vaperia.ro/avansat-36-4/mod-gtx-one-pro-vaporesso-black.html",
+        "product": "Cartus eRoll Nano 2ml - 0.8ohm, Joyetech",
+        "source": "https://vaperia.ro/joyetech/cartus-eroll-nano-2ml-0-8ohm-joyetech.html",
         "found": false,
         "value": null,
         "evidence": null,
@@ -1899727,6 +1899710,24 @@
         "retailerId": "vaperia",
         "product": "Baza Nautilus Prime RBA, Aspire",
         "source": "https://vaperia.ro/baze-rba-rta/baza-nautilus-prime-rba-aspire.html",
+        "found": false,
+        "value": null,
+        "evidence": null,
+        "error": "HTTP 429"
+      },
+      {
+        "retailerId": "vaperia",
+        "product": "Wire Shots Twisted KA1 28GAx3, UD",
+        "source": "https://vaperia.ro/rezistente-d-i-y/wire-shots-twisted-ka1-28gax3-ud.html",
+        "found": false,
+        "value": null,
+        "evidence": null,
+        "error": "HTTP 429"
+      },
+      {
+        "retailerId": "vaperia",
+        "product": "Geam Radiator MTL RTA 4ml, Auguse - Clear",
+        "source": "https://vaperia.ro/geamuri/geam-radiator-mtl-rta-4ml-auguse-clear.html",
         "found": false,
         "value": null,
         "evidence": null,
@@ -1900168,26 +1900169,26 @@
   },
   "demandProbeStatus": {
     "date": "2026-12-12",
-    "generatedAt": "2026-12-12T19:44:56.201Z",
-    "signalsFound": 40,
+    "generatedAt": "2026-12-12T20:32:43.062Z",
+    "signalsFound": 41,
     "retailersWithSignals": 9,
     "reviewSignals": 14,
     "viewSignals": 11,
-    "wishlistSignals": 26
+    "wishlistSignals": 27
   },
   "canonicalization": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-12T19:46:03.285Z",
+    "generatedAt": "2026-12-12T20:34:03.466Z",
     "rule": "Variants, colours, equivalent brand spellings and retailer title noise are consolidated into a canonical product identity before national aggregation. Original titles remain in rawProduct/rawProducts for audit.",
     "before": {
-      "rankings": 1241,
+      "rankings": 1239,
       "actualSales": 0,
-      "demandSignals": 40
+      "demandSignals": 41
     },
     "after": {
-      "rankings": 1081,
+      "rankings": 1079,
       "actualSales": 0,
-      "demandSignals": 38
+      "demandSignals": 39
     }
   }
 }
