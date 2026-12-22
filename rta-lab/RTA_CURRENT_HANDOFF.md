@@ -1,5 +1,8 @@
 # RTA SENSORY ATLAS — HANDOFF OPERATIV V0.2 (14.10.2026)
 
+> **22.12.2026 · Inventar și probe curente**
+> Începe cu [actualizarea din decembrie](RTA_UPDATE_20261222.md) și [inventarul](RTA_INVENTAR_20261222.json). Sursa aplicației este RTA_OWNERSHIP din data/core.js. În total sunt **15 platforme și 44 de atomizoare active**. Cele 42 RTA includ un BY-ka V7+ separat de V11 și 6 Prime (minimum 4 SE). Sunt 2 GAIA și, separat, 2 moduri Dicodes Boro. GAIA **K1 28 GA / 6 spire / Ø2,5 mm** este TOP personal. 29 GA / 6 rămâne alternativa testată. Tipul spirelor este neconfirmat. Numai cele 13 profiluri senzoriale documentate intră în topuri. Datele mai vechi de mai jos păstrează istoricul. Inventarul și observațiile din decembrie au prioritate.
+
 > **PRIORITATE NOUĂ 27.11.2026 — NiFe în TC:** consultă întâi `rta-lab/RTA_TC_SPACED_STANDARD_20261127.md`. Dicodes NiFe30 TCR320 = **7 spire SPACED**, Zivipf NiFe52 TCR310 = **6 spire SPACED**, pe toate atomizoarele compatibile, inclusiv Muted+. Rezolvare practică CONFIRMATĂ de utilizator: GTR + DNA60 a început să funcționeze bine după trecerea CONTACT → SPACED. NiFe30/6 SPACED de pe Muted+ este reper ISTORIC, nu configurația globală curentă; nu inventa teste pe alte RTA. Această regulă prevalează asupra intrărilor anterioare.
 
 

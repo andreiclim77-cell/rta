@@ -46,12 +46,12 @@ const PLATFORMS={
  AIR("dual08","Insert 2×0,8 mm (familie AFC)","multipoint",[.8,.8],1.65,{optional:true})],
  traits:{spectrum:4.5,simultaneity:3.7,focus:4.8,palate:4.15,offense:4.85,th:4.6,harmony:4.0},note:"Impact muscular, distribuție modificată de insert; 3×0,6/K1 28/6 este preferința generală, dar 1×1,2/K1 28/5 a fost raportat ca reușit. Se schimbă și numărul de spire, nu doar insertul."},
  muted:{pattern:"hybrid",volume:"mediu",air:[
- AIR("triple_simple","Triple Air · jos 0,8 mm + laterale 2×0,8 mm · 3 Muted+ / tutun și NET simplu","hybrid",[.8,.8,.8],2.05,{personalConfirmed:true}),
- AIR("triple_complex","Triple Air · jos 1,2 mm + laterale 2×0,6 mm · 1 Muted+ / complexe","hybrid",[1.2,.6,.6],2.05,{personalConfirmed:true}),
+ AIR("triple_simple","Triple Air · jos 0,8 mm + laterale 2×0,8 mm · profil pentru tutun și NET simplu","hybrid",[.8,.8,.8],2.05,{personalConfirmed:true}),
+ AIR("triple_complex","Triple Air · jos 1,2 mm + laterale 2×0,6 mm · profil pentru complexe","hybrid",[1.2,.6,.6],2.05,{personalConfirmed:true}),
  AIR("triple","Triple-air: 2 laterale + 1 inferior","hybrid",null,2.05),
  AIR("bottom","Bottom-only","single",null,1.3),
  AIR("side","Side-only","side",null,1.8)],
- traits:{spectrum:4.1,simultaneity:4.25,focus:4.0,palate:4.75,offense:4.45,th:4.45,harmony:4.3},note:"Patru exemplare: trei cu 0,8 mm inferior + 2×0,8 mm lateral pentru tutun/NET simplu; unul cu 1,2 mm inferior + 2×0,6 mm lateral pentru complexe. A/B doar pentru contextul testat; Triple Air generic rămâne pentru setări istorice."},
+ traits:{spectrum:4.1,simultaneity:4.25,focus:4.0,palate:4.75,offense:4.45,th:4.45,harmony:4.3},note:"Două exemplare în prezent, repartizare necunoscută. Istoric la 04.11, trei cu 0,8 mm inferior + 2×0,8 mm lateral pentru tutun/NET simplu; unul cu 1,2 mm inferior + 2×0,6 mm lateral pentru complexe. A/B doar pentru contextul testat; Triple Air generic rămâne pentru setări istorice."},
  gtr:{pattern:"dual",volume:"mediu",air:[
  AIR("both","Canale 1,0 + 1,2 mm, ambele","dual",[1.0,1.2],1.95),
  AIR("hole10","Canal 1×1,0 mm","single",[1.0],1.24),
@@ -125,7 +125,7 @@ const PERSONAL_PREFS=Object.freeze({
  tcEqualWires:["nife30","nife52"],
  gtone:{first:{wire:"k129",wraps:5,spacing:"spaced"},historical:[{wire:"k129",wraps:6},{wire:"k128",wraps:5}]},
  currentK1:{gtone:[5],gtr:[5,6],klp:[6],kx:[6],kprime:[5,6]},
- muted:{first:[{wire:"nife30",wraps:7,spacing:"spaced"},{wire:"nife52",wraps:6,spacing:"spaced"}],second:{wire:"k128",wraps:6,spacing:"contact"},air:"triple_simple",bottomMm:.8,sideMm:.8,physicalUnits:4,allocation:[{units:3,air:"triple_simple",liquids:"tutun simplu și NET simplu"},{units:1,air:"triple_complex",liquids:"complexe"}],mod:"Arcana DNA60C",temperatureReportedC:210,note:"NiFe30/6 spaced testat A/B pentru airflow; NiFe52/6 spaced alegere declarată; K1 28/6 contact următor. Un exemplar păstrează airflow-ul anterior pentru complexe; preferință de utilizare, nu A/B pe complexe. NiFe30/7 SPACED este noua regulă 27.11; NiFe30/6 SPACED rămâne test istoric."},
+ muted:{first:[{wire:"nife30",wraps:7,spacing:"spaced"},{wire:"nife52",wraps:6,spacing:"spaced"}],second:{wire:"k128",wraps:6,spacing:"contact"},air:"triple_simple",bottomMm:.8,sideMm:.8,physicalUnits:window.RTA_OWNERSHIP.inventory.muted,allocation:null,historicalAllocation:[{units:3,air:"triple_simple",liquids:"tutun simplu și NET simplu"},{units:1,air:"triple_complex",liquids:"complexe"}],mod:"Arcana DNA60C",temperatureReportedC:210,note:"NiFe30/6 spaced testat A/B pentru airflow; NiFe52/6 spaced alegere declarată; K1 28/6 contact următor. La 04.11 un exemplar păstra airflow-ul anterior pentru complexe; preferință de utilizare, nu A/B pe complexe. NiFe30/7 SPACED este noua regulă 27.11; NiFe30/6 SPACED rămâne test istoric."},
  dvarwClSingle12:{wire:"k128",wraps:5,air:"single12",status:"alternativă personală reușită, nu A/B controlat față de 3×0,6/6"},
  dvarw:{atoms:["dvarwcl","dvarwfl"],firstAir:"triple06",alternativeAir:"single12"},
  evidence:"preferințe personale declarate direct 14.10.2026; fără identitate materială sau A/B universal"

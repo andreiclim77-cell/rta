@@ -1,27 +1,22 @@
 /* RTA Sensory Atlas · standalone Home + Liquid Cinema prototype.
-   Verified commercial 700 catalog / 13 active classic RTAs + 1 Boro / 16 historical classic models.
+   Verified commercial 700 catalog / 13 scored RTAs + 2 personal records / 16 historical classic models.
    Concept preview: no edits to V10 engine, no invented reviews, percentages or product photos. */
 (function(){
 "use strict";
 const catalog=window.RTA_LIQUIDS||[];
 const sourceAtoms=window.RTA_CORE?.atoms||[];
-const soldIds=Object.freeze(['415','kv3']);
-const atoms=sourceAtoms.filter(a=>a.id!=='asylum'&&!soldIds.includes(a.id));
-// Keep the 16-platform technical archive intact. GAIA is a separate Boro bridge,
-// not a classic RTA with an invented Sensory DNA or a made-up personal A/B.
-const boro=Object.freeze([{id:'taifun-gaia-boro',label:'Taifun GAIA RBA',maker:'SmokerStore / Taifun',type:'Boro RBA',units:1,
- evidence:'Achiziție confirmată 07.11.2026; build, airflow și performanță încă necomunicate.'}]);
+const ownership=window.RTA_OWNERSHIP;
+const atoms=sourceAtoms.filter(a=>ownership.scoredIds.includes(a.id));
 window.RTA_ATLAS_COLLECTION=Object.freeze({
- activeAtoms:atoms,activeRtaPlatforms:atoms.length,activeRtaUnits:39,
- ownedBoro:boro,activeBoroPlatforms:boro.length,activeBoroUnits:1,
- activePlatforms:atoms.length+boro.length,activeUnits:40,
+ ...ownership,...ownership.counts,activeAtoms:atoms,scoredAtoms:atoms,
+ isScored:id=>ownership.scoredIds.includes(id),
  sold:Object.freeze([{id:'415',label:'415 RTA MTL Cool',unitsSold:1,decided:'2026-11-07'},
   {id:'kv3',label:'Kayfun Mini V3',unitsSold:1,decided:'2026-11-07'}]),
  retired:Object.freeze([{id:'asylum',label:'Asylum V3',unitsRecorded:2,
   disposition:'de donat — predarea nu este confirmată',
   evaluation:'Aromă bună, la nivel Revorie; doar aromă, fără TH și ofensivă satisfăcătoare.',
   decided:'2026-10-19'}]),
- isActive:id=>atoms.some(a=>a.id===id)
+ isActive:id=>ownership.classicIds.includes(id)||ownership.ownedBoro.some(x=>id===x.id||id===x.key)
 });
 const core=window.RTA_SENSORY_CORE;
 const moodEngine=window.RTA_MOOD_MATCH;
@@ -123,7 +118,7 @@ function rankFor(liquidIndex,moodId,momentId,override={}){
  if(!base||!Array.isArray(base.ranked))return null;
  // Use actual sorted contextual ranking, NOT Mood Match's exploratory third slot.
 
- const selected=base.ranked.filter(a=>window.RTA_ATLAS_COLLECTION.isActive(a.id)).slice(0,3).map((a,i)=>{
+ const selected=base.ranked.filter(a=>window.RTA_ATLAS_COLLECTION.isScored(a.id)).slice(0,3).map((a,i)=>{
   // One distinct wire material per proposal; the retired Dicodes six-wrap
   // entry is never substituted with a second NiFe duplicate. Fill remaining
   // slots with the best contextual non-NiFe material.
@@ -262,6 +257,8 @@ function revealSelectedChips(){
  }
 }
 function renderResults(){
+ const journal=element('liquidPersonal');
+ if(journal&&window.RTA_ATLAS_MODULES)journal.innerHTML=window.RTA_ATLAS_MODULES.personalPanel('liquid');
  const box=element("resultCards");
  if(!box)return;
  const awaiting=state.fromDemo&&!state.freeProfile;
@@ -279,7 +276,7 @@ function renderResults(){
  if(state.expandedId&&!result.items.some(x=>x.id===state.expandedId))
   state.expandedId=result.items[0]?.id||null;
  element("resultsSummary").textContent=liquidName(result.liquid)+" · "+result.mood.name+" · "+result.moment.name+" · "+(window.RTA_ATLAS_CONTEXT.goals.find(g=>g[0]===result.objective)?.[1]||result.objective)+
- " · ordonare contextuală din "+atoms.length+" platforme active.";
+ " · ordonare contextuală din "+atoms.length+" profiluri calculate.";
  element("resultCounter").textContent="TOP 3 · 3 × 3";
  box.innerHTML=result.items.map(x=>renderResult(x,result.liquid)).join("");
  if(element('liquidComparison'))element('liquidComparison').innerHTML=comparisonGraphic(result.items.map(x=>({label:x.atom.short,result:x.builds[0]})),'Cum diferă cele trei atomizoare');
@@ -348,6 +345,7 @@ function route(to,push=true){
  const isHome=to==="home";
  element("pageHome").hidden=!isHome;
  element("pageLiquid").hidden=to!=="liquid";
+ if(to==='liquid'&&element('liquidPersonal')&&window.RTA_ATLAS_MODULES)element('liquidPersonal').innerHTML=window.RTA_ATLAS_MODULES.personalPanel('liquid');
  window.RTA_ATLAS_MODULES?.show(to);
  document.querySelectorAll("[data-route]").forEach(el=>{
   if(el.tagName==="BUTTON"&&(el.closest(".top-nav")||el.closest(".bottom-tabs"))){

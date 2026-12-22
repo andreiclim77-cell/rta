@@ -75,3 +75,28 @@
  .k1-dual-variants{grid-template-columns:minmax(0,1fr);gap:12px}
  .k1-dual-variant{padding:14px 12px}
 }
+
+/* Fişele personale sunt în afara clasamentelor calculate. */
+.lab-personal,.lab-journal,.lab-observation,.lab-pair,.lab-journal-entry,.lab-record-link{min-width:0;max-width:100%;overflow-wrap:anywhere;line-height:1.55}
+.lab-personal,.lab-observation,.lab-journal{margin:16px 0;padding:clamp(12px,2vw,24px);border:1px solid #465850;border-radius:16px;color:#d0dfd6;background:#142522;scroll-margin-top:106px}
+.lab-journal{padding:0 16px}
+.lab-journal[open]{padding-bottom:16px}
+.lab-journal>summary{min-height:48px;display:list-item;padding:14px 0;cursor:pointer;color:#ecd1a3;font-size:14px;font-weight:650}
+.lab-personal h2,.lab-observation h2{margin:8px 0;font-size:clamp(23px,3vw,34px);line-height:1.2;color:#fff4db}
+.lab-observation h3{margin:8px 0;font-size:20px;line-height:1.3}
+.lab-personal p,.lab-journal p,.lab-observation p{margin:10px 0 14px;font-size:15px;line-height:1.55}
+.lab-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px;margin:14px 0}
+.lab-pair:empty{display:none}
+.lab-pair>article,.lab-record-link,.lab-journal-entry{border:1px solid #486059;border-radius:12px;background:#10201f;padding:16px;color:#e3e9e3}
+.lab-pair>.lab-preferred{border-color:#b69860;background:linear-gradient(115deg,#313128,#192923)}
+.lab-pair small,.lab-journal-entry small,.lab-record-link span,.lab-wire-ref{display:block;color:#b8d5c9;font-size:13px;margin-top:5px}
+.lab-record-link{font:inherit;text-align:left;cursor:pointer;font-size:15px}
+.lab-record-link b,.lab-wire-ref{color:#e8c994}
+.lab-record-link:hover,.lab-record-link:focus-visible,.lab-journal>summary:focus-visible{outline:2px solid #dec28d;outline-offset:2px}
+.lab-journal form,.lab-journal label{display:grid;gap:8px;min-width:0;font-size:14px}
+.lab-journal :is(select,input,textarea){width:100%;min-width:0;box-sizing:border-box;font:inherit;font-size:16px;min-height:44px;background:#0b1c19;color:#f5efdf;border:1px solid #607c72;border-radius:8px;padding:10px}
+.lab-journal-entry{margin:12px 0}
+.lab-journal-entry p{white-space:pre-wrap}
+.lab-pair .module-link{min-height:44px;white-space:normal}
+@media (max-width:650px){.lab-pair{grid-template-columns:minmax(0,1fr)}.lab-journal .lab-observation,.lab-personal .lab-observation{padding:14px 0;border:0;border-top:1px solid #546a61;border-radius:0}}
+.lab-picker{grid-template-columns:minmax(0,1fr)}.lab-picker label,.lab-picker select{width:100%;min-width:0;max-width:100%}

@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="./v02.css?v=atlas-catalog-700-20261015-1">
 <link rel="stylesheet" href="./gateway-photos.css?v=atlas-gallery-photos-20261019-1">
 <link rel="stylesheet" href="./modules.css?v=wire-clarity-20261031-v1">
-<link rel="stylesheet" href="./k1-geometry.css?v=k1-contact-spaced-20261113-v1">
+<link rel="stylesheet" href="./k1-geometry.css?v=k1-contact-spaced-20261113-v1-collection-20261222">
 <link rel="stylesheet" href="./decision-explorer.css?v=wire-clarity-20261031-v1">
 <link rel="stylesheet" href="./layout.css?v=atlas-catalog-700-20261015-1">
 <link rel="stylesheet" href="./lab-commands.css?v=atlas-lab-commands-20261016-1">
@@ -47,9 +47,9 @@
         <p class="hero-lead">Cel mai bun rezultat și încă două posibilități, construite pe experiența ta.</p>
         <button type="button" class="primary-action" data-route="liquid"><span class="button-orb" aria-hidden="true">✦</span><span>Explorează un lichid</span><span class="arrow" aria-hidden="true">↗</span></button>
         <div class="hero-stats" aria-label="Inventar RTA Lab">
-          <span><strong>14</strong><small>PLATFORME</small></span>
+          <span><strong>15</strong><small>PLATFORME</small></span>
           <span class="stat-rule"></span>
-          <span><strong>40</strong><span aria-hidden="true">⎔</span><small>ATLAS</small></span>
+          <span><strong>44</strong><span aria-hidden="true">⎔</span><small>ATLAS</small></span>
           <span class="stat-rule"></span>
           <span><strong>700</strong><small>REPERE</small></span>
         </div>
@@ -63,7 +63,7 @@
         <h2 id="k1OverviewTitle">Configurații atomizoare</h2>
       </div>
       <details class="k1-overview-disclosure" open>
-        <summary>Vezi configurațiile celor 14 platforme</summary>
+        <summary>Vezi configurațiile celor 15 platforme</summary>
         <div id="k1Overview" aria-live="off"></div>
       </details>
     </section>
@@ -83,7 +83,7 @@
         <div class="gateway-card gateway-future" aria-label="Atomizer Atlas în etapa următoare">
           <div class="gateway-visual atom-visual" aria-hidden="true"><svg viewBox="0 0 240 135"><rect x="109" y="14" width="22" height="25" rx="5" fill="#8eaaa7"/><rect x="88" y="36" width="64" height="78" rx="9" fill="#45646b" stroke="#b8dbd1" stroke-opacity=".55"/><path d="M96 49V101M143 49V101" stroke="#e5dbc6" stroke-opacity=".6" stroke-width="3"/><rect x="94" y="109" width="52" height="14" rx="5" fill="#b4c4b9"/></svg></div>
           <span class="gateway-overline">02 / COLLECTION DNA</span><strong>Atomizer Atlas.</strong>
-          <small>13 RTA clasice analizate + Taifun GAIA RBA Boro în inventar, fără scor senzorial inventat.</small>
+          <small>42 RTA și 2 Taifun GAIA Boro. Separat, 2 moduri Dicodes Boro.</small>
           <span class="gateway-bottom later">ETAPA URMĂTOARE</span>
         </div>
         <div class="gateway-card gateway-future" aria-label="Wire Lab în etapa următoare">
@@ -180,7 +180,8 @@
           <div id="momentChips" class="chip-rail" role="group" aria-label="Momentul"></div>
         </div>
         <button id="matchButton" class="match-button" type="button"><span>Vezi cele 3 atomizoare și buildurile</span><span aria-hidden="true">↗</span></button>
-        <p class="match-micro">13 RTA clasice analizate · Taifun GAIA Boro păstrat separat, netestat · 3 rezultate afișate · caracter estimat contextual.</p>
+        <p class="match-micro">13 profiluri senzoriale · 3 rezultate estimate pentru lichidul ales.</p>
+        <div id="liquidPersonal"></div>
       </section>
 
       <aside class="live-scene" aria-label="Liquid Cinema — ilustrație animată a lichidului">
@@ -231,28 +232,28 @@
 <footer class="footer"><div>RTA SENSORY ATLAS <span>—</span> PREVIEW V0.2</div><p>Concept interactiv pentru evaluarea designului. Nu înlocuiește aplicația actuală. Fotografiile sunt imagini reale de produs, nu neapărat ale finisajului personal. Schemele de airflow și lichid sunt ilustrative, nu simulări fizice.</p></footer>
 <noscript><style>body.atlas-loading .atlas-loading-notice,body.atlas-loading .mast,body.atlas-loading main,body.atlas-loading .footer,body.atlas-loading .bottom-tabs{display:none}</style><p style="padding:40px;color:#eee">Prototipul animat necesită JavaScript. Activează JavaScript și reîncarcă Atlas.</p></noscript>
 
-<script src="../data/atoms-1.js?v=rta-muted-20261103-v2"></script>
+<script src="../data/atoms-1.js?v=rta-muted-20261103-v2-collection-20261222"></script>
 <script src="../data/atoms-2.js?v=atlas-builds-asylum-20261016-2"></script>
 <script src="../data/atoms-3.js?v=atlas-catalog-700-20261015-1"></script>
 <script src="../data/wires.js?v=nife30-watt12-20261022-v1-nife30-seven-20261029-nife-spaced-20261127"></script>
-<script src="../data/core.js?v=atlas-catalog-700-20261015-1"></script>
+<script src="../data/core.js?v=atlas-catalog-700-20261015-1-collection-20261222"></script>
 <script src="./catalog.js?v=atlas-catalog-700-20261015-1"></script>
 <script src="../data/bell-liquid-fit.js?v=atlas-catalog-700-20261015-1"></script>
-<script src="../data/sensory-core.js?v=coil-style-20261108-v1-nife-spaced-20261127"></script>
-<script src="../data/k1-geometry-20261111.js?v=k1-contact-spaced-20261113-v1"></script>
-<script src="../mood-match.js?v=atlas-catalog-700-20261015-1"></script>
+<script src="../data/sensory-core.js?v=coil-style-20261108-v1-nife-spaced-20261127-collection-20261222"></script>
+<script src="../data/k1-geometry-20261111.js?v=k1-contact-spaced-20261113-v1-collection-20261222"></script>
+<script src="../mood-match.js?v=atlas-catalog-700-20261015-1-collection-20261222"></script>
 <script src="./local-photos.js?v=atlas-catalog-700-20261015-1"></script>
 <script src="./context.js?v=atlas-catalog-700-20261015-1"></script>
 <script src="./photo-sources.js?v=atlas-catalog-700-20261015-1"></script>
 <script src="./liquid-picker.js?v=atlas-catalog-700-20261015-1"></script>
-<script src="./app.js?v=coil-style-20261108-v1"></script>
+<script src="./app.js?v=coil-style-20261108-v1-collection-20261222"></script>
 <script src="./v02.js?v=atlas-catalog-700-20261015-1"></script>
-<script src="./modules.js?v=k1-contact-spaced-20261113-v1-nife-spaced-20261127"></script>
-<script src="./duel.js?v=coil-style-20261108-v1"></script>
+<script src="./modules.js?v=k1-contact-spaced-20261113-v1-nife-spaced-20261127-collection-20261222"></script>
+<script src="./duel.js?v=coil-style-20261108-v1-collection-20261222"></script>
 <script src="./market-evidence.js?v=atlas-catalog-700-20261015-1"></script>
-<script src="./market.js?v=atlas-gallery-photos-20261019-1"></script>
+<script src="./market.js?v=atlas-gallery-photos-20261019-1-collection-20261222"></script>
 <script src="./context-ui.js?v=atlas-catalog-700-20261015-1"></script>
-<script src="./bootstrap.js?v=k1-contact-spaced-20261113-v1"></script>
+<script src="./bootstrap.js?v=k1-contact-spaced-20261113-v1-collection-20261222"></script>
 <script src="./layout.js?v=atlas-catalog-700-20261015-1"></script>
 <script src="./decision-explorer.js?v=k1-contact-spaced-20261113-v1"></script>
 <script src="./lab-commands.js?v=atlas-lab-commands-20261016-1"></script>

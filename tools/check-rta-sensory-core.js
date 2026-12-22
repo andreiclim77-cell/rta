@@ -166,10 +166,11 @@ assert.equal(api.nife30Family.reported.includes("klp"),true);
 // Directly declared platform preferences must supersede generic compact-coil priors.
 assert.equal(api.defaultConfig("muted").wire,"nife30");
 assert.equal(api.defaultConfig("muted").wraps,7,"Muted+ new NiFe30/7 SPACED preset");
-assert.equal(api.defaultConfig("muted").air,"triple_simple","Three physical Muted+ use new airflow profile");
+assert.equal(api.defaultConfig("muted").air,"triple_simple","Keep the reference airflow independent of ownership");
 const mutedPersonal=api.personalPreferences.muted;
-assert.equal(mutedPersonal.physicalUnits,4);
-assert.deepEqual(JSON.parse(JSON.stringify(mutedPersonal.allocation.map(x=>[x.units,x.air]))),[[3,"triple_simple"],[1,"triple_complex"]]);
+assert.equal(mutedPersonal.physicalUnits,2);
+assert.equal(mutedPersonal.allocation,null);
+assert.deepEqual(JSON.parse(JSON.stringify(mutedPersonal.historicalAllocation.map(x=>[x.units,x.air]))),[[3,"triple_simple"],[1,"triple_complex"]]);
 const mutedAirNew=api.platforms.muted.air.find(x=>x.id==="triple_simple");
 const mutedAirOld=api.platforms.muted.air.find(x=>x.id==="triple_complex");
 assert.deepEqual(JSON.parse(JSON.stringify(mutedAirNew.holes)),[.8,.8,.8]);

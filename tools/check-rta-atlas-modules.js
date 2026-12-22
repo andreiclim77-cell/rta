@@ -7,21 +7,21 @@ fs.readdirSync('rta-lab/data').filter(n=>/^liquids-.*\.js$/.test(n)).sort().forE
 load('atlas-preview/catalog.js');
 for(const p of ['data/bell-liquid-fit.js','data/sensory-core.js','data/k1-geometry-20261111.js','mood-match.js','atlas-preview/context.js','atlas-preview/liquid-picker.js','atlas-preview/photo-sources.js','atlas-preview/app.js','atlas-preview/modules.js','atlas-preview/duel.js','atlas-preview/market-evidence.js','atlas-preview/market.js'])load(p);
 const w=env.window,m=w.RTA_ATLAS_MODULES,c=w.RTA_SENSORY_CORE,a=w.RTA_ATLAS_PREVIEW;
-assert.equal(Object.keys(m.inventory).length,16);assert.equal(Object.values(m.inventory).reduce((x,y)=>x+y,0),41);
+assert.equal(Object.keys(m.inventory).length,17);assert.equal(Object.values(m.inventory).reduce((x,y)=>x+y,0),44);
 assert.equal(Object.values(m.historicalInventory).reduce((x,y)=>x+y,0),42,'Preserve original physical ownership snapshot');
-assert.equal(m.inventory['415'],0);assert.equal(m.inventory.kv3,0);assert.equal(m.inventory.kprime,3);
+assert.equal(m.inventory['415'],0);assert.equal(m.inventory.kv3,0);assert.equal(m.inventory.kprime,6);
 const original=JSON.stringify([w.RTA_CORE.atoms,w.RTA_LIQUIDS,c.observations,c.personalPreferences]);
 assert.equal(m.filteredAtoms('').length,13);
 assert.ok(!m.filteredAtoms('').some(a=>['asylum','415','kv3'].includes(a.id)),'Sold and retired models must not appear in active inventory');
 assert.ok(!fs.readFileSync('rta-lab/atlas-preview/modules.js','utf8').includes('wireJourneyControls()+wirePlatforms()'),'Wire Lab must have one initial guided flow, without duplicate selectors');
-assert.equal(w.RTA_ATLAS_COLLECTION.activeUnits,40);assert.equal(m.activeUnits,39);
-assert.equal(w.RTA_ATLAS_COLLECTION.activePlatforms,14);assert.equal(w.RTA_ATLAS_COLLECTION.activeBoroUnits,1);
+assert.equal(w.RTA_ATLAS_COLLECTION.activeUnits,44);assert.equal(m.activeUnits,42);
+assert.equal(w.RTA_ATLAS_COLLECTION.activePlatforms,15);assert.equal(w.RTA_ATLAS_COLLECTION.activeBoroUnits,2);
 assert.equal(m.filteredAtoms('Dvarw').length,2);assert.equal(m.filteredAtoms('nonexistent platform').length,0);
 assert.ok(m.catalogCards().includes('Taifun GAIA RBA')&&m.catalogCards().includes('Boro'));
 m.state.query='gaia';assert.ok(m.catalogCards().includes('data-boro-owned=')&&m.filteredAtoms().length===0,'GAIA searchable separately');
 m.state.query='';
 const mutedDisplay=m.physicalUnits('muted');
-assert.ok(mutedDisplay.includes('Patru Muted+')&&mutedDisplay.includes('3 exemplare')&&mutedDisplay.includes('1 exemplar'));
+assert.ok(mutedDisplay.includes('2 exemplare Muted+')&&mutedDisplay.includes('necunoscută')&&mutedDisplay.includes('Istoric'));
 assert.ok(mutedDisplay.includes('0,8 mm')&&mutedDisplay.includes('1,2 mm')&&mutedDisplay.includes('complexe'));
 assert.ok(mutedDisplay.includes('nu dovedește un câștig măsurat'));
 assert.equal(m.selectAtom('muted'),true);
@@ -31,7 +31,7 @@ assert.ok(m.buildFacts(m.state.config).includes('1,2 mm'));
 assert.equal(m.setConfig({air:'triple_simple'}),true);
 assert.ok(m.buildFacts(m.state.config).includes('2×0,8 mm'));
 assert.equal(m.selectAtom('invalid'),false);assert.equal(m.contextual('invalid'),null);
-for(const id of Object.keys(m.inventory)){
+for(const id of Object.keys(m.historicalInventory)){
  assert.equal(m.selectAtom(id),true);
  for(const variant of c.variants(id)){
   assert.equal(m.setConfig({wire:variant.wire}),true);assert.equal(m.setConfig({wraps:variant.wraps}),true);
@@ -45,7 +45,7 @@ for(const id of Object.keys(m.inventory)){
 }
 // Every platform must expose three complete, distinct, compatible material setups
 // BEFORE an explicit liquid selection. User-confirmed preference order cannot be randomized.
-for(const id of Object.keys(m.inventory)){
+for(const id of Object.keys(m.historicalInventory)){
  m.selectAtom(id);const top=m.buildLeads(id);
  assert.equal(top.length,3,id+' must have exactly three top builds');
  assert.equal(new Set(top.map(x=>x.config.wire)).size,3,id+' top builds must use distinct owned wire materials');
@@ -123,11 +123,17 @@ for(const id of ['asylum','gtr','415','klp','gtone']){
  assert.ok((markup.match(/data-atlas-build=/g)||[]).length>=variants,'Each variant transfers exact config on '+id);
 }
 const geometry=w.RTA_K1_GEOMETRY;
-assert.equal(geometry.rows.length,14,'Every active model, including separate Boro, must appear in the technical register');
-assert.equal(geometry.rows.filter(row=>row.unmodeled).length,1,'GAIA has no historical three-build record');
+assert.equal(geometry.rows.length,15,'Every active model, including separate Boro, must appear in the technical register');
+assert.equal(geometry.rows.filter(row=>row.unmodeled).length,2,'GAIA and V7+ have no classic models');
 assert.equal(geometry.byId.gaia.id,'gaia');
-const expectedPairs={kprime:[6,6],klp:[5,5],kx:[5,6],gtone:[5,5],gtr:[6,6],gaia:[5,5],dvarwcl:[6,5],dvarwfl:[6,5],muted:[6,6],diplomat:[5,6],pmfree:[5,6],pmstd:[5,6],byka:[5,5],minister:[5,6]};
+const expectedPairs={kprime:[6,6],klp:[5,5],kx:[5,6],gtone:[5,5],gtr:[6,6],gaia:[6,6],dvarwcl:[6,5],dvarwfl:[6,5],muted:[6,6],diplomat:[5,6],pmfree:[5,6],pmstd:[5,6],byka:[5,5],minister:[5,6]};
+assert.equal(geometry.byId.gaia.variants[0].label,'TOP personal');
+assert.ok(geometry.byId.gaia.variants.every(x=>x.spacing==='neconfirmat'));
+assert.ok(m.comparePersonal().includes('TH de corp')&&m.comparePersonal().includes('dulceața'));
+assert.ok(m.wirePalette().includes('GAIA · 28 GA / 6 spire'));
+assert.equal(m.geometryPair('byka7plus').length,0);
 for(const row of geometry.rows){
+ if(row.id==='byka7plus'){assert.equal(row.variants.length,0);assert.equal(row.diameterMm,null);continue;}
  assert.equal(JSON.stringify(row.variants.map(({gauge,wraps})=>[gauge,wraps])),JSON.stringify([[28,expectedPairs[row.id][0]],[29,expectedPairs[row.id][1]]]),row.id+' must register both gauges with exact wraps');
 }
 assert.equal(m.geometryPair('gaia').length,0,'Do not simulate a Boro configuration with the classic RTA sensory model');
@@ -169,12 +175,13 @@ for(const platform of w.RTA_ATLAS_COLLECTION.activeAtoms){
  assert.equal((markup.match(/Tipul spirelor:<\/b>/g)||[]).length,2,'Both 01A and 01B need a prominent style and evidence');
 }
 const overview=m.geometryOverview();
-assert.equal((overview.match(/<tr class=/g)||[]).length,14,'Global build table must include 14 model rows');
+assert.equal((overview.match(/<tr class=/g)||[]).length,15,'Global build table must include 15 model rows');
 assert.equal((overview.match(/data-k1-open=/g)||[]).length,13,'Only 13 active classic RTAs may open the scoring simulator');
-assert.equal((overview.match(/Fără alte configurații non-K1 înregistrate/g)||[]).length,1,'GAIA must have no fabricated historic positions');
-assert.equal((overview.match(/class="k1-table-pair"/g)||[]).length,14,'Both K1 gauges must be displayed in every global table row');
+assert.equal((overview.match(/Fără alte configurații non-K1 înregistrate/g)||[]).length,2,'GAIA and V7+ must have no fabricated historic positions');
+assert.equal((overview.match(/class="k1-table-pair"/g)||[]).length,14,'Both K1 gauges must be displayed for all 14 configured platforms');
 for(const block of overview.split('<div class="k1-table-pair">').slice(1)){
  const cell=block.split('</div>')[0];
+ if(cell.includes('TOP personal')){assert.equal((cell.match(/NECONFIRMAT/g)||[]).length,2);continue;}
  assert.ok(cell.includes('<strong>K1 28 GA / ')&&cell.includes('<strong>K1 29 GA / '),'Both GA must appear INSIDE first-position cell of each row');
  assert.ok(/<strong>K1 28 GA \/ \d+ sp\. · (?:CONTACT|SPACED)/.test(cell),'28 GA style absent from global table');
  assert.ok(/<strong>K1 29 GA \/ \d+ sp\. · (?:CONTACT|SPACED)/.test(cell),'29 GA style absent from global table');
@@ -329,7 +336,7 @@ m.state.wireJourney=wireStateBefore.wireJourney;m.state.config=wireStateBefore.c
 assert.ok(m.wireSavedBuilds('k1clap').some(x=>x.origin==='historical'&&x.label.includes('VÂNDUT')),'Sold 415 coil remains as visibly historical evidence');
 assert.ok(m.wireSavedBuilds('k129').some(x=>x.config.atom==='kv3'&&x.origin==='historical'));
 console.log('WIRE PROGRESSIVE MODEL PASS: six wire cards, 13 unfiltered classic RTAs, 8/6/5/4/3 shortlist with accessible remainder.');
-console.log('ATLAS MODULES PASS: 13 active classic RTAs / 39 units + 1 unscored GAIA Boro / 1 unit, historic 16-model engine, 700-liquid stress, CL storage preserved.');
+console.log('ATLAS MODULES PASS: 13 scored RTAs + V7+ + 2 GAIA / 44 units, historic 16-model engine, 700-liquid stress, CL storage preserved.');
 
 const market=w.RTA_ATLAS_MARKET;
 assert.equal(market.data.rows.length,40);assert.equal(new Set(market.data.rows.map(e=>e.id)).size,40);
