@@ -298,7 +298,17 @@ function wireSetup(atom,wire,wraps){
 // Chronological, contextual first-person evidence. These A/B reports are NOT
 // generic numerical patches: the tested liquid and Aerokon 1 mm are not
 // encoded by the coarse Atlas air/liquid selectors. Keep historic OBS intact.
+const gaiaPair=window.RTA_OWNERSHIP.personal.find(p=>p.key==="gaia").comparison;
 const PERSONAL_AB_CASES=Object.freeze([
+ Object.freeze({
+  id:"gaia-k1-20261222",date:window.RTA_OWNERSHIP.asOf,atom:"gaia",diameterMm:gaiaPair.diameterMm,
+  a:gaiaPair.variants[0],b:gaiaPair.variants[1],overallWinner:gaiaPair.preferredWire===gaiaPair.variants[0].wire?"a":"b",
+  differences:Object.freeze([["individual_note_separation","a"],["palate_th","a"],["intensity","b"],["sweetness","b"],["secondary_note","b"]]
+   .map(([axis,winner])=>Object.freeze({axis,winner,approxPercent:null}))),
+  status:"Comparație personală pe GAIA. Concluzia privește doar perechea testată.",
+  unconfirmed:Object.freeze(["TH în gât","contact/spaced","lichidul exact","pin","clopot","poziție","putere","boost"]),
+  source:"rta-lab/RTA_UPDATE_20261222.md"
+ }),
  Object.freeze({
   id:"muted-triple-air-20261104",date:"2026-11-04",atom:"muted",regime:"tc",wire:"nife30",wraps:6,spacing:"spaced",mod:"Arcana DNA60C",
   a:{air:"triple_complex",bottomMm:1.2,sideMm:[.6,.6]},

@@ -104,6 +104,13 @@ for(const name of ['RTA_CURRENT_HANDOFF.md','RTA_CONTINUITY_MASTER.md','RTA_COLL
 }
 const html=fs.readFileSync('rta-lab/index.html','utf8');
 const engine=fs.readFileSync('rta-lab/engine.js','utf8');
+assert.deepEqual(JSON.parse(fs.readFileSync('rta-lab/RTA_INVENTAR_20261222.json','utf8')),JSON.parse(JSON.stringify(w.RTA_OWNERSHIP)));
+assert.ok(html.includes('44 atomizoare')&&html.includes('personal=gaia')&&html.includes('personal=byka7plus'));
+assert.ok(!fs.readFileSync('rta-lab/data/personal-5wrap.js','utf8').includes('guide.innerHTML'),'Do not overwrite the current V10 guide');
+const home=fs.readFileSync('rta-lab/atlas/index.html','utf8');
+assert.ok(home.includes('<strong>'+c.activeUnits+'</strong><small>ATOMIZOARE')&&home.includes('<strong>'+c.activePlatforms+'</strong><small>PLATFORME'));
+assert.ok(home.includes('id="gaiaQuick"')&&m.wirePalette().includes('GAIA · K1 28 GA · 6 spire · Ø2,5 mm · TOP personal'));
+
 assert.match(html,/<b>15<\/b> platforme active/,'V10 ownership stat must match Atlas');
 assert.ok(/\['415','kv3','asylum'\]/.test(engine),'V10 rankAtoms must exclude old units');
 assert.ok(engine.includes('const ranking = ACTIVE_ATOMS')&&engine.includes('[...ACTIVE_ATOMS]'),

@@ -206,10 +206,5 @@
     };
   }
 
-  document.addEventListener("DOMContentLoaded", () => {
-    const guide = document.querySelector(".wire-guide-foot");
-    if (guide) {
-      guide.innerHTML = "<b>Regulă activă:</b> K1 28 = 5 contact baseline; excepții validate <b>KV3 Mini = 28/6</b>, <b>Dvarw CL 3×0,6 = 28/6</b>, <b>Dvarw FL 3×0,6 / Balkan Milestone = 28/6</b>, <b>Muted+ = NiFe30/7 sau NiFe52/6 spaced, apoi K1 28/6 contact</b>, <b>Asylum V3 Flat = 28/6</b>, <b>415 Cool = K1 28/6</b> (după NiFe30/7 și NiFe52/6), toate pe Ø2,5. K1 29 = <b>5 contact prior personal</b>, cu <b>KV3 Mini = 29/6</b> și <b>GT One = 29/5 spaced preferat actual (29/6 istoric)</b> pe Ø2,5; pe <b>KLP, K1 29/6 este alternativa round-wire actuală</b> (după NiFe TC); K1 Clapton = 5; SS Clapton = 5; Dicodes RESISTHERM NiFe30 = <b>7 spire global, excepție Muted+ 6 spaced</b> (6 spire NiFe30 rămân istoric funcționale); Zivipf NiFe52 = <b>6 spire peste tot</b>. GT One K1 29/5 spaced este preferința actuală validată.";
-    }
-  });
+  // The current reference is kept in index.html, shared by online and offline V10.
 })();

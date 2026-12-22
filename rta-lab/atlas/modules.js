@@ -16,10 +16,15 @@ function personalCards(query='',category='all',inCatalog=false){
  const q=compactText(query);
  return personal.filter(p=>compactText([p.label,p.type,p.aliases,p.key].join(' ')).includes(q)).map(p=>
   '<button type="button" class="lab-record-link" '+(inCatalog&&p.key==='gaia'?'data-boro-owned="'+p.id+'" ':'')+'data-personal-open="'+p.key+'"><b>'+esc(p.label)+' · ×'+p.units+' ↗</b><span>'+
-  (p.comparison?'K1 28 GA · 6 spire · Ø2,5 mm · TOP personal':'Fișă separată de V11 · montaj necomunicat')+'</span></button>').join('');
+  (p.comparison?esc(currentPreference())+' · TOP personal':'Fișă separată de V11 · montaj necomunicat')+'</span></button>').join('');
 }
 function inventoryLabel(){
  return collection.activePlatforms+' platforme · '+collection.activeUnits+' atomizoare ('+activeUnits+' RTA și '+collection.activeBoroUnits+' GAIA). Separat, '+collection.mods.dicodesBoro+' moduri Dicodes Boro.';
+}
+function currentPreference(){
+ const pair=byKey('gaia').comparison;
+ const top=pair.variants.find(v=>v.wire===pair.preferredWire);
+ return 'GAIA · K1 '+top.gauge+' GA · '+top.wraps+' spire · Ø'+String(pair.diameterMm).replace('.',',')+' mm';
 }
 function comparePersonal(){
  const test=byKey('gaia').comparison;
@@ -433,7 +438,7 @@ function wirePalette(){
   '<span class="eyebrow">RTA LAB / ULTIMELE PREFERINȚE</span>'+
   '<h2>Toate sârmele, coilurile și buildurile tale.</h2>'+
   '<p>Toate cele șase materiale sunt vizibile înainte de alegere. Preseturile TC sunt NiFe30 Dicodes 7 SPACED și NiFe52 Zivipf 6 SPACED. Muted+ 6 SPACED cu NiFe30 rămâne în istoricul testelor. Schemele nu sunt fotografii ale montajelor reale.</p>'+
-  '<p class="module-note"><b>ULTIMELE PREFERINȚE:</b> GT One K1 29/5 <b>SPACED</b> (montat, perfect); GTR K1 29/5–6 <b>SPACED</b>; KLP K1 29/6 <b>SPACED preferat contextual</b>, <b>CONTACT alternativ</b>; KX K1 29/6 <b>CONTACT SAU SPACED · neales</b>; Kayfun Prime/Prime SE K1 29/5–6 <b>CONTACT SAU SPACED · neales</b>; Muted+ NiFe30/7 sau NiFe52/6 <b>SPACED</b>, alternativ K1 28/6 <b>CONTACT</b>. Pe KLP/GTR/KX/Prime, TC NiFe are prioritate față de K1. „Ambele” nu înseamnă că s-a confirmat montarea unei variante pe fiecare exemplar.</p>'+
+  '<p class="module-note"><b>ULTIMELE PREFERINȚE</b> · <strong>'+esc(currentPreference())+' · TOP personal.</strong> GT One K1 29/5 <b>SPACED</b> (montat, perfect); GTR K1 29/5–6 <b>SPACED</b>; KLP K1 29/6 <b>SPACED preferat contextual</b>, <b>CONTACT alternativ</b>; KX K1 29/6 <b>CONTACT SAU SPACED · neales</b>; Kayfun Prime/Prime SE K1 29/5–6 <b>CONTACT SAU SPACED · neales</b>; Muted+ NiFe30/7 sau NiFe52/6 <b>SPACED</b>, alternativ K1 28/6 <b>CONTACT</b>. Pe KLP/GTR/KX/Prime, TC NiFe are prioritate față de K1. „Ambele” nu înseamnă că s-a confirmat montarea unei variante pe fiecare exemplar.</p>'+
   '</div><div class="wire-family-grid wire-library-grid">'+cards+'</div>'+mutedABNote+klpABNote+
   '<p class="module-note">„Preferat în Lab” nu înseamnă „montat pe fiecare exemplar”. Fișele CL salvate în acest browser apar separat, fără a fi sincronizate automat cu alte dispozitive.</p></section>';
  // Before any choice show ALL six real build cards. After picking a material,
@@ -690,6 +695,8 @@ function init(){
  document.addEventListener('submit',saveProbe);
  const initial=new URLSearchParams(window.location.search).get('personal');
  if(byKey(initial))state.personalId=initial;
+ const featured=el('gaiaQuick');
+ if(featured)featured.textContent=currentPreference()+' ↗';
  const homeTable=el('k1Overview');if(homeTable)homeTable.innerHTML=geometryOverview();
  for(const [id,label] of [['pageAtomizer','Atomizer Atlas'],['pageWire','Wire Lab']]){
   const section=document.createElement('section');section.id=id;section.className='page atlas-module frame';section.hidden=true;section.setAttribute('aria-label',label);host.appendChild(section);

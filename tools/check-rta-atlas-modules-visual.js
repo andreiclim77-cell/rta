@@ -290,6 +290,20 @@ async function main(){
     await page.locator('.top-nav [data-route="home"]').click();await shot(page,'home-1440.png');
     await page.locator('.top-nav [data-route="liquid"]').click();await shot(page,'liquid-1440.png');
    }
+   if(width===390){
+    const liveFile='file://'+path.resolve('rta-lab/atlas/index.html');
+    for(const id of ['gaia','byka7plus']){
+     await page.goto(liveFile+'?personal='+id+'#atomizer',{waitUntil:'domcontentloaded'});
+     await page.waitForSelector('#pageAtomizer .lab-personal');
+     check(await page.locator('#atlasPlatform').inputValue()===id,'Direct link must select '+id);
+     check(await page.locator('#pageAtomizer .lab-preferred').count()===(id==='gaia'?1:0),'Keep GAIA preference separate from V7+');
+     await page.locator('#pageAtomizer '+(id==='gaia'?'.lab-observation':'.lab-personal')).evaluate(e=>e.scrollIntoView({block:'start',behavior:'instant'}));
+     await shot(page,'personal-'+id+'-'+width+'.png');
+    }
+    await page.locator('.bottom-tabs [data-route="home"]').click();
+    await page.locator('#gaiaQuick').click();
+    check(await page.locator('#atlasPlatform').inputValue()==='gaia','Open favorite from home');
+   }
    check(errors.length===0,'Module page errors: '+errors.join(' | '));
    await context.close();
   }
