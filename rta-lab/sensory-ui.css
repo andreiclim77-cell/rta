@@ -279,12 +279,13 @@ input,select{font-size:14px;min-height:47px;border-color:rgba(171,201,205,.21)}
 }
 
 
-/* Three independently tracked physical Dvarw CL units · not generic presets. */
+/* Independently tracked physical Dvarw CL units · not generic presets. */
 .sd-cl-instances{border:1px solid rgba(133,190,185,.29);border-radius:15px;padding:14px;margin:0 0 16px;background:linear-gradient(135deg,rgba(21,40,45,.82),rgba(12,24,32,.83));min-width:0}
 .sd-cl-instances-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;margin:0 0 12px}
 .sd-cl-instances-head strong{font-size:13px;color:#e7f3ee;letter-spacing:.08px}
 .sd-cl-instances-head small{font-size:11px;color:#9bbfc0}
-.sd-cl-instances-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.sd-cl-instances-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.sd-setup-choice:only-child{grid-column:1/-1;min-height:0}
 .sd-cl-unit{min-width:0;text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:12px 11px;min-height:108px;cursor:pointer;border:1px solid rgba(155,195,201,.23);background:rgba(6,17,24,.62);border-radius:12px;color:#dcece8;overflow-wrap:anywhere}
 .sd-cl-unit strong{font-size:14px;font-weight:780;letter-spacing:.05px}
 .sd-cl-unit>span{font-size:11px;color:#bcd2d1;line-height:1.3}

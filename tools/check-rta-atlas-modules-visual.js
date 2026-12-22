@@ -55,6 +55,7 @@ async function main(){
      check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id+' record fits mobile');
     }
     await page.locator('#atlasPlatform').selectOption('gaia');
+    check((await page.locator('#pageAtomizer .lab-preferred').innerText()).includes('Cameră conică'),'GAIA 28 GA preferred chamber');
     await page.locator('#pageAtomizer .lab-journal summary').click();
     const form=page.locator('form[data-lab-record="gaia"]');
     await form.locator('[name=unit]').selectOption('2');
@@ -104,7 +105,7 @@ async function main(){
    await page.locator('.portrait-photo img').scrollIntoViewIfNeeded();
    await page.waitForFunction(()=>{const img=document.querySelector('.portrait-photo img');return img?.complete&&img.naturalWidth>0;});
    await page.waitForTimeout(700);
-   check(await page.locator('.unit-row').count()===3,'Three CL profiles must remain distinct');
+   check(await page.locator('.unit-row').count()===4,'Four CL profiles must remain distinct');
    check(await page.locator('.unit-row').first().textContent().then(t=>t.includes('Neînregistrat')),'Fresh test browser must not fabricate a physical mounting');
    await page.locator('#atlasSearch').fill('nonexistent-platform');
    check(await page.locator('.platform-tile').count()===0,'Missing search must show empty catalog');

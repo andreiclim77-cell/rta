@@ -21,9 +21,9 @@ load("atlas-preview/app.js");
 const lib=env.window,api=lib.RTA_ATLAS_PREVIEW,moods=lib.RTA_MOOD_MATCH.moods,moments=lib.RTA_MOOD_MATCH.moments;
 assert.ok(api&&typeof api.compose==="function","Standalone prototype API missing");
 assert.equal(api.getSourceModel().atoms,13);
-assert.equal(lib.RTA_ATLAS_COLLECTION.activeUnits,44);
+assert.equal(lib.RTA_ATLAS_COLLECTION.activeUnits,45);
 assert.equal(lib.RTA_ATLAS_COLLECTION.activePlatforms,15);
-assert.equal(lib.RTA_ATLAS_COLLECTION.activeRtaUnits,42);
+assert.equal(lib.RTA_ATLAS_COLLECTION.activeRtaUnits,43);
 assert.equal(lib.RTA_ATLAS_COLLECTION.activeRtaPlatforms,14);
 assert.equal(lib.RTA_ATLAS_COLLECTION.activeBoroUnits,2);
 assert.equal(lib.RTA_ATLAS_COLLECTION.ownedBoro[0].label,'Taifun GAIA RBA');
@@ -179,7 +179,7 @@ assert.ok(!html.includes('ENGINEERING / PERSONAL / CONTEXT')&&!html.includes('Po
 assert.ok(refs.findIndex(x=>x.includes("mood-match.js"))<refs.findIndex(x=>x.includes("./app.js")));
 assert.ok(refs.findIndex(x=>x.includes("photo-sources.js"))<refs.findIndex(x=>x.includes("./app.js")));
 assert.ok(refs.findIndex(x=>x.includes("./app.js"))<refs.findIndex(x=>x.includes("./v02.js")));
-console.log("RTA ATLAS PREVIEW PASS: 13 modeled RTAs, V7+ and GAIA / 44 units, 700 actual liquids, 4×7×5="+scenarios+
+console.log("RTA ATLAS PREVIEW PASS: 13 modeled RTAs, V7+ and GAIA / 45 units, 700 actual liquids, 4×7×5="+scenarios+
  " contexts, nine compatible builds each; visual motion, source honesty and no production modifications.");
 
 // 27.11.2026: internal continuity notes are not part of the Home interface.

@@ -1,4 +1,4 @@
-/* RTA Sensory DNA · three independent physical Dvarw CL unit profiles, 14.10.2026 */
+/* RTA Sensory DNA · independent physical Dvarw CL unit profiles, 22.12.2026 */
 (function(){
 "use strict";
 const core=window.RTA_SENSORY_CORE;
@@ -7,7 +7,7 @@ const fit=window.RTA_BELL_LIQUID_FIT;
 const storeKey="rta-sensory-dna-choice-20261013";
 const viewKey="rta-sensory-dna-active-view";
 const physicalClKey="rta-cl-physical-units-v1-20261014";
-const physicalClCount=3;
+const physicalClCount=core.clCount;
 const configFields=["atom","bell","air","wire","wraps","spacing","coilMm","position","power","temp","regime","chipset"];
 const blankClUnit=()=>({saved:null,draft:null,source:null});
 const states={explorer:{atom:"",category:"NET complex"},main:{atom:"",category:"NET complex"}};
@@ -36,16 +36,14 @@ function loadPhysicalClUnits(){
   const raw=window.localStorage.getItem(physicalClKey);
   if(raw!==null){
    const data=JSON.parse(raw);
-   if(data&&data.schema===1&&Array.isArray(data.units)&&data.units.length===physicalClCount){
-    physicalClUnits=data.units.map(unit=>({
-     saved:normalizedClConfig(unit&&unit.saved),
-     draft:normalizedClConfig(unit&&unit.draft),
-     source:unit&&unit.source==="legacy"?"legacy":null
-    }));
-    if(Number.isInteger(data.active)&&data.active>=0&&data.active<physicalClCount)
-      activePhysicalCl=data.active;
-    return;
-   }
+   physicalClUnits=core.readClUnits(data).map(unit=>({
+    saved:normalizedClConfig(unit.saved),
+    draft:normalizedClConfig(unit.draft),
+    source:unit.source==="legacy"?"legacy":null
+   }));
+   if(Number.isInteger(data.active)&&data.active>=0&&data.active<data.units.length)
+    activePhysicalCl=data.active;
+   return;
   }
   if(configs.dvarwcl){
    physicalClUnits[0].draft=normalizedClConfig(configs.dvarwcl);
@@ -204,8 +202,8 @@ function physicalClMarkup(config){
  }).join("");
  const unit=physicalClUnits[activePhysicalCl],status=physicalClStatus(unit);
  const changes=!!unit.draft&&(!unit.saved||!equalPhysicalConfigs(unit.saved,unit.draft));
- return '<div class="sd-cl-instances" role="group" aria-label="Trei Dvarw CL fizice">'+
-  '<div class="sd-cl-instances-head"><strong>Cele 3 exemplare Dvarw CL</strong>'+
+ return '<div class="sd-cl-instances" role="group" aria-label="'+physicalClCount+' exemplare Dvarw CL">'+
+  '<div class="sd-cl-instances-head"><strong>Cele '+physicalClCount+' exemplare Dvarw CL</strong>'+
   '<small>Fișe separate · fără suprascriere între exemplare</small></div>'+
   '<div class="sd-cl-instances-grid">'+cards+'</div>'+
   '<div class="sd-cl-edit-status" aria-live="polite">Editezi <strong>CL '+
@@ -222,8 +220,10 @@ function physicalClMarkup(config){
 function personalSetupsMarkup(config){
  const rows=core.personalSetups(config.atom);
  if(!rows.length)return "";
- return '<div class="sd-setups" role="group" aria-label="Configurații Dvarw CL validate personal">'+
-  '<div class="sd-setups-heading"><strong>Două configurații Dvarw CL care funcționează</strong>'+
+ const cl=config.atom==="dvarwcl";
+ const heading=cl?"Două configurații Dvarw CL care funcționează":"Configurația preferată pentru Dvarw FL";
+ return '<div class="sd-setups" role="group" aria-label="'+heading+'">'+
+  '<div class="sd-setups-heading"><strong>'+heading+'</strong>'+
   '<small>Alege simultan insertul, materialul și spirele</small></div>'+
   '<div class="sd-setups-grid">'+rows.map(s=>{
    const current=config.air===s.air&&config.wire===s.wire&&config.wraps===s.wraps;
@@ -234,7 +234,8 @@ function personalSetupsMarkup(config){
     '<em>'+esc(s.evidence)+'</em>'+
     '<span class="sd-setup-state">'+(current?'CONFIGURAȚIE ACTIVĂ':'APLICĂ SETUPUL')+'</span></button>';
   }).join("")+'</div>'+
-  '<p class="sd-setup-caveat">Nu este un A/B izolat al insertului: între variante treci și de la 6 la 5 spire. Diametrul, puterea și poziția rămân cele alese în configurator; nu le prezentăm drept măsurători din test.</p></div>';
+  '<p class="sd-setup-caveat">'+(cl?'Nu este un A/B izolat al insertului. Între variante se schimbă și numărul de spire. ':'')+
+  'Diametrul și poziția rămân cele alese în configurator. Verifică puterea după schimbarea sârmei.</p></div>';
 }
 function narrative(result){
  const rows=core.dimensions.map(d=>{

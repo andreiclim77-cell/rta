@@ -170,6 +170,8 @@ assert.equal(api.defaultConfig("muted").air,"triple_simple","Keep the reference 
 const gaiaAB=api.personalABCases.find(x=>x.id==="gaia-k1-20261222");
 assert.equal(gaiaAB.a.wire,"k128");assert.equal(gaiaAB.b.wire,"k129");
 assert.equal(gaiaAB.a.wraps,6);assert.equal(gaiaAB.b.wraps,6);
+assert.equal(gaiaAB.a.bell,"conică");
+assert.equal(gaiaAB.b.bell,null,"No chamber inferred for the 29 GA comparison");
 assert.equal(gaiaAB.diameterMm,2.5);assert.equal(gaiaAB.overallWinner,"a");
 assert.deepEqual(Array.from(gaiaAB.differences,d=>d.axis+"="+d.winner),["individual_note_separation=a","palate_th=a","intensity=b","sweetness=b","secondary_note=b"]);
 assert.ok(gaiaAB.differences.every(d=>d.approxPercent===null));
@@ -206,6 +208,14 @@ assert.equal(api.personalPreference({atom:"gtone",wire:"k129",wraps:5}).tier,1);
 assert.equal(api.personalPreference({atom:"gtone",wire:"k129",wraps:6}).tier,2);
 assert.equal(api.personalPreference({atom:"gtone",wire:"k128",wraps:5}).tier,3);
 assert.equal(api.defaultConfig("dvarwcl").air,"triple06");
+for(const id of ["dvarwcl","dvarwfl"]){
+ const preset=api.personalSetups(id)[0], cfg=api.defaultConfig(id);
+ assert.deepEqual([preset.atom,preset.wire,preset.wraps,preset.air],[id,"k128",6,"triple06"]);
+ assert.equal(api.personalPreference(cfg).tier,1);
+ assert.match(api.personalPreference(cfg).label,/K1 28 GA . 6 spire/);
+ assert.doesNotMatch(api.personalPreference({...cfg,wire:"k129"}).label,/K1 28 GA/);
+ assert.equal(api.coilStylePreference(id,"k128",6).mode,"unknown");
+}
 const fDefault=api.defaultConfig("dvarwfl");
 assert.equal(fDefault.air,"triple06");
 assert.equal(fDefault.wire,"k128");
@@ -426,6 +436,9 @@ assert.ok(find("sensoryExplorer").innerHTML.includes("Balkan Milestone"),
   "Current FL 3×0,6 K1 28/6 must surface personal Balkan comparison");
 assert.ok(find("sensoryExplorer").innerHTML.includes("Preferință personală declarată"),
   "Sensory DNA should show declared preferences separately from technical evidence");
+assert.ok(find("sensoryExplorer").innerHTML.includes('data-sd-preset="fl-triple-28-6"'));
+assert.equal(sandbox.window.RTA_SENSORY_UI.applyPersonalSetup("explorer","fl-triple-28-6"),true);
+assert.equal(sandbox.window.RTA_SENSORY_UI.applyPersonalSetup("explorer","cl-single-28-5"),false);
 // Exercise real button event handling, full setup switch, persistence in both views,
 // custom power preservation, unrelated KLP TC, and invalid preset rejection.
 find("atomExplorer").value="dvarwcl";
@@ -457,14 +470,14 @@ assert.equal(chosen.wraps,6);
 assert.equal(chosen.power,13);
 assert.ok(/data-sd-preset="cl-triple-28-6"[^>]*aria-pressed="true"/.test(clRoot.innerHTML));
 assert.equal(ui.configFor("klp","explorer").temp,230,"KLP NiFe30/7 preset must remain independent of Dvarw CL");
-// Three separate physical units, none silently marked as already mounted.
+// Four separate physical units, none silently marked as already mounted.
 const physicalAtStart=ui.physicalClState();
 assert.equal(physicalAtStart.active,1);
-assert.equal(physicalAtStart.units.length,3);
+assert.equal(physicalAtStart.units.length,4);
 assert.equal(physicalAtStart.storageAvailable,true);
 assert.ok(physicalAtStart.units.every(u=>!u.saved),"Fresh units must start unregistered");
-assert.ok(clRoot.innerHTML.includes("Cele 3 exemplare Dvarw CL"));
-for(const n of [1,2,3])assert.ok(clRoot.innerHTML.includes('data-sd-cl-unit="'+n+'"'));
+assert.ok(clRoot.innerHTML.includes("Cele 4 exemplare Dvarw CL"));
+for(const n of [1,2,3,4])assert.ok(clRoot.innerHTML.includes('data-sd-cl-unit="'+n+'"'));
 assert.ok(clRoot.innerHTML.includes("preset orientativ"),"No physical installation should be inferred");
 const clickUnit=n=>clRoot.trigger("click",{target:{closest:()=>({dataset:{sdClUnit:String(n)}})}});
 const clickClAction=key=>clRoot.trigger("click",{target:{closest:()=>({dataset:{[key]:"1"}})}});
@@ -507,9 +520,19 @@ assert.equal(ui.physicalClState().units[2].status,"Înregistrat");
 assert.equal(ui.configFor("dvarwcl","explorer").power,thirdSaved.power);
 // Invalid switching must not mutate selection or another device.
 assert.equal(ui.selectPhysicalCl("explorer",0),false);
-assert.equal(ui.selectPhysicalCl("explorer",4),false);
+assert.equal(ui.selectPhysicalCl("explorer",5),false);
 assert.equal(ui.selectPhysicalCl("explorer","x"),false);
 assert.equal(ui.physicalClState().active,3);
+const keepFirstThree=JSON.stringify(ui.physicalClState().units.slice(0,3));
+clickUnit(4);
+assert.equal(ui.physicalClState().active,4);
+assert.equal(ui.physicalClState().units[3].saved,null);
+assert.equal(ui.physicalClState().units[3].draft,null);
+clickSetup("cl-triple-28-6");
+clRoot.trigger("change",{target:{dataset:{sdField:"power"},value:"14"}});
+clickClAction("sdClSave");
+assert.equal(ui.physicalClState().units[3].saved.power,14);
+assert.equal(JSON.stringify(ui.physicalClState().units.slice(0,3)),keepFirstThree);
 clickUnit(1);
 assert.equal(ui.configFor("dvarwcl","explorer").air,"triple06");
 assert.equal(ui.configFor("dvarwcl","explorer").wraps,6);
@@ -520,12 +543,12 @@ assert.equal(ui.configFor("dvarwcl","explorer").wraps,5);
 assert.equal(ui.configFor("dvarwcl","main").air,"single12","Main and explorer must share CL2 active state");
 assert.equal(ui.configFor("klp","explorer").temp,230,"KLP NiFe30/7 preset must not change when switching CLs");
 assert.equal(ui.configFor("dvarwfl","explorer").air,"triple06","Dvarw FL must remain separate");
-// Ensure all three committed records survive in storage; never leak into generic CL slot.
+// Ensure all four committed records survive in storage; never leak into generic CL slot.
 const persisted=JSON.parse(browserStore.get("rta-cl-physical-units-v1-20261014"));
 assert.equal(persisted.schema,1);
 assert.equal(persisted.active,1);
-assert.equal(persisted.units.length,3);
-assert.deepEqual(persisted.units.map(u=>u.saved.air),["triple06","single12","triple06"]);
+assert.equal(persisted.units.length,4);
+assert.deepEqual(persisted.units.map(u=>u.saved.air),["triple06","single12","triple06","triple06"]);
 assert.equal(persisted.units[2].saved.wire,"k129");
 // Drafts survive switching without silently rewriting the committed physical record.
 clickUnit(1);
@@ -556,9 +579,27 @@ function loadFreshPhysicalUi(storage){
 }
 const reopened=loadFreshPhysicalUi(localStorage);
 assert.equal(reopened.physicalClState().active,2);
-assert.deepEqual(JSON.parse(JSON.stringify(reopened.physicalClState().units.map(u=>u.saved.air))),["triple06","single12","triple06"]);
+assert.deepEqual(JSON.parse(JSON.stringify(reopened.physicalClState().units.map(u=>u.saved.air))),["triple06","single12","triple06","triple06"]);
 assert.equal(reopened.configFor("dvarwcl","explorer").wraps,5);
 assert.equal(reopened.configFor("dvarwcl","main").air,"single12");
+assert.equal(reopened.physicalClState().units[3].saved.power,14);
+const clKey="rta-cl-physical-units-v1-20261014";
+const previous={schema:1,active:2,units:persisted.units.slice(0,3)};
+previous.units[1].draft.power=11;
+let rawCl=JSON.stringify(previous);
+const older={getItem:k=>k===clKey?rawCl:null,setItem(k,v){if(k===clKey)rawCl=v;}};
+const expanded=loadFreshPhysicalUi(older).physicalClState();
+assert.equal(rawCl,JSON.stringify(previous),"Read must not overwrite three-unit records");
+assert.equal(expanded.active,3);
+assert.equal(expanded.units.length,4);
+assert.equal(expanded.units[1].draft.power,11);
+assert.equal(expanded.units[1].saved.power,previous.units[1].saved.power);
+assert.equal(expanded.units[3].status,"Neînregistrat");
+for(const invalid of ["{",JSON.stringify({...previous,schema:2}),JSON.stringify({...previous,units:[...previous.units,null]}),JSON.stringify({...previous,units:[...previous.units,{},{}]})]){
+ rawCl=invalid;
+ assert.equal(loadFreshPhysicalUi(older).physicalClState().storageAvailable,false);
+ assert.equal(rawCl,invalid);
+}
 const legacyData={dvarwcl:{atom:"dvarwcl",air:"single12",wire:"k128",
  wraps:5,power:14,coilMm:2.5,position:"standard"}};
 const legacyStorage={getItem:k=>k==="rta-sensory-dna-choice-20261013"?JSON.stringify(legacyData):null,
@@ -574,7 +615,7 @@ assert.equal(migrated.units[2].draft,null);
 const blockedStorage={getItem(){throw new Error("Blocked");},setItem(){throw new Error("Blocked");}};
 const blocked=loadFreshPhysicalUi(blockedStorage).physicalClState();
 assert.equal(blocked.storageAvailable,false);
-assert.equal(blocked.units.length,3,"No storage must not break the configurator");
+assert.equal(blocked.units.length,4,"No storage must not break the configurator");
 // Mood Match opens a full CL build as a DRAFT of the active physical unit.
 sandbox.setCategory=()=>{};
 sandbox.activateLiquid=liquid=>{sandbox.state.liquid=liquid;};
