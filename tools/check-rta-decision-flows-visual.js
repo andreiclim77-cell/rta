@@ -110,8 +110,11 @@ async function main(){
    assert.equal(await page.locator('#expAtlasLiquid option').count(),108,'All 107 simple tobaccos');
    const id2=await page.locator('#expAtlasLiquid option').nth(1).getAttribute('value');
    await page.locator('#expAtlasLiquid').selectOption(id2);
-   assert.equal(await page.locator('#atlasBuilds .material-path').count(),4,'New K1 reference precedes the 3 existing complete builds');
-   assert.equal(await page.locator('#atlasBuilds .material-build-facts').count(),4);
+   assert.deepEqual(await page.locator('#atlasBuilds .material-path').evaluateAll(cards=>cards.map(el=>el.dataset.buildWire)),['k128+k129','nife30','nife52'],'One paired K1 position and two NiFe positions');
+   const configurations=page.locator('#atlasBuilds .k1-dual-variant, #atlasBuilds .material-path:not(.k1-dual-card)');
+   assert.deepEqual(await configurations.evaluateAll(els=>els.map(el=>el.dataset.buildWire)),['k128','k129','nife30','nife52'],'Four distinct coils without a repeated K1');
+   assert.equal(await configurations.locator('[data-atlas-build]').count(),4,'Each configuration opens its own build');
+   assert.equal(await page.locator('#atlasBuilds .material-path .material-build-facts').count(),4);
    await noOverflow('Atomizer flow');
    await page.locator('#expAtlasWizard').scrollIntoViewIfNeeded();
    await page.screenshot({path:path.join(shots,'atomizer-'+width+'.png'),fullPage:true});

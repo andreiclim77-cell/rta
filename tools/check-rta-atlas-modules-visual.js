@@ -46,8 +46,31 @@ async function main(){
    check(await page.locator('[data-boro-owned="taifun-gaia-boro"]').count()===1,'GAIA Boro is inventoried independently without fake build rankings');
    if(width===390){
     const ids=await page.locator('#atlasPlatform option').evaluateAll(els=>els.map(x=>x.value));
-    check(ids.length===13&&!['asylum','415','kv3'].some(id=>ids.includes(id)),'13 owned classic RTAs, no retired or sold models');
-    for(const id of ids){
+    check(ids.length===15&&ids.includes('gaia')&&ids.includes('byka7plus')&&!['asylum','415','kv3'].some(id=>ids.includes(id)),'15 active platforms, no retired or sold models');
+    for(const id of ['gaia','byka7plus']){
+     await page.locator('#atlasPlatform').selectOption(id);
+     check(await page.locator('#pageAtomizer .lab-personal').count()===1,'Personal record visible');
+     check(await page.locator('#pageAtomizer #atlasBuilds').count()===0,'No simulated build for '+id);
+     check(await page.locator('#pageAtomizer [data-personal-build]').count()===(id==='gaia'?2:0),'Only GAIA has a reported pair');
+     check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id+' record fits mobile');
+    }
+    await page.locator('#atlasPlatform').selectOption('gaia');
+    await page.locator('#pageAtomizer .lab-journal summary').click();
+    const form=page.locator('form[data-lab-record="gaia"]');
+    await form.locator('[name=unit]').selectOption('2');
+    await form.locator('[name=build]').fill('K1 28 GA #2');
+    await form.locator('[name=note]').fill('Test <b>local</b>');
+    await form.locator('[type=submit]').click();
+    check((await page.locator('[data-personal-history]').innerText()).includes('Test <b>local</b>'),'Save explicit local notes as text');
+    await page.locator('#pageAtomizer [data-lab-go="duel"]').click();
+    check(await page.locator('#pageDuel .lab-preferred').isVisible(),'Duel opens personal GAIA A/B');
+    await page.locator('#pageDuel [data-personal-open="byka7plus"]').click();
+    check(await page.locator('#pageAtomizer .lab-journal-entry').count()===0,'V7+ keeps a separate journal');
+    await page.locator('#pageAtomizer [data-lab-go="wire"]').click();
+    check(await page.locator('#pageWire .lab-preferred').isVisible(),'Wire Lab opens personal GAIA A/B');
+    await page.locator('#pageWire [data-personal-open="gaia"]').click();
+    check((await page.locator('[data-personal-history]').textContent()).includes('#2'),'GAIA unit history survives navigation');
+    for(const id of ids.filter(key=>!['gaia','byka7plus'].includes(key))){
      await page.locator('#atlasPlatform').selectOption(id);
      const remaining=await page.evaluate(()=>window.RTA_ATLAS_MODULES.remainingBuildLeads().map(x=>x.config.wire));
      check(await page.locator('#atlasBuilds .material-path').count()===1+remaining.length,id+' must have only the first dual K1 position plus surviving non-K1 positions');
@@ -266,6 +289,20 @@ async function main(){
    if(width===1440){
     await page.locator('.top-nav [data-route="home"]').click();await shot(page,'home-1440.png');
     await page.locator('.top-nav [data-route="liquid"]').click();await shot(page,'liquid-1440.png');
+   }
+   if(width===390){
+    const liveFile='file://'+path.resolve('rta-lab/atlas/index.html');
+    for(const id of ['gaia','byka7plus']){
+     await page.goto(liveFile+'?personal='+id+'#atomizer',{waitUntil:'domcontentloaded'});
+     await page.waitForSelector('#pageAtomizer .lab-personal');
+     check(await page.locator('#atlasPlatform').inputValue()===id,'Direct link must select '+id);
+     check(await page.locator('#pageAtomizer .lab-preferred').count()===(id==='gaia'?1:0),'Keep GAIA preference separate from V7+');
+     await page.locator('#pageAtomizer '+(id==='gaia'?'.lab-observation':'.lab-personal')).evaluate(e=>e.scrollIntoView({block:'start',behavior:'instant'}));
+     await shot(page,'personal-'+id+'-'+width+'.png');
+    }
+    await page.locator('.bottom-tabs [data-route="home"]').click();
+    await page.locator('#gaiaQuick').click();
+    check(await page.locator('#atlasPlatform').inputValue()==='gaia','Open favorite from home');
    }
    check(errors.length===0,'Module page errors: '+errors.join(' | '));
    await context.close();

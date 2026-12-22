@@ -1,5 +1,8 @@
 # RTA / MTL — ARHIVĂ DE CONTINUITATE MASTER
 
+> **22.12.2026 · Inventar și probe curente**
+> Începe cu [actualizarea din decembrie](RTA_UPDATE_20261222.md) și [inventarul](RTA_INVENTAR_20261222.json). Sursa aplicației este RTA_OWNERSHIP din data/core.js. În total sunt **15 platforme și 44 de atomizoare active**. Cele 42 RTA includ un BY-ka V7+ separat de V11 și 6 Prime (minimum 4 SE). Sunt 2 GAIA și, separat, 2 moduri Dicodes Boro. GAIA **K1 28 GA / 6 spire / Ø2,5 mm** este TOP personal. 29 GA / 6 rămâne alternativa testată. Tipul spirelor este neconfirmat. Numai cele 13 profiluri senzoriale documentate intră în topuri. Datele mai vechi de mai jos păstrează istoricul. Inventarul și observațiile din decembrie au prioritate.
+
 > **27.11.2026 — HOME, SIMPLIFICARE SUPLIMENTARĂ:** eliminată explicația editorială internă «ENGINEERING / PERSONAL / CONTEXT · 11.11.2026 / Poziția 01 dublă. Restul, doar fără K1.» Titlu public simplu: «Configurații atomizoare». Tabelul celor 14 platforme, starea lui deschisă și toate regulile tehnice rămân neschimbate; explicațiile complete sunt în arhivă, nu în HOME. Nu confunda simplificarea interfeței cu modificarea algoritmului.
 
 > **27.11.2026 — INTERFAȚĂ MOBILĂ / HOME:** utilizatorul a cerut scoaterea blocului editorial intern «PREFERINȚE PERSONALE ACTUALE · 08.11.2026» din HOME. Se păstrează arhiva tehnică, regulile existente și datele; textul nu se mai afișează pe pagina de intrare. Reflow mobil: tabele/carduri pe o coloană când spațiul este mic, etichete multiline și fără decupare intenționată a textului. Se păstrează navigarea și modulele. Preview și Atlas release trebuie sincronizate, inclusiv cache și receipt; verificarea CI/Pages rămâne distinctă de commit.

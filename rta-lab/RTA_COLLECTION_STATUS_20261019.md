@@ -1,5 +1,8 @@
 # RTA — colecție activă: istoric și situație la 07.11.2026
 
+> **22.12.2026 · Inventar și probe curente**
+> Începe cu [actualizarea din decembrie](RTA_UPDATE_20261222.md) și [inventarul](RTA_INVENTAR_20261222.json). Sursa aplicației este RTA_OWNERSHIP din data/core.js. În total sunt **15 platforme și 44 de atomizoare active**. Cele 42 RTA includ un BY-ka V7+ separat de V11 și 6 Prime (minimum 4 SE). Sunt 2 GAIA și, separat, 2 moduri Dicodes Boro. GAIA **K1 28 GA / 6 spire / Ø2,5 mm** este TOP personal. 29 GA / 6 rămâne alternativa testată. Tipul spirelor este neconfirmat. Numai cele 13 profiluri senzoriale documentate intră în topuri. Datele mai vechi de mai jos păstrează istoricul. Inventarul și observațiile din decembrie au prioritate.
+
 ## ACTUALIZARE PRIORITARĂ — 07.11.2026 (declarație directă a utilizatorului)
 
 | Schimbare fizică | Model | Exemplare înainte | Exemplare acum | Statut |
