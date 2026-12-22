@@ -134,3 +134,9 @@
  #pageLiquid .flow-steps{grid-template-columns:minmax(0,1fr)!important}
  .page .wire-controls,.page .module-filters,.page .market-filters,.page .free-tags,.page .gain-trade,.page .geometry-readout,.page .duel-sketches{grid-template-columns:minmax(0,1fr)}
 }
+
+/* On phones the introductory steps are useful before a choice. On selection,
+   show the matching configuration immediately below the title. */
+@media(max-width:760px){
+ #pageLiquid:not(.is-awaiting-liquid) .flow-steps{display:none}
+}
