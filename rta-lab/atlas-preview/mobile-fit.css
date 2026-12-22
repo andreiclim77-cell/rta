@@ -80,7 +80,7 @@
 /* Keep the Liquid Cinema near the top of the phone viewport. Its three step
    captions must wrap within equal-width chips rather than stack the intro. */
 @media(max-width:760px){
- #pageLiquid .flow-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px}
+ #pageLiquid .flow-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px;margin:6px 0 10px}
  #pageLiquid .flow-steps li{align-items:flex-start;gap:4px;font-size:10px;min-height:50px;padding:7px 6px}
  #pageLiquid .flow-steps li span{font-size:10px;line-height:1.4;overflow-wrap:anywhere}
  .is-large-type #pageLiquid .flow-steps{grid-template-columns:minmax(0,1fr)!important}
@@ -130,8 +130,6 @@
  .page .atlas-ghid-promo-link{grid-template-columns:minmax(0,1fr)}
  .page .atlas-ghid-promo-art{width:min(100%,78px)}
  .page .atlas-ghid-promo-copy{min-width:0}
- .page #pageLiquid .flow-steps{grid-template-columns:minmax(0,1fr)!important}
- #pageLiquid .flow-steps{grid-template-columns:minmax(0,1fr)!important}
  .page .wire-controls,.page .module-filters,.page .market-filters,.page .free-tags,.page .gain-trade,.page .geometry-readout,.page .duel-sketches{grid-template-columns:minmax(0,1fr)}
 }
 

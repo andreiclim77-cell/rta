@@ -337,7 +337,7 @@ function geometryPairCard(pair,profile){
  if(pair.length!==2)return '';
  const variants=pair.map(({config,gauge,styleEvidence})=>{
   const w=core.wires[config.wire],r=hasLiquid()?core.analyze(config,profile,state.objective):null;
-  return '<section class="k1-dual-variant" data-geometry-ga="'+gauge+'" data-build-wire="'+esc(config.wire)+'" data-build-wraps="'+config.wraps+'">'+
+  return '<section class="k1-dual-variant" data-geometry-ga="'+gauge+'" data-build-air="'+esc(config.air)+'" data-build-wire="'+esc(config.wire)+'" data-build-wraps="'+config.wraps+'">'+
    '<span class="eyebrow">01'+(gauge===28?'A':'B')+' · '+gauge+' GA · '+config.spacing.toUpperCase()+'</span><h4>'+esc(w.name)+' · '+config.wraps+' spire · '+config.spacing.toUpperCase()+'</h4>'+
    '<div class="material-schematic">'+api.renderCoil(config)+'</div>'+buildFacts(config)+
     '<p class="module-note"><b>Tipul spirelor:</b> '+esc(config.spacing.toUpperCase())+' · '+esc(styleEvidence)+'</p>'+

@@ -50,8 +50,11 @@ const browser=await chromium.launch({channel:'chrome',headless:true,args:['--no-
   assert.equal(await page.evaluate(()=>window.RTA_ATLAS_MODULES.state.wirePlatformChosen),true);
   await page.locator('#atlasBack').click();await page.waitForFunction(()=>window.RTA_ATLAS_PREVIEW.state.route==='home');
   await page.locator(nav+' [data-route="atomizer"]').click();await page.locator('#atlasPlatform').selectOption('klp');
-  assert.equal(await page.locator('.material-path').count(),4);
-  for(const card of await page.locator('.material-path').all()){
+  assert.deepEqual(await page.locator('#atlasBuilds .material-path').evaluateAll(cards=>cards.map(el=>el.dataset.buildWire)),['k128+k129','nife30','nife52'],'One paired K1 position and two NiFe positions');
+  const configurations=page.locator('#atlasBuilds .k1-dual-variant, #atlasBuilds .material-path:not(.k1-dual-card)');
+  assert.deepEqual(await configurations.evaluateAll(els=>els.map(el=>el.dataset.buildWire)),['k128','k129','nife30','nife52'],'Four distinct coils without a repeated K1');
+  assert.equal(await configurations.locator('[data-atlas-build]').count(),4,'Each configuration opens its own build');
+  for(const card of await configurations.all()){
    // Personal-first build cards can intentionally differ from generic wireConfig().
    // Verify the exact encoded build used by this card and its one-click Wire handoff.
    const raw=await card.locator('[data-atlas-build]').getAttribute('data-atlas-build');
