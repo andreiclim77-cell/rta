@@ -21,17 +21,18 @@ function personalCards(query='',category='all',inCatalog=false){
 function inventoryLabel(){
  return collection.activePlatforms+' platforme · '+collection.activeUnits+' atomizoare ('+activeUnits+' RTA și '+collection.activeBoroUnits+' GAIA). Separat, '+collection.mods.dicodesBoro+' moduri Dicodes Boro.';
 }
+const bellNote=v=>v.bell?' · cameră '+v.bell:'';
 function currentPreference(){
  const pair=byKey('gaia').comparison;
  const top=pair.variants.find(v=>v.wire===pair.preferredWire);
- return 'GAIA · K1 '+top.gauge+' GA · '+top.wraps+' spire · Ø'+String(pair.diameterMm).replace('.',',')+' mm';
+ return 'GAIA · K1 '+top.gauge+' GA · '+top.wraps+' spire · Ø'+String(pair.diameterMm).replace('.',',')+' mm'+bellNote(top);
 }
 function comparePersonal(){
  const test=byKey('gaia').comparison;
  return '<section class="lab-observation" aria-label="Comparație personală GAIA"><span class="eyebrow">TAIFUN GAIA · TEST PERSONAL</span>'+
  '<h2>28 GA sau 29 GA?</h2><p>Kanthal A1 · 6 spire · Ø2,5 mm. Comparație în aceleași condiții.</p>'+
- '<div class="lab-pair">'+test.variants.map(b=>'<article data-personal-build="'+b.wire+'"'+(test.preferredWire===b.wire?' class="lab-preferred"':'')+'><span class="eyebrow">'+esc(b.label)+'</span><h3>K1 '+b.gauge+' GA · '+b.wraps+' spire</h3><p>'+esc(b.styleEvidence)+'</p><small>Tipul spirelor · '+esc(b.spacing)+'</small></article>').join('')+
- '</div><p class="module-note">Lichidul exact, pinul, clopotul, puterea și boostul rămân de confirmat pentru această comparație. TH de corp descrie senzația pe palat. Diferența în gât nu a fost stabilită.</p></section>';
+ '<div class="lab-pair">'+test.variants.map(b=>'<article data-personal-build="'+b.wire+'"'+(test.preferredWire===b.wire?' class="lab-preferred"':'')+'><span class="eyebrow">'+esc(b.label)+'</span><h3>K1 '+b.gauge+' GA · '+b.wraps+' spire</h3>'+(b.bell?'<strong>Cameră '+esc(b.bell)+'</strong>':'')+'<p>'+esc(b.styleEvidence)+'</p><small>Tipul spirelor · '+esc(b.spacing)+'</small></article>').join('')+
+ '</div><p class="module-note">La 29 GA, camera nu a fost precizată separat. Lichidul exact, pinul, poziția, puterea și boostul rămân de confirmat pentru comparație. TH de corp descrie senzația pe palat. Diferența în gât nu a fost stabilită.</p></section>';
 }
 const journalKey='rta-personal-journal-v1';
 function readJournal(){
@@ -113,16 +114,13 @@ function clSnapshot(storage){
  try{
   if(arguments.length===0)storage=window.localStorage;
   const raw=storage?.getItem('rta-cl-physical-units-v1-20261014');
-  if(!raw){
-   const units=Array.from({length:3},()=>({saved:null,draft:null}));
+  if(raw==null){
+   const units=Array.from({length:core.clCount},()=>({saved:null,draft:null,source:null}));
    const old=JSON.parse(storage?.getItem('rta-sensory-dna-choice-20261013')||'{}');
    if(old.dvarwcl&&typeof old.dvarwcl==='object'){units[0].draft={...old.dvarwcl,atom:'dvarwcl'};units[0].source='legacy';}
    return {available:!!storage,units};
   }
-  const data=JSON.parse(raw);
-  if(data.schema!==1||!Array.isArray(data.units)||data.units.length!==3)throw new Error('format');
-  if(data.units.some(u=>!u||['saved','draft'].some(k=>u[k]&&(typeof u[k]!=='object'||Array.isArray(u[k])||(u[k].atom&&u[k].atom!=='dvarwcl')))))throw new Error('unit');
-  return {available:true,units:data.units.map(u=>({saved:u?.saved||null,draft:u?.draft||null,source:u?.source||null}))};
+  return {available:true,units:core.readClUnits(JSON.parse(raw))};
  }catch(e){return {available:false,units:[],error:'Stocarea nu este accesibilă sau formatul necesită verificare în configuratorul clasic.'};}
 }
 function filteredAtoms(query=state.query,category=state.category){
@@ -190,9 +188,10 @@ function sameStored(a,b){const keys=[...new Set([...Object.keys(a||{}),...Object
 function physicalUnits(id){
  if(id==='muted')return '<div class="physical-units"><h3>'+inventory[id]+' exemplare Muted+</h3><p>Repartizarea actuală a inserțiilor este necunoscută. Istoric, la 04.11, trei foloseau 0,8 mm jos și 2×0,8 mm lateral pentru tutun și NET simplu, iar unul folosea 1,2 mm jos și 2×0,6 mm lateral pentru complexe. Testul A/B a comparat airflow-ul și nu dovedește un câștig măsurat pe complexe.</p></div>';
  if(id==='kprime')return '<div class="physical-units"><h3>'+inventory[id]+' Kayfun Prime · minimum '+collection.prime.seMinimum+' SE</h3><p>Două SE adăugate în decembrie. Ediția celorlalte două Prime rămâne neprecizată. Referințele tehnice sunt comune familiei.</p></div>';
- if(id!=='dvarwcl')return '<div class="physical-units"><h3>'+inventory[id]+' '+(inventory[id]===1?'exemplar fizic':'exemplare fizice')+'</h3><p>Inventar confirmat. Configurațiile individuale nu sunt presupuse identice sau montate.</p></div>';
+ const dvarw=collection.dvarw.atoms.includes(id)?'<p><b>Preferință personală</b> · '+esc(core.personalSetups(id)[0].title)+'</p>':'';
+ if(id!=='dvarwcl')return '<div class="physical-units"><h3>'+inventory[id]+' '+(inventory[id]===1?'exemplar fizic':'exemplare fizice')+'</h3>'+dvarw+'<p>Inventar confirmat. Configurațiile individuale nu sunt presupuse identice sau montate.</p></div>';
  const snapshot=clSnapshot();
- return '<div class="physical-units"><h3>Cele trei Dvarw CL</h3>'+(!snapshot.available?'<p role="status">'+esc(snapshot.error||'Stocare indisponibilă')+'</p>':snapshot.units.map((u,i)=>'<div class="unit-row"><b>CL '+(i+1)+'</b><span>'+esc(u.saved?'Înregistrat'+(u.draft&&!sameStored(u.draft,u.saved)?' · modificări nesalvate':''):u.draft?'Proiect nesalvat':'Neînregistrat')+'</span><small>'+esc(storedBuild(u.saved||u.draft))+'</small></div>').join(''))+'<p>Fișele sunt citite din același browser, fără rescriere. Montajele declarate sunt păstrate separat pentru fiecare exemplar; explorarea de aici nu le rescrie.</p></div>';
+ return '<div class="physical-units"><h3>Cele '+inventory[id]+' exemplare Dvarw CL</h3>'+dvarw+(!snapshot.available?'<p role="status">'+esc(snapshot.error||'Stocare indisponibilă')+'</p>':snapshot.units.map((u,i)=>'<div class="unit-row"><b>CL '+(i+1)+'</b><span>'+esc(u.saved?'Înregistrat'+(u.draft&&!sameStored(u.draft,u.saved)?' · modificări nesalvate':''):u.draft?'Proiect nesalvat':'Neînregistrat')+'</span><small>'+esc(storedBuild(u.saved||u.draft))+'</small></div>').join(''))+'<p>Fișele sunt citite din același browser, fără rescriere. Montajele declarate sunt păstrate separat pentru fiecare exemplar; explorarea de aici nu le rescrie.</p></div>';
 }
 function catalogCards(){
  const rows=filteredAtoms();
@@ -240,8 +239,10 @@ const PERSONAL_LEADS=Object.freeze({
  kprime:[["nife30",7],["nife52",6],["k129",5]],
  kx:[["nife30",7],["nife52",6],["k129",6]],
  gtone:[["k129",5]],muted:[["nife30",7],["nife52",6],["k128",6]],
- dvarwcl:[["k128",6,"triple06"]],
- dvarwfl:[["k128",6,"triple06"]],
+ ...Object.fromEntries(collection.dvarw.atoms.map(id=>{
+  const first=core.personalSetups(id)[0];
+  return [id,[[first.wire,first.wraps,first.air]]];
+ })),
  asylum:[["k128",6,undefined,"flat"]],kv3:[["k128",6],["k129",6]]
 });
 const PLATFORM_TECHNICAL_LEADS=Object.freeze({
@@ -321,7 +322,7 @@ function geometryOverview(){
   const pair=record?[]:geometryPair(row.id);
   const name='<button type="button" class="k1-row-open" '+(record?'data-personal-open':'data-k1-open')+'="'+esc(row.id)+'">'+esc(row.name)+' <span aria-hidden="true">↗</span></button>';
   const details='<small>×'+(record?.units||inventory[row.id])+' · '+esc(record?row.status:'Airflow: '+(core.platforms[row.id].air.find(a=>a.id===pair[0]?.config.air)?.label||'neprecizat'))+'</small>';
-  const firstText=row.variants.length?'<div class="k1-table-pair">'+row.variants.map(v=>'<strong>K1 '+v.gauge+' GA / '+v.wraps+' sp. · '+v.spacing.toUpperCase()+' · Ø2,5</strong><small>'+esc((v.label?v.label+' · ':'')+v.styleEvidence)+'</small>').join('')+'</div><small>'+esc(record?'Comparație personală GAIA':'Două configurații tehnice separate, fără A/B personal dedus')+'</small>':'Configurație necomunicată. Fișă distinctă de V11.';
+  const firstText=row.variants.length?'<div class="k1-table-pair">'+row.variants.map(v=>'<strong>K1 '+v.gauge+' GA / '+v.wraps+' sp. · '+v.spacing.toUpperCase()+' · Ø2,5'+esc(bellNote(v))+'</strong><small>'+esc((v.label?v.label+' · ':'')+v.styleEvidence)+'</small>').join('')+'</div><small>'+esc(record?'Comparație personală GAIA':'Două configurații tehnice separate, fără A/B personal dedus')+'</small>':'Configurație necomunicată. Fișă distinctă de V11.';
   const remaining=old.map((lead,i)=>'<div class="k1-remaining-item"><span class="k1-position-num">'+String(i+2).padStart(2,'0')+'</span><div><strong>'+esc(shortBuild(lead.config))+'</strong><small>'+(lead.source==='personal'?'Preferință personală':'Propunere anterioară')+'</small></div></div>').join('');
   const after=remaining?'<div class="k1-table-remaining">'+remaining+'</div>':'<span class="k1-empty">Fără alte configurații non-K1 înregistrate</span>';
   return '<tr class="'+(row.unmodeled?'k1-unmodeled':'')+'"><th scope="row">'+name+details+'</th>'+td(firstText,'01 · K1 dublu')+td(after,'02+ · Fără K1')+'</tr>';
@@ -384,7 +385,7 @@ function materialPaths(){
 const WIRE_REFERENCE=Object.freeze({
  nife30:[["gtr",7,"GTR · prima alegere TC"],["muted",7,"Muted+ · 7 SPACED · preset actual; 6 SPACED Arcana DNA60C istoric"],["415",7,"415 Cool · prima alegere"],["klp",7,"KLP · coerență TC"],["kx",7,"Kayfun X"],["kprime",7,"Kayfun Prime"]],
  nife52:[["muted",6,"Muted+ · 6 spaced · TC prioritar"],["gtr",6,"GTR · prima alegere TC"],["415",6,"415 Cool · prima alegere"],["klp",6,"KLP"],["kprime",6,"Kayfun Prime"],["kx",6,"Kayfun X"]],
- k128:[["415",6,"415 Cool · a doua alegere"],["dvarwcl",6,"Dvarw CL · 3×0,6"],["dvarwfl",6,"Dvarw FL · 3×0,6"],["muted",6,"Muted+ · K1 28/6 CONTACT după NiFe"],["kv3",6,"Kayfun Mini V3"],["klp",5,"KLP · 28/5"]],
+ k128:[["415",6,"415 Cool · a doua alegere"],["dvarwcl",6,"Dvarw CL · preferat · 3×0,6"],["dvarwfl",6,"Dvarw FL · preferat · 3×0,6"],["muted",6,"Muted+ · K1 28/6 CONTACT după NiFe"],["kv3",6,"Kayfun Mini V3"],["klp",5,"KLP · 28/5"]],
  k129:[["gtone",5,"GT One · 29/5 SPACED · perfect"],["gtr",5,"GTR · 29/5 SPACED"],["gtr",6,"GTR · 29/6 SPACED"],["klp",6,"KLP · 29/6 SPACED preferat contextual; CONTACT alternativ"],["kx",6,"KX · 29/6 CONTACT sau SPACED · neales"],["kprime",5,"K Prime · 29/5 CONTACT sau SPACED · neales"],["kprime",6,"K Prime · 29/6 CONTACT sau SPACED · neales"],["kv3",6,"Kayfun Mini V3 · istoric"],["gtone",6,"GT One · 29/6 istoric"]],
  k1clap:[["415",5,"415 Cool · Clapton specialist"]],
  ssclap:[["dvarwfl",5,"Dvarw FL · specialist tehnic"]]
@@ -429,7 +430,7 @@ function wirePalette(){
   '<strong>'+esc(coilText(config))+'</strong><small>Ø'+String(config.coilMm).replace(".",",")+' mm · preset</small></span>'+
   '<span class="wire-card-note">'+esc(wireIdentity(id))+'</span>'+
   '<span class="wire-card-preferences"><strong>'+(id==="ssclap"?"Pereche tehnică din Lab":"Builduri curente și repere istorice")+'</strong>'+
-  (byKey('gaia').comparison.variants.filter(v=>v.wire===id).map(v=>'<span class="lab-wire-ref">GAIA · '+v.gauge+' GA / '+v.wraps+' spire · Ø2,5 · '+esc(v.label)+'</span>').join(''))+
+  (byKey('gaia').comparison.variants.filter(v=>v.wire===id).map(v=>'<span class="lab-wire-ref">GAIA · '+v.gauge+' GA / '+v.wraps+' spire · Ø2,5'+esc(bellNote(v))+' · '+esc(v.label)+'</span>').join(''))+
   examples.map(x=>'<span class="wire-saved-build'+(x.origin==="model"?' is-model':'')+'">'+
    esc(x.label)+' · '+esc(coilText(x.config))+(x.origin==="local"?" · LOCAL":"")+'</span>').join('')+
   '</span><span class="wire-card-action">'+(selected===id?"SELECTAT · modifică mai jos":"Alege această sârmă ↗")+'</span></button>';

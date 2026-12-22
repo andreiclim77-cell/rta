@@ -127,7 +127,7 @@ const PERSONAL_PREFS=Object.freeze({
  currentK1:{gtone:[5],gtr:[5,6],klp:[6],kx:[6],kprime:[5,6]},
  muted:{first:[{wire:"nife30",wraps:7,spacing:"spaced"},{wire:"nife52",wraps:6,spacing:"spaced"}],second:{wire:"k128",wraps:6,spacing:"contact"},air:"triple_simple",bottomMm:.8,sideMm:.8,physicalUnits:window.RTA_OWNERSHIP.inventory.muted,allocation:null,historicalAllocation:[{units:3,air:"triple_simple",liquids:"tutun simplu și NET simplu"},{units:1,air:"triple_complex",liquids:"complexe"}],mod:"Arcana DNA60C",temperatureReportedC:210,note:"NiFe30/6 spaced testat A/B pentru airflow; NiFe52/6 spaced alegere declarată; K1 28/6 contact următor. La 04.11 un exemplar păstra airflow-ul anterior pentru complexe; preferință de utilizare, nu A/B pe complexe. NiFe30/7 SPACED este noua regulă 27.11; NiFe30/6 SPACED rămâne test istoric."},
  dvarwClSingle12:{wire:"k128",wraps:5,air:"single12",status:"alternativă personală reușită, nu A/B controlat față de 3×0,6/6"},
- dvarw:{atoms:["dvarwcl","dvarwfl"],firstAir:"triple06",alternativeAir:"single12"},
+ dvarw:window.RTA_OWNERSHIP.dvarw,
  evidence:"preferințe personale declarate direct 14.10.2026; fără identitate materială sau A/B universal"
 });
 /* Tipul spirelor este o variabilă distinctă de material și număr.
@@ -170,12 +170,21 @@ function coilStyleNote(config){
 }
 /* Practical setup choices preserve physical configuration, not a universal
    atomizer ranking. 28/5 with single insert has no measured W/Ø/liquid. */
+const dvarwPreset=Object.freeze({...PERSONAL_PREFS.dvarw.preferred,air:PERSONAL_PREFS.dvarw.firstAir});
 const PERSONAL_SETUPS=Object.freeze({
+ dvarwfl:Object.freeze([
+  Object.freeze({
+   id:"fl-triple-28-6",atom:"dvarwfl",...dvarwPreset,
+   title:"3×0,6 mm · K1 28 GA / 6 spire",status:"Preferința principală",
+   detail:"K1 28 GA cu 6 spire este alegerea personală confirmată pentru FL.",
+   evidence:"Comparația inserțiilor a fost făcută pe Balkan Milestone."
+  })
+ ]),
  dvarwcl:Object.freeze([
   Object.freeze({
-   id:"cl-triple-28-6",atom:"dvarwcl",air:"triple06",wire:"k128",wraps:6,
+   id:"cl-triple-28-6",atom:"dvarwcl",...dvarwPreset,
    title:"3×0,6 mm · K1 28 GA / 6 spire",status:"Preferința principală",
-   detail:"Multipunct, mai multă dezvoltare aromatică; test personal anterior. Ø2,5 este baseline Lab.",
+   detail:"K1 28 GA cu 6 spire este alegerea personală confirmată pentru CL.",
    evidence:"Observație personală; nu inventăm wattajul ori lichidul."
   }),
   Object.freeze({
@@ -248,7 +257,9 @@ function personalPreference(config){
  if(config.atom==="dvarwcl"&&config.air==="single12"&&config.wire==="k128"&&config.wraps===5)
   return {tier:2,label:"Alternativă reușită · CL 1×1,2 + K1 28 GA / 5",note:"Utilizatorul confirmă că merge bine; preferința generală 3×0,6 nu invalidează acest build. Se modifică simultan insertul și numărul de spire."};
  if(PERSONAL_PREFS.dvarw.atoms.includes(config.atom)){
-  if(config.air==="triple06")return {tier:1,label:"Airflow preferat · insert 3×0,6"};
+  if(config.air===dvarwPreset.air&&config.wire===dvarwPreset.wire&&config.wraps===dvarwPreset.wraps)
+   return {tier:1,label:"Preferință personală · K1 28 GA / 6 spire · insert 3×0,6 mm"};
+  if(config.air===dvarwPreset.air)return {tier:1,label:"Airflow preferat · insert 3×0,6"};
   if(config.air==="single12")return {tier:2,label:"Airflow alternativ · 1×1,2"};
  }
  return null;
@@ -272,10 +283,10 @@ const DEFAULTS={
  "415":{wire:"nife30",wraps:7,air:"tasty"},
  kprime:{wire:"nife52",wraps:6,air:"1.2"},
  gtone:{wire:"k129",wraps:5,air:"single12"},
- dvarwcl:{wire:"k128",wraps:6,air:"triple06"},
+ dvarwcl:dvarwPreset,
  muted:{wire:"nife30",wraps:7,air:"triple_simple"},
  gtr:{wire:"nife30",wraps:7,air:"both"},
- dvarwfl:{wire:"k128",wraps:6,air:"triple06"},
+ dvarwfl:dvarwPreset,
  diplomat:{wire:"k129",wraps:5,air:"pin18"},
  kx:{wire:"nife30",wraps:7,air:"mid"},
  klp:{wire:"nife30",wraps:7,air:"mid"},
@@ -305,8 +316,8 @@ const PERSONAL_AB_CASES=Object.freeze([
   a:gaiaPair.variants[0],b:gaiaPair.variants[1],overallWinner:gaiaPair.preferredWire===gaiaPair.variants[0].wire?"a":"b",
   differences:Object.freeze([["individual_note_separation","a"],["palate_th","a"],["intensity","b"],["sweetness","b"],["secondary_note","b"]]
    .map(([axis,winner])=>Object.freeze({axis,winner,approxPercent:null}))),
-  status:"Comparație personală pe GAIA. Concluzia privește doar perechea testată.",
-  unconfirmed:Object.freeze(["TH în gât","contact/spaced","lichidul exact","pin","clopot","poziție","putere","boost"]),
+  status:"GAIA cu camera conică a fost apreciat cu K1 28 GA și 6 spire. Comparația privește perechea testată.",
+  unconfirmed:Object.freeze(["TH în gât","contact/spaced","lichidul exact","pin","camera pentru 29 GA","poziție","putere","boost"]),
   source:"rta-lab/RTA_UPDATE_20261222.md"
  }),
  Object.freeze({
@@ -765,7 +776,23 @@ function bestForLiquid(liquid,objective="complete",top=16){
   return {atom:id,result:best,score:best.rankScore};
  }).sort((a,b)=>b.score-a.score).slice(0,top);
 }
-window.RTA_SENSORY_CORE={version:V,axioms:AXIOMS,dimensions:DIMENSIONS,platforms:PLATFORMS,
+// Read either the original three records or the current set. No storage writes on upgrade.
+const clCount=window.RTA_OWNERSHIP.inventory.dvarwcl;
+function readClUnits(data){
+ if(!data||data.schema!==1||!Array.isArray(data.units)||
+   ![window.RTA_OWNERSHIP.historicalInventory.dvarwcl,clCount].includes(data.units.length)||
+   data.units.length>clCount)throw Error("CL format");
+ const units=data.units.map(unit=>{
+  if(!unit||typeof unit!=="object"||Array.isArray(unit)||["saved","draft"].some(k=>{
+   const value=unit[k];
+   return value!=null&&(typeof value!=="object"||Array.isArray(value)||(value.atom!=null&&value.atom!=="dvarwcl"));
+  }))throw Error("CL unit");
+  return {saved:unit.saved??null,draft:unit.draft??null,source:unit.source??null};
+ });
+ while(units.length<clCount)units.push({saved:null,draft:null,source:null});
+ return units;
+}
+window.RTA_SENSORY_CORE={version:V,clCount,readClUnits,axioms:AXIOMS,dimensions:DIMENSIONS,platforms:PLATFORMS,
  nife30Watt:NIFE30_WATT,allowedRegimes,modeFor,
  wires:WIRES,observations:OBS,personalABCases:PERSONAL_AB_CASES,nife30Family:NIFE30_FAMILY,personalPreferences:PERSONAL_PREFS,personalSetups,personalPreference,wireSetup,defaultConfig:defaults,config:configuration,variants,coilStylePreference,coilStyleLabel,coilStyleNote,coilLabel,
  physical,analyze,priority,rankBuilds,matchLiquids,bestForLiquid,liquidTags,permitted};

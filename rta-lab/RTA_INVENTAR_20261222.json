@@ -22,7 +22,7 @@
     "415": 0,
     "kprime": 6,
     "gtone": 3,
-    "dvarwcl": 3,
+    "dvarwcl": 4,
     "muted": 2,
     "gtr": 4,
     "dvarwfl": 2,
@@ -45,14 +45,13 @@
       "type": "Boro RBA",
       "maker": "SmokerStore / Taifun",
       "units": 2,
-      "aliases": "taifun gaia boro rba bridge dicodes boro k1 kanthal a1 28 ga 29 ga",
+      "aliases": "taifun gaia boro rba bridge dicodes boro k1 kanthal a1 28 ga 29 ga gaia camera conica clopot conic",
       "evidence": "Test personal cu aceeași configurație de bază. Preferința privește modelul. Montajul fiecărui exemplar rămâne separat.",
       "comparison": {
         "diameterMm": 2.5,
         "mode": null,
         "watts": null,
         "liquid": null,
-        "bell": null,
         "air": null,
         "position": null,
         "boost": null,
@@ -63,6 +62,7 @@
             "wire": "k128",
             "gauge": 28,
             "wraps": 6,
+            "bell": "conică",
             "spacing": "neconfirmat",
             "label": "TOP personal",
             "styleEvidence": "Separare mai bună și TH de corp mai pronunțat. Intensitate totală ușor mai mică."
@@ -71,6 +71,7 @@
             "wire": "k129",
             "gauge": 29,
             "wraps": 6,
+            "bell": null,
             "spacing": "neconfirmat",
             "label": "Alternativă testată",
             "styleEvidence": "Intensitate mai mare. Ies mai mult în față dulceața și nota secundară."
@@ -97,14 +98,13 @@
       "type": "Boro RBA",
       "maker": "SmokerStore / Taifun",
       "units": 2,
-      "aliases": "taifun gaia boro rba bridge dicodes boro k1 kanthal a1 28 ga 29 ga",
+      "aliases": "taifun gaia boro rba bridge dicodes boro k1 kanthal a1 28 ga 29 ga gaia camera conica clopot conic",
       "evidence": "Test personal cu aceeași configurație de bază. Preferința privește modelul. Montajul fiecărui exemplar rămâne separat.",
       "comparison": {
         "diameterMm": 2.5,
         "mode": null,
         "watts": null,
         "liquid": null,
-        "bell": null,
         "air": null,
         "position": null,
         "boost": null,
@@ -115,6 +115,7 @@
             "wire": "k128",
             "gauge": 28,
             "wraps": 6,
+            "bell": "conică",
             "spacing": "neconfirmat",
             "label": "TOP personal",
             "styleEvidence": "Separare mai bună și TH de corp mai pronunțat. Intensitate totală ușor mai mică."
@@ -123,6 +124,7 @@
             "wire": "k129",
             "gauge": 29,
             "wraps": 6,
+            "bell": null,
             "spacing": "neconfirmat",
             "label": "Alternativă testată",
             "styleEvidence": "Intensitate mai mare. Ies mai mult în față dulceața și nota secundară."
@@ -133,12 +135,12 @@
   ],
   "counts": {
     "activeRtaPlatforms": 14,
-    "activeRtaUnits": 42,
-    "scoredRtaUnits": 41,
+    "activeRtaUnits": 43,
+    "scoredRtaUnits": 42,
     "activeBoroPlatforms": 1,
     "activeBoroUnits": 2,
     "activePlatforms": 15,
-    "activeUnits": 44
+    "activeUnits": 45
   },
   "classicIds": [
     "kprime",
@@ -180,6 +182,19 @@
   ],
   "mods": {
     "dicodesBoro": 2
+  },
+  "dvarw": {
+    "atoms": [
+      "dvarwcl",
+      "dvarwfl"
+    ],
+    "firstAir": "triple06",
+    "alternativeAir": "single12",
+    "preferred": {
+      "wire": "k128",
+      "wraps": 6
+    },
+    "confirmed": "2026-12-22"
   },
   "prime": {
     "seMinimum": 4,

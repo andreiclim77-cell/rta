@@ -85,14 +85,14 @@
         output.wraps = "6";
         output.status = "Validat practic · Dvarw CL · 3×0,6 · 28/6";
         output.noteClass = "valid";
-        output.note = "Dvarw MTL CL cu 3×0,6 și K1 28 GA / Ø2,5 / 6 spire rămâne prima alegere personală de airflow. Separat, insertul 1×1,2 cu K1 28 GA / 5 spire a fost raportat ca mergând bine: este o alternativă reușită, nu un setup slab. Nu compara inserturile ca singura variabilă, fiindcă se schimbă și numărul de spire.";
+        output.note = "Dvarw MTL CL cu 3×0,6 și K1 28 GA / Ø2,5 / 6 spire rămâne prima alegere personală pentru CL. Separat, insertul 1×1,2 cu K1 28 GA / 5 spire a fost raportat ca mergând bine: este o alternativă reușită, nu un setup slab. Nu compara inserturile ca singura variabilă, fiindcă se schimbă și numărul de spire.";
         return output;
       }
       if (atom.id === "dvarwfl") {
         output.wraps = "6";
-        output.status = "Validare contextuală · Dvarw FL · 3×0,6 · K1 28/6";
+        output.status = "Preferință personală · Dvarw FL · 3×0,6 · K1 28/6";
         output.noteClass = "valid";
-        output.note = "Pe Balkan Milestone, Dvarw FL cu insert 3×0,6 și K1 28 GA / 6 spire a fost preferat ferm față de FL cu 1×1,2 / K1 / 6: orizont și simultaneitate mai mari, palat ≈25% mai bogat perceput, TH foarte puțin diminuat. Utilizatorul preferă 3×0,6 și pe CL. Ø2,5 este presetul modelului, nu măsurătoare raportată în test.";
+        output.note = "K1 28 GA cu 6 spire este preferința personală confirmată pentru FL. Pe Balkan Milestone, Dvarw FL cu insert 3×0,6 și K1 28 GA / 6 spire a fost preferat ferm față de FL cu 1×1,2 / K1 / 6: orizont și simultaneitate mai mari, palat ≈25% mai bogat perceput, TH foarte puțin diminuat. Utilizatorul preferă 3×0,6 și pe CL. Ø2,5 este presetul modelului, nu măsurătoare raportată în test.";
         return output;
       }
       if (atom.id === "muted") {

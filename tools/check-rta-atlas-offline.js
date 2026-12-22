@@ -48,7 +48,7 @@ async function main(){
    assert.equal(await page.locator('.page:not([hidden])').count(),1,'Only one module is visible');
   }
   await page.locator('.bottom-tabs [data-route="atomizer"]').click();await page.locator('#atlasPlatform').selectOption('dvarwcl');
-  assert.equal(await page.locator('.unit-row').count(),3);assert.equal(await page.evaluate(()=>localStorage.getItem('rta-cl-physical-units-v1-20261014')),cl,'CL saved/draft bytes must be unchanged');
+  assert.equal(await page.locator('.unit-row').count(),4);assert.match(await page.locator('.unit-row').last().innerText(),/Neînregistrat/);assert.equal(await page.evaluate(()=>localStorage.getItem('rta-cl-physical-units-v1-20261014')),cl,'CL saved/draft bytes must be unchanged');
   await page.locator('#atlasPlatform').selectOption('klp');await page.waitForFunction(()=>{const img=document.querySelector('.portrait-photo img');return img?.complete&&img.naturalWidth>0;});await page.locator('.portrait-photo img').evaluate(img=>img.decode());
   await page.waitForFunction(()=>Number(getComputedStyle(document.querySelector('#pageAtomizer')).opacity)>=.999);
   await page.screenshot({path:path.join(folder,prefix+'offline-atomizer-390.png')});
