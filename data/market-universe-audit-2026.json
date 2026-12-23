@@ -1,18 +1,18 @@
 {
   "schemaVersion": 3,
   "scopeYear": 2026,
-  "generatedAt": "2026-12-22T10:02:41.811Z",
+  "generatedAt": "2026-12-23T09:51:01.056Z",
   "registryStorefronts": 22,
   "searchEnginesConfigured": 2,
   "searchEnginesWorking": 2,
   "queriesRun": 51,
-  "domainsDiscovered": 76,
+  "domainsDiscovered": 67,
   "validatedNewRetailers": [],
   "unresolvedCandidates": [],
   "allCandidates": [
     {
       "host": "merriam-webster.com",
-      "url": "https://www.merriam-webster.com/dictionary/arcana",
+      "url": "https://www.merriam-webster.com/dictionary/high",
       "known": false,
       "validated": false,
       "score": 0,
@@ -22,9 +22,9 @@
         "bing-rss"
       ],
       "queries": [
-        "\"Arcana Mods\" Romania vape",
         "\"High End\" RTA Romania vape",
         "\"Mood V2\" RTA Romania vape",
+        "\"Asylum V3\" RTA Romania vape",
         "\"Minister MTL RTA\" Romania vape",
         "\"Diplomat MTL RTA\" Romania vape",
         "\"MD-01 RTA\" Romania vape",
@@ -58,6 +58,7 @@
       "queries": [
         "\"High End\" RTA Romania vape",
         "\"Mood V2\" RTA Romania vape",
+        "\"Asylum V3\" RTA Romania vape",
         "\"Minister MTL RTA\" Romania vape",
         "\"Diplomat MTL RTA\" Romania vape",
         "\"BY-KA V11\" Romania vape"
@@ -65,13 +66,22 @@
       "fetchError": null
     },
     {
-      "host": "fares.nita.illinois.gov",
-      "url": "https://fares.nita.illinois.gov/",
+      "host": "rta.ae",
+      "url": "https://www.rta.ae/wps/portal/rta/ae/home/",
       "known": false,
       "validated": false,
       "score": 0,
       "reasons": [],
-      "signals": null,
+      "signals": {
+        "roDomain": false,
+        "romania": false,
+        "vape": false,
+        "rta": false,
+        "commerce": false,
+        "b2bOnly": false,
+        "editorial": false,
+        "marketplace": false
+      },
       "engines": [
         "bing-rss"
       ],
@@ -79,7 +89,7 @@
         "\"RTA\" vape Romania magazin",
         "\"RTA tank\" Romania vape"
       ],
-      "fetchError": "HTTP 403"
+      "fetchError": null
     },
     {
       "host": "rta.com",
@@ -140,8 +150,8 @@
       "fetchError": null
     },
     {
-      "host": "rta.ae",
-      "url": "https://www.rta.ae/wps/portal/rta/ae/home/",
+      "host": "wojhati.rta.ae",
+      "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/journeyplanner",
       "known": false,
       "validated": false,
       "score": 0,
@@ -166,89 +176,8 @@
       "fetchError": null
     },
     {
-      "host": "legislation.govt.nz",
-      "url": "https://www.legislation.govt.nz/act/public/1986/0120/latest/DLM94278.html",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": false,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"RTA\" vape Romania magazin",
-        "\"RTA tank\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "riderta.com",
-      "url": "https://www.riderta.com/",
-      "known": false,
-      "validated": false,
-      "score": -10,
-      "reasons": [
-        "RTA/rebuildable evidence",
-        "editorial-only cue"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": true,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"RTA\" vape Romania magazin",
-        "\"RTA tank\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "rta.gov.eg",
-      "url": "https://rta.gov.eg/",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": false,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"RTA\" vape Romania magazin",
-        "\"RTA tank\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "iriderta.org",
-      "url": "https://www.iriderta.org/",
+      "host": "traffic.rta.ae",
+      "url": "https://traffic.rta.ae/trfesrv/public_resources/revamp/common/public_request_service_info.do?entityId=-1&serviceCode=301&CSRFutks8=-43jibdxeer9u",
       "known": false,
       "validated": false,
       "score": 25,
@@ -292,21 +221,18 @@
       "fetchError": "HTTP 403"
     },
     {
-      "host": "amazon.com",
-      "url": "https://www.amazon.com/stores/Dicodes/page/CC3A0C42-C392-4BF3-8B56-33E5A8FC2885",
+      "host": "dls.rta.ae",
+      "url": "https://dls.rta.ae/",
       "known": false,
       "validated": false,
-      "score": 45,
-      "reasons": [
-        "RTA/rebuildable evidence",
-        "consumer commerce cues"
-      ],
+      "score": 0,
+      "reasons": [],
       "signals": {
         "roDomain": false,
         "romania": false,
         "vape": false,
-        "rta": true,
-        "commerce": true,
+        "rta": false,
+        "commerce": false,
         "b2bOnly": false,
         "editorial": false,
         "marketplace": false
@@ -315,27 +241,41 @@
         "bing-rss"
       ],
       "queries": [
-        "\"Dicodes\" board Romania vape",
-        "\"Prime Minister RTA\" Romania vape"
+        "\"RTA\" vape Romania magazin",
+        "\"RTA tank\" Romania vape"
       ],
       "fetchError": null
     },
     {
-      "host": "en.m.wiktionary.org",
-      "url": "https://en.wiktionary.org/wiki/high",
+      "host": "rta.gov.ae",
+      "url": "http://www.rta.gov.ae/",
       "known": false,
       "validated": false,
-      "score": 45,
-      "reasons": [
-        "RTA/rebuildable evidence",
-        "consumer commerce cues"
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
       ],
+      "queries": [
+        "\"RTA\" vape Romania magazin",
+        "\"RTA tank\" Romania vape"
+      ],
+      "fetchError": "fetch failed"
+    },
+    {
+      "host": "m.imdb.com",
+      "url": "https://www.imdb.com/title/tt0120611/",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
       "signals": {
         "roDomain": false,
         "romania": false,
         "vape": false,
-        "rta": true,
-        "commerce": true,
+        "rta": false,
+        "commerce": false,
         "b2bOnly": false,
         "editorial": false,
         "marketplace": false
@@ -344,14 +284,14 @@
         "bing-rss"
       ],
       "queries": [
-        "\"High End\" RTA Romania vape",
-        "\"BY-KA V11\" Romania vape"
+        "\"Blade RTA\" BKS Romania vape",
+        "\"Diplomat MTL RTA\" Romania vape"
       ],
       "fetchError": null
     },
     {
       "host": "thefreedictionary.com",
-      "url": "https://www.thefreedictionary.com/high",
+      "url": "https://www.thefreedictionary.com/minister",
       "known": false,
       "validated": false,
       "score": 0,
@@ -361,120 +301,14 @@
         "bing-rss"
       ],
       "queries": [
-        "\"High End\" RTA Romania vape",
+        "\"Minister MTL RTA\" Romania vape",
         "\"BY-KA V11\" Romania vape"
       ],
       "fetchError": "HTTP 403"
     },
     {
-      "host": "dictionary.com",
-      "url": "https://www.dictionary.com/browse/high",
-      "known": false,
-      "validated": false,
-      "score": -10,
-      "reasons": [
-        "RTA/rebuildable evidence",
-        "editorial-only cue"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": true,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"High End\" RTA Romania vape",
-        "\"BY-KA V11\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "baike.baidu.com",
-      "url": "https://baike.baidu.com/item/mood/2269476",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Mood V2\" RTA Romania vape",
-        "\"Minister MTL RTA\" Romania vape"
-      ],
-      "fetchError": "HTTP 403"
-    },
-    {
-      "host": "collinsdictionary.com",
-      "url": "https://www.collinsdictionary.com/us/dictionary/english/mood",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Mood V2\" RTA Romania vape",
-        "\"BY-KA V11\" Romania vape"
-      ],
-      "fetchError": "HTTP 403"
-    },
-    {
-      "host": "rba.co.rw",
-      "url": "https://www.rba.co.rw/",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"RBA\" \"RTA\" vape Romania"
-      ],
-      "fetchError": "HTTP 500"
-    },
-    {
-      "host": "rba.gov.au",
-      "url": "https://www.rba.gov.au/",
-      "known": false,
-      "validated": false,
-      "score": 25,
-      "reasons": [
-        "RTA/rebuildable evidence"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"RBA\" \"RTA\" vape Romania"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "responsiblebusiness.org",
-      "url": "https://www.responsiblebusiness.org/",
+      "host": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/support/rbaviewer",
       "known": false,
       "validated": false,
       "score": -10,
@@ -501,14 +335,15 @@
       "fetchError": null
     },
     {
-      "host": "flyroyalbrunei.com",
-      "url": "https://www.flyroyalbrunei.com/brunei/en/",
+      "host": "support.microsoft.com",
+      "url": "https://support.microsoft.com/en-us/support/index",
       "known": false,
       "validated": false,
-      "score": 45,
+      "score": 10,
       "reasons": [
         "Romania/commercial identity",
-        "RTA/rebuildable evidence"
+        "RTA/rebuildable evidence",
+        "editorial-only cue"
       ],
       "signals": {
         "roDomain": false,
@@ -517,50 +352,6 @@
         "rta": true,
         "commerce": false,
         "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"RBA\" \"RTA\" vape Romania"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "rba.go.ke",
-      "url": "https://www.rba.go.ke/",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"RBA\" \"RTA\" vape Romania"
-      ],
-      "fetchError": "HTTP 403"
-    },
-    {
-      "host": "rbafertility.com",
-      "url": "https://www.rbafertility.com/",
-      "known": false,
-      "validated": false,
-      "score": -10,
-      "reasons": [
-        "RTA/rebuildable evidence",
-        "editorial-only cue"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
         "editorial": true,
         "marketplace": false
       },
@@ -573,8 +364,8 @@
       "fetchError": null
     },
     {
-      "host": "gov.uk",
-      "url": "https://www.gov.uk/government/collections/reception-baseline-assessment",
+      "host": "mytrilogylife.com",
+      "url": "https://www.mytrilogylife.com/",
       "known": false,
       "validated": false,
       "score": 25,
@@ -595,13 +386,13 @@
         "bing-rss"
       ],
       "queries": [
-        "\"RBA\" \"RTA\" vape Romania"
+        "\"MTL RTA\" Romania magazin"
       ],
       "fetchError": null
     },
     {
-      "host": "arcana.io",
-      "url": "https://www.arcana.io/",
+      "host": "mtlint.com",
+      "url": "https://mtlint.com/",
       "known": false,
       "validated": false,
       "score": 25,
@@ -622,111 +413,63 @@
         "bing-rss"
       ],
       "queries": [
-        "\"Arcana Mods\" Romania vape"
+        "\"MTL RTA\" Romania magazin"
       ],
       "fetchError": null
     },
     {
-      "host": "arcanacalculator.com",
-      "url": "https://arcanacalculator.com/",
-      "known": false,
-      "validated": false,
-      "score": -10,
-      "reasons": [
-        "RTA/rebuildable evidence",
-        "editorial-only cue"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": true,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Arcana Mods\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "arcanacalculator.net",
-      "url": "https://arcanacalculator.net/",
-      "known": false,
-      "validated": false,
-      "score": 25,
-      "reasons": [
-        "RTA/rebuildable evidence"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Arcana Mods\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "arcanasf.com",
-      "url": "https://www.arcanasf.com/",
-      "known": false,
-      "validated": false,
-      "score": 25,
-      "reasons": [
-        "RTA/rebuildable evidence"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Arcana Mods\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "tarot.com",
-      "url": "https://www.tarot.com/tarot/cards/major-arcana",
+      "host": "presentation.mtl-inst.com",
+      "url": "https://presentation.mtl-inst.com/mtl/home.html",
       "known": false,
       "validated": false,
       "score": 0,
       "reasons": [],
-      "signals": null,
+      "signals": {
+        "roDomain": false,
+        "romania": false,
+        "vape": false,
+        "rta": false,
+        "commerce": false,
+        "b2bOnly": false,
+        "editorial": false,
+        "marketplace": false
+      },
       "engines": [
         "bing-rss"
       ],
       "queries": [
-        "\"Arcana Mods\" Romania vape"
+        "\"MTL RTA\" Romania magazin"
       ],
-      "fetchError": "HTTP 403"
+      "fetchError": null
     },
     {
-      "host": "app.arcana.io",
-      "url": "https://app.arcana.io/login",
+      "host": "mtlcorp.com",
+      "url": "https://mtlcorp.com/",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": {
+        "roDomain": false,
+        "romania": false,
+        "vape": false,
+        "rta": false,
+        "commerce": false,
+        "b2bOnly": false,
+        "editorial": false,
+        "marketplace": false
+      },
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"MTL RTA\" Romania magazin"
+      ],
+      "fetchError": null
+    },
+    {
+      "host": "modernterminals.com",
+      "url": "https://www.modernterminals.com/",
       "known": false,
       "validated": false,
       "score": 25,
@@ -747,119 +490,13 @@
         "bing-rss"
       ],
       "queries": [
-        "\"Arcana Mods\" Romania vape"
+        "\"MTL RTA\" Romania magazin"
       ],
       "fetchError": null
     },
     {
-      "host": "cremedevape.com",
-      "url": "https://www.cremedevape.com/Brands/Dicodes",
-      "known": false,
-      "validated": false,
-      "score": 10,
-      "reasons": [
-        "vape evidence",
-        "RTA/rebuildable evidence",
-        "editorial-only cue"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": true,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": true,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Dicodes\" board Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "diodes.com",
-      "url": "https://www.diodes.com/",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Dicodes\" board Romania vape"
-      ],
-      "fetchError": "HTTP 403"
-    },
-    {
-      "host": "lepetitvapoteur.com",
-      "url": "https://www.lepetitvapoteur.com/en/54_dicodes",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Dicodes\" board Romania vape"
-      ],
-      "fetchError": "HTTP 403"
-    },
-    {
-      "host": "vapesbyenushi.com",
-      "url": "https://www.vapesbyenushi.com/brands/Dicodes.html",
-      "known": false,
-      "validated": false,
-      "score": 65,
-      "reasons": [
-        "vape evidence",
-        "RTA/rebuildable evidence",
-        "consumer commerce cues"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": true,
-        "rta": true,
-        "commerce": true,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Dicodes\" board Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "vapordna.com",
-      "url": "https://vapordna.com/collections/vendors?q=Dicodes",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Dicodes\" board Romania vape"
-      ],
-      "fetchError": "HTTP 403"
-    },
-    {
-      "host": "svoemesto.de",
-      "url": "https://www.svoemesto.de/en/mods",
+      "host": "mtl.org",
+      "url": "https://www.mtl.org/en",
       "known": false,
       "validated": false,
       "score": 45,
@@ -881,27 +518,25 @@
         "bing-rss"
       ],
       "queries": [
-        "\"Dicodes\" board Romania vape"
+        "\"MTL RTA\" Romania magazin"
       ],
       "fetchError": null
     },
     {
-      "host": "sq-vape.ch",
-      "url": "https://sq-vape.ch/Dicodes_3",
+      "host": "wtr-lab.com",
+      "url": "https://wtr-lab.com/en",
       "known": false,
       "validated": false,
-      "score": 65,
+      "score": 25,
       "reasons": [
-        "vape evidence",
-        "RTA/rebuildable evidence",
-        "consumer commerce cues"
+        "RTA/rebuildable evidence"
       ],
       "signals": {
         "roDomain": false,
         "romania": false,
-        "vape": true,
+        "vape": false,
         "rta": true,
-        "commerce": true,
+        "commerce": false,
         "b2bOnly": false,
         "editorial": false,
         "marketplace": false
@@ -910,13 +545,56 @@
         "bing-rss"
       ],
       "queries": [
-        "\"Dicodes\" board Romania vape"
+        "\"MTL RTA\" Romania magazin"
       ],
       "fetchError": null
     },
     {
-      "host": "cdaschools.org",
-      "url": "https://www.cdaschools.org/o/chs",
+      "host": "uhs.cvsd.org",
+      "url": "https://uhs.cvsd.org/",
+      "known": false,
+      "validated": false,
+      "score": 25,
+      "reasons": [
+        "RTA/rebuildable evidence"
+      ],
+      "signals": {
+        "roDomain": false,
+        "romania": false,
+        "vape": false,
+        "rta": true,
+        "commerce": false,
+        "b2bOnly": false,
+        "editorial": false,
+        "marketplace": false
+      },
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"High End\" RTA Romania vape"
+      ],
+      "fetchError": null
+    },
+    {
+      "host": "meadhs.mead354.org",
+      "url": "https://meadhs.mead354.org/",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"High End\" RTA Romania vape"
+      ],
+      "fetchError": "HTTP 403"
+    },
+    {
+      "host": "spokaneschools.org",
+      "url": "https://www.spokaneschools.org/o/ferris",
       "known": false,
       "validated": false,
       "score": 0,
@@ -940,8 +618,24 @@
       "fetchError": null
     },
     {
-      "host": "inlandcafeandtea.com",
-      "url": "https://www.inlandcafeandtea.com/",
+      "host": "highlandms.mead354.org",
+      "url": "https://highlandms.mead354.org/",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"High End\" RTA Romania vape"
+      ],
+      "fetchError": "HTTP 403"
+    },
+    {
+      "host": "highnooner.com",
+      "url": "https://www.highnooner.com/",
       "known": false,
       "validated": false,
       "score": 20,
@@ -967,8 +661,8 @@
       "fetchError": null
     },
     {
-      "host": "iciba.com",
-      "url": "https://www.iciba.com/word?w=mood",
+      "host": "lhs.9mile.org",
+      "url": "https://lhs.9mile.org/",
       "known": false,
       "validated": false,
       "score": 25,
@@ -989,7 +683,7 @@
         "bing-rss"
       ],
       "queries": [
-        "\"Mood V2\" RTA Romania vape"
+        "\"High End\" RTA Romania vape"
       ],
       "fetchError": null
     },
@@ -1021,18 +715,74 @@
       "fetchError": null
     },
     {
-      "host": "english.cool",
-      "url": "https://english.cool/mood/",
+      "host": "moodfabrics.com",
+      "url": "https://www.moodfabrics.com/",
       "known": false,
       "validated": false,
-      "score": 25,
+      "score": 45,
       "reasons": [
-        "RTA/rebuildable evidence"
+        "RTA/rebuildable evidence",
+        "consumer commerce cues"
       ],
       "signals": {
         "roDomain": false,
         "romania": false,
         "vape": false,
+        "rta": true,
+        "commerce": true,
+        "b2bOnly": false,
+        "editorial": false,
+        "marketplace": false
+      },
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"Mood V2\" RTA Romania vape"
+      ],
+      "fetchError": null
+    },
+    {
+      "host": "mood.org",
+      "url": "https://www.mood.org/",
+      "known": false,
+      "validated": false,
+      "score": -35,
+      "reasons": [
+        "editorial-only cue"
+      ],
+      "signals": {
+        "roDomain": false,
+        "romania": false,
+        "vape": false,
+        "rta": false,
+        "commerce": false,
+        "b2bOnly": false,
+        "editorial": true,
+        "marketplace": false
+      },
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"Mood V2\" RTA Romania vape"
+      ],
+      "fetchError": null
+    },
+    {
+      "host": "checkout.mood.com",
+      "url": "https://checkout.mood.com/pages/lp14",
+      "known": false,
+      "validated": false,
+      "score": 45,
+      "reasons": [
+        "vape evidence",
+        "RTA/rebuildable evidence"
+      ],
+      "signals": {
+        "roDomain": false,
+        "romania": false,
+        "vape": true,
         "rta": true,
         "commerce": false,
         "b2bOnly": false,
@@ -1048,18 +798,21 @@
       "fetchError": null
     },
     {
-      "host": "bailii.org",
-      "url": "https://www.bailii.org/cgi-bin/redirect.cgi?path=/ew/cases/EWHC/Fam/2004/1364.html",
+      "host": "dictionary.apa.org",
+      "url": "https://dictionary.apa.org/mood",
       "known": false,
       "validated": false,
-      "score": 0,
-      "reasons": [],
+      "score": 45,
+      "reasons": [
+        "RTA/rebuildable evidence",
+        "consumer commerce cues"
+      ],
       "signals": {
         "roDomain": false,
         "romania": false,
         "vape": false,
-        "rta": false,
-        "commerce": false,
+        "rta": true,
+        "commerce": true,
         "b2bOnly": false,
         "editorial": false,
         "marketplace": false
@@ -1068,54 +821,13 @@
         "bing-rss"
       ],
       "queries": [
-        "\"Asylum V3\" RTA Romania vape"
+        "\"Mood V2\" RTA Romania vape"
       ],
       "fetchError": null
     },
     {
-      "host": "fast.bailii.org",
-      "url": "https://www.fast.bailii.org/indices/all-cases-0534.html",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Asylum V3\" RTA Romania vape"
-      ],
-      "fetchError": "fetch failed"
-    },
-    {
-      "host": "error.bailii.org",
-      "url": "http://error.bailii.org/",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": false,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Asylum V3\" RTA Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "bruneis.bailii.org",
-      "url": "https://bruneis.bailii.org/ie/legis/num_reg/1965/0093.html",
+      "host": "uscis.gov",
+      "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
       "known": false,
       "validated": false,
       "score": 25,
@@ -1141,12 +853,14 @@
       "fetchError": null
     },
     {
-      "host": "abs.gov.au",
-      "url": "https://www.abs.gov.au/statistics/data-integration/integrated-data/business-longitudinal-analysis-data-environment-blade",
+      "host": "usa.gov",
+      "url": "https://www.usa.gov/asylum",
       "known": false,
       "validated": false,
-      "score": 0,
-      "reasons": [],
+      "score": -35,
+      "reasons": [
+        "editorial-only cue"
+      ],
       "signals": {
         "roDomain": false,
         "romania": false,
@@ -1154,45 +868,84 @@
         "rta": false,
         "commerce": false,
         "b2bOnly": false,
-        "editorial": false,
+        "editorial": true,
         "marketplace": false
       },
       "engines": [
         "bing-rss"
       ],
       "queries": [
-        "\"Blade RTA\" BKS Romania vape"
+        "\"Asylum V3\" RTA Romania vape"
       ],
       "fetchError": null
     },
     {
-      "host": "tablebuilder.abs.gov.au",
-      "url": "https://tablebuilder.abs.gov.au/webapi/jsf/login.xhtml",
+      "host": "blade.com",
+      "url": "https://www.blade.com/",
       "known": false,
       "validated": false,
       "score": 0,
       "reasons": [],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": false,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
+      "signals": null,
       "engines": [
         "bing-rss"
       ],
       "queries": [
         "\"Blade RTA\" BKS Romania vape"
       ],
-      "fetchError": null
+      "fetchError": "HTTP 403"
     },
     {
-      "host": "microdatadownload.abs.gov.au",
-      "url": "https://microdatadownload.abs.gov.au/MicrodataDownload/login.xhtml",
+      "host": "bladehq.com",
+      "url": "https://www.bladehq.com/",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"Blade RTA\" BKS Romania vape"
+      ],
+      "fetchError": "HTTP 403"
+    },
+    {
+      "host": "socialblade.com",
+      "url": "https://socialblade.com/",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"Blade RTA\" BKS Romania vape"
+      ],
+      "fetchError": "HTTP 403"
+    },
+    {
+      "host": "marvel.fandom.com",
+      "url": "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"Blade RTA\" BKS Romania vape"
+      ],
+      "fetchError": "HTTP 403"
+    },
+    {
+      "host": "beyblade.com",
+      "url": "https://beyblade.com/",
       "known": false,
       "validated": false,
       "score": 0,
@@ -1260,6 +1013,22 @@
       "fetchError": null
     },
     {
+      "host": "baike.baidu.com",
+      "url": "https://baike.baidu.com/item/Minister/19657977",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"Minister MTL RTA\" Romania vape"
+      ],
+      "fetchError": "HTTP 403"
+    },
+    {
       "host": "oxfordlearnersdictionaries.com",
       "url": "https://www.oxfordlearnersdictionaries.com/definition/english/minister_1",
       "known": false,
@@ -1287,8 +1056,8 @@
       "fetchError": null
     },
     {
-      "host": "ejje.weblio.jp",
-      "url": "https://ejje.weblio.jp/content/Minister",
+      "host": "primevideo.com",
+      "url": "https://www.primevideo.com/storefront/home/home",
       "known": false,
       "validated": false,
       "score": 25,
@@ -1309,13 +1078,13 @@
         "bing-rss"
       ],
       "queries": [
-        "\"Minister MTL RTA\" Romania vape"
+        "\"Prime Minister RTA\" Romania vape"
       ],
       "fetchError": null
     },
     {
-      "host": "primevideo.com",
-      "url": "https://www.primevideo.com/storefront/home/home",
+      "host": "amazon.com",
+      "url": "https://www.amazon.com/amazonprime",
       "known": false,
       "validated": false,
       "score": 45,
@@ -1367,33 +1136,6 @@
       "fetchError": null
     },
     {
-      "host": "amazon.co.uk",
-      "url": "https://www.amazon.co.uk/amazonprime",
-      "known": false,
-      "validated": false,
-      "score": 25,
-      "reasons": [
-        "RTA/rebuildable evidence"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Prime Minister RTA\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
       "host": "aboutamazon.com",
       "url": "https://www.aboutamazon.com/what-we-do/prime",
       "known": false,
@@ -1419,99 +1161,6 @@
         "\"Prime Minister RTA\" Romania vape"
       ],
       "fetchError": null
-    },
-    {
-      "host": "amazon.ie",
-      "url": "https://www.amazon.ie/prime",
-      "known": false,
-      "validated": false,
-      "score": 25,
-      "reasons": [
-        "RTA/rebuildable evidence"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Prime Minister RTA\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "apps.microsoft.com",
-      "url": "https://apps.microsoft.com/detail/9p6rc76msmmj?hl=ro-RO&gl=US",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": false,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Prime Minister RTA\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "imdb.com",
-      "url": "https://www.imdb.com/title/tt17491088/",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": false,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": false,
-        "marketplace": false
-      },
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Diplomat MTL RTA\" Romania vape"
-      ],
-      "fetchError": null
-    },
-    {
-      "host": "ew.com",
-      "url": "https://ew.com/the-diplomat-season-5-cast-story-and-more-12236424",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"Diplomat MTL RTA\" Romania vape"
-      ],
-      "fetchError": "HTTP 402"
     },
     {
       "host": "thediplomat.com",
@@ -1542,32 +1191,20 @@
       "fetchError": null
     },
     {
-      "host": "careerexplorer.com",
-      "url": "https://www.careerexplorer.com/careers/diplomat/",
+      "host": "ew.com",
+      "url": "https://ew.com/the-diplomat-season-5-cast-story-and-more-12236424",
       "known": false,
       "validated": false,
-      "score": -10,
-      "reasons": [
-        "RTA/rebuildable evidence",
-        "editorial-only cue"
-      ],
-      "signals": {
-        "roDomain": false,
-        "romania": false,
-        "vape": false,
-        "rta": true,
-        "commerce": false,
-        "b2bOnly": false,
-        "editorial": true,
-        "marketplace": false
-      },
+      "score": 0,
+      "reasons": [],
+      "signals": null,
       "engines": [
         "bing-rss"
       ],
       "queries": [
         "\"Diplomat MTL RTA\" Romania vape"
       ],
-      "fetchError": null
+      "fetchError": "HTTP 403"
     },
     {
       "host": "diplomacy.state.gov",
@@ -1586,6 +1223,34 @@
         "commerce": false,
         "b2bOnly": false,
         "editorial": false,
+        "marketplace": false
+      },
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"Diplomat MTL RTA\" Romania vape"
+      ],
+      "fetchError": null
+    },
+    {
+      "host": "careerexplorer.com",
+      "url": "https://www.careerexplorer.com/careers/diplomat/",
+      "known": false,
+      "validated": false,
+      "score": -10,
+      "reasons": [
+        "RTA/rebuildable evidence",
+        "editorial-only cue"
+      ],
+      "signals": {
+        "roDomain": false,
+        "romania": false,
+        "vape": false,
+        "rta": true,
+        "commerce": false,
+        "b2bOnly": false,
+        "editorial": true,
         "marketplace": false
       },
       "engines": [
@@ -1651,6 +1316,92 @@
       "fetchError": null
     },
     {
+      "host": "md2.com",
+      "url": "https://www.md2.com/locations/del-mar-ca",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"MD-01 RTA\" Romania vape"
+      ],
+      "fetchError": "HTTP 403"
+    },
+    {
+      "host": "bannerhealth.com",
+      "url": "https://www.bannerhealth.com/healthcareblog/teach-me/md-do-pa-np-ma-and-more-what-these-letters-mean",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"MD-01 RTA\" Romania vape"
+      ],
+      "fetchError": "HTTP 403"
+    },
+    {
+      "host": "mbc.ca.gov",
+      "url": "https://www.mbc.ca.gov/",
+      "known": false,
+      "validated": false,
+      "score": 25,
+      "reasons": [
+        "RTA/rebuildable evidence"
+      ],
+      "signals": {
+        "roDomain": false,
+        "romania": false,
+        "vape": false,
+        "rta": true,
+        "commerce": false,
+        "b2bOnly": false,
+        "editorial": false,
+        "marketplace": false
+      },
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"MD-01 RTA\" Romania vape"
+      ],
+      "fetchError": null
+    },
+    {
+      "host": "maryland.gov",
+      "url": "https://www.maryland.gov/",
+      "known": false,
+      "validated": false,
+      "score": 25,
+      "reasons": [
+        "RTA/rebuildable evidence"
+      ],
+      "signals": {
+        "roDomain": false,
+        "romania": false,
+        "vape": false,
+        "rta": true,
+        "commerce": false,
+        "b2bOnly": false,
+        "editorial": false,
+        "marketplace": false
+      },
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"MD-01 RTA\" Romania vape"
+      ],
+      "fetchError": null
+    },
+    {
       "host": "symptoms.webmd.com",
       "url": "https://symptoms.webmd.com/",
       "known": false,
@@ -1678,68 +1429,67 @@
       "fetchError": null
     },
     {
-      "host": "fileinfo.com",
-      "url": "https://fileinfo.com/extension/md",
+      "host": "englishfortheplanet.com",
+      "url": "https://englishfortheplanet.com/english-vocabulary/by/",
       "known": false,
       "validated": false,
-      "score": 45,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"BY-KA V11\" Romania vape"
+      ],
+      "fetchError": "fetch failed"
+    },
+    {
+      "host": "collinsdictionary.com",
+      "url": "https://www.collinsdictionary.com/dictionary/english/by",
+      "known": false,
+      "validated": false,
+      "score": 0,
+      "reasons": [],
+      "signals": null,
+      "engines": [
+        "bing-rss"
+      ],
+      "queries": [
+        "\"BY-KA V11\" Romania vape"
+      ],
+      "fetchError": "HTTP 403"
+    },
+    {
+      "host": "vocabulary.com",
+      "url": "https://www.vocabulary.com/dictionary/by",
+      "known": false,
+      "validated": false,
+      "score": -35,
       "reasons": [
-        "RTA/rebuildable evidence",
-        "consumer commerce cues"
+        "editorial-only cue"
       ],
       "signals": {
         "roDomain": false,
         "romania": false,
         "vape": false,
-        "rta": true,
-        "commerce": true,
+        "rta": false,
+        "commerce": false,
         "b2bOnly": false,
-        "editorial": false,
+        "editorial": true,
         "marketplace": false
       },
       "engines": [
         "bing-rss"
       ],
       "queries": [
-        "\"MD-01 RTA\" Romania vape"
+        "\"BY-KA V11\" Romania vape"
       ],
       "fetchError": null
     },
     {
-      "host": "bannerhealth.com",
-      "url": "https://www.bannerhealth.com/healthcareblog/teach-me/md-do-pa-np-ma-and-more-what-these-letters-mean",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"MD-01 RTA\" Romania vape"
-      ],
-      "fetchError": "HTTP 403"
-    },
-    {
-      "host": "lifewire.com",
-      "url": "https://www.lifewire.com/md-file-4143558",
-      "known": false,
-      "validated": false,
-      "score": 0,
-      "reasons": [],
-      "signals": null,
-      "engines": [
-        "bing-rss"
-      ],
-      "queries": [
-        "\"MD-01 RTA\" Romania vape"
-      ],
-      "fetchError": "HTTP 402"
-    },
-    {
-      "host": "englishfortheplanet.com",
-      "url": "https://englishfortheplanet.com/english-vocabulary/by/",
+      "host": "en.m.wiktionary.org",
+      "url": "https://en.wiktionary.org/wiki/by",
       "known": false,
       "validated": false,
       "score": 25,
@@ -1765,14 +1515,12 @@
       "fetchError": null
     },
     {
-      "host": "vocabulary.com",
-      "url": "https://www.vocabulary.com/dictionary/by",
+      "host": "dictionary.com",
+      "url": "https://www.dictionary.com/browse/by",
       "known": false,
       "validated": false,
-      "score": -35,
-      "reasons": [
-        "editorial-only cue"
-      ],
+      "score": 0,
+      "reasons": [],
       "signals": {
         "roDomain": false,
         "romania": false,
@@ -1780,7 +1528,7 @@
         "rta": false,
         "commerce": false,
         "b2bOnly": false,
-        "editorial": true,
+        "editorial": false,
         "marketplace": false
       },
       "engines": [
@@ -1897,7 +1645,7 @@
       "engine": "bing-rss",
       "query": "\"RBA\" \"RTA\" vape Romania",
       "ok": true,
-      "urls": 10,
+      "urls": 11,
       "error": null
     },
     {
@@ -1939,7 +1687,7 @@
       "engine": "bing-rss",
       "query": "\"Arcana Mods\" Romania vape",
       "ok": true,
-      "urls": 10,
+      "urls": 0,
       "error": null
     },
     {
@@ -1953,7 +1701,7 @@
       "engine": "bing-rss",
       "query": "\"Dicodes\" board Romania vape",
       "ok": true,
-      "urls": 10,
+      "urls": 0,
       "error": null
     },
     {
@@ -1967,7 +1715,7 @@
       "engine": "bing-rss",
       "query": "\"MTL RTA\" Romania magazin",
       "ok": true,
-      "urls": 0,
+      "urls": 10,
       "error": null
     },
     {
@@ -2238,16 +1986,8 @@
     }
   ],
   "currentAuditClean": true,
-  "consecutiveCleanAudits": 24,
+  "consecutiveCleanAudits": 25,
   "auditHistory": [
-    {
-      "at": "2026-12-09T16:26:13.897Z",
-      "clean": true,
-      "newRetailers": 0,
-      "unresolved": 0,
-      "domains": 92,
-      "enginesWorking": 2
-    },
     {
       "at": "2026-12-10T17:59:04.690Z",
       "clean": true,
@@ -2350,6 +2090,14 @@
       "newRetailers": 0,
       "unresolved": 0,
       "domains": 76,
+      "enginesWorking": 2
+    },
+    {
+      "at": "2026-12-23T09:51:01.056Z",
+      "clean": true,
+      "newRetailers": 0,
+      "unresolved": 0,
+      "domains": 67,
       "enginesWorking": 2
     }
   ],
