@@ -76,7 +76,7 @@ for(const i of samples){
     }
     assert.equal(same.size,3,"Do not repeat identical builds");
     const variants=lib.RTA_SENSORY_CORE.visiblePicks(atom.builds);
-    if(["gtone","gtr"].includes(atom.id)){
+    if(['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat'].includes(atom.id)){
      assert.deepEqual([...variants].map(x=>x.personalPreference.tier),[1,1,2,2,3,3]);
      assert.equal(new Set(variants.map(x=>x.config.wire+"/"+x.config.wraps)).size,6);
     }else assert.equal(variants.length,3);

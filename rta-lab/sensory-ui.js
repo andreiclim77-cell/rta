@@ -223,12 +223,12 @@ function personalSetupsMarkup(config){
  const rows=core.personalSetups(config.atom);
  if(!rows.length)return "";
  const cl=config.atom==="dvarwcl";
- const heading=core.taifun.ids.includes(config.atom)?"Prima alegere · K1 28 sau 29 GA cu 6 spire":cl?"Două configurații Dvarw CL care funcționează":"Configurația preferată pentru Dvarw FL";
+ const heading=core.preferredCoils.ids.includes(config.atom)?"Prima alegere · K1 28 sau 29 GA cu 6 spire":cl?"Două configurații Dvarw CL care funcționează":"Configurația preferată pentru Dvarw FL";
  return '<div class="sd-setups" role="group" aria-label="'+heading+'">'+
   '<div class="sd-setups-heading"><strong>'+heading+'</strong>'+
   '<small>Alege simultan insertul, materialul și spirele</small></div>'+
   '<div class="sd-setups-grid">'+rows.map(s=>{
-   const current=config.air===s.air&&config.wire===s.wire&&config.wraps===s.wraps&&(!s.tier||core.taifun.tier(config)===s.tier);
+   const current=config.air===s.air&&config.wire===s.wire&&config.wraps===s.wraps&&(!s.tier||core.preferredCoils.tier(config)===s.tier);
    return '<button type="button" data-sd-preset="'+esc(s.id)+'" class="sd-setup-choice'+
     (current?' is-current':'')+'" aria-pressed="'+(current?'true':'false')+'">'+
     '<span class="sd-setup-tag">'+esc(s.status)+'</span>'+
@@ -259,13 +259,13 @@ function topBuilds(config,liquid,objective){
  const arr=core.rankBuilds(config.atom,liquid,objective,{
    bell:config.bell,air:config.air,position:config.position,coilMm:config.coilMm
  });
- return arr.slice(0,core.taifun.ids.includes(config.atom)?6:3).map((x,i)=>{
+ return arr.slice(0,core.preferredCoils.ids.includes(config.atom)?6:3).map((x,i)=>{
   const b=x.config,wire=core.wires[b.wire];
   const sel=config.wire===b.wire&&config.wraps===b.wraps;
   const t=core.modeFor(b)==="tc"?"TC "+b.temp+"°C":"WATT "+b.power+" W";
   return '<button type="button" class="sd-build'+(sel?' selected':'')+'" data-sd-pick-wire="'+
    esc(b.wire)+'" data-sd-pick-wraps="'+b.wraps+'"><span class="sd-build-rank">'+
-   (core.taifun.tier(b)||i+1)+'</span><span class="sd-build-title"><strong>'+esc(wire.name)+
+   (core.preferredCoils.tier(b)||i+1)+'</span><span class="sd-build-title"><strong>'+esc(wire.name)+
    ' · '+esc(core.coilLabel(b))+'</strong><small>'+t+' · '+esc(x.personalPreference?x.personalPreference.label:x.certainty)+
    '</small></span><span class="sd-build-indicator">'+(sel?'SELECTAT':'ALEGE')+'</span></button>';
  }).join("");
@@ -460,7 +460,7 @@ function applyPersonalSetup(view,presetId){
  if(!preset || !core.permitted(atom,preset.wire,preset.wraps) ||
   !core.platforms[atom].air.some(x=>x.id===preset.air))return false;
  const next=setConfig(atom,{air:preset.air,wire:preset.wire,wraps:preset.wraps,
-  ...(preset.tier?{regime:preset.regime,spacing:"spaced",chipset:"",...core.wireSetup(atom,preset.wire,preset.wraps)}:{})},view);
+  ...(preset.tier?{regime:preset.regime,spacing:core.coilStylePreference(atom,preset.wire,preset.wraps).defaultSpacing,chipset:"",...(configFor(atom,view).wire!==preset.wire?core.wireSetup(atom,preset.wire,preset.wraps):{})}:{})},view);
  if(next.air!==preset.air || next.wire!==preset.wire || next.wraps!==preset.wraps)return false;
  renderAll();
  const fitUi=window.RTA_BELL_LIQUID_UI;
@@ -523,7 +523,7 @@ function handleChange(view,target){
  if(field==="wire"){
   const possible=core.variants(atom).filter(v=>v.wire===target.value);
   if(!possible.length)return;
-  changed.wraps=target.value==="nife30"||core.taifun.applies(atom,target.value)?possible[0].wraps:
+  changed.wraps=target.value==="nife30"||core.preferredCoils.applies(atom,target.value)?possible[0].wraps:
    possible.some(v=>v.wraps===before.wraps)?before.wraps:possible[0].wraps;
  }
  if(field==="wraps"&&!core.permitted(atom,before.wire,changed.wraps))return;
@@ -584,7 +584,7 @@ function init(){
     if(button.dataset.sdPickWire){
      const atom=states[b].atom;
      const wire=button.dataset.sdPickWire,wraps=Number(button.dataset.sdPickWraps);
-     setConfig(atom,{wire,wraps,...(core.taifun.ids.includes(atom)?{regime:core.wires[wire].type==="tc"?"tc":"watt",spacing:"spaced",chipset:"",...core.wireSetup(atom,wire,wraps)}:{})},b);
+     setConfig(atom,{wire,wraps,...(core.preferredCoils.ids.includes(atom)?{regime:core.wires[wire].type==="tc"?"tc":"watt",spacing:core.coilStylePreference(atom,wire,wraps).defaultSpacing,chipset:"",...core.wireSetup(atom,wire,wraps)}:{})},b);
      renderAll();return;
     }
     if(button.dataset.sdLiquid!=null)applyLiquid(Number(button.dataset.sdLiquid),states[b].atom);

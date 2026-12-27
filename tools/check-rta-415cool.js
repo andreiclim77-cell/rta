@@ -55,7 +55,7 @@ assert.ok(/K1 28 GA/.test(html)&&/6 spire/.test(html));
 console.log("415 COOL PASS: final V10 overlays keep NiFe30/7 = NiFe52/6 first, K1 28/6 next, and all unrelated families intact.");
 
 // Exercise the effective rule after all V10 overlays, including the final explorer.
-for(const id of ["gtone","gtr"]){
+for(const id of ['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat']){
  input.value=id;
  vm.runInContext("renderAtomExplorer()",env);
  const view=target.innerHTML.split('class="explorer-builds explorer-builds-five">')[1]||"";

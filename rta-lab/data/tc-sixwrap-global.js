@@ -35,9 +35,9 @@
     buildOutput=function(atom,wire,liquid){
       const out=original(atom,wire,liquid);
       if(wire?.id==="nife30"&&out){
-        if(atom?.id==="muted"){
-          out.wraps="7";out.status="Muted+ · NiFe30/7 SPACED · preset TC curent";out.noteClass="context";
-          out.note="NiFe30 Dicodes/7 SPACED este alegerea curentă; NiFe30/6 SPACED a fost testat istoric pe Arcana DNA60C la 210°C. NiFe52 Zivipf/6 SPACED co-prioritar, nu A/B pe fiecare exemplar.";
+        if(window.RTA_PREFERRED_COILS.ids.includes(atom?.id)){
+          out.wraps="7";out.status=atom.short+" · a doua alegere · NiFe30/7 SPACED";out.noteClass="context";
+          out.note="Dicodes NiFe30/7 SPACED și Zivipf NiFe52/6 SPACED la egalitate, după cele două K1 cu 6 spire. "+out.note;
           return out;
         }
         out.wraps="7";

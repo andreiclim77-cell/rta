@@ -15,11 +15,11 @@ assert.equal(c.nife30Watt.power,12);
 assert.equal(c.nife30Watt.wrapsObserved,7);
 assert.deepEqual(Object.keys(c.nife30Watt.chipsets),['dicodes','yihi','arc1','dna']);
 assert.equal(all.find(w=>w.id==='nife30').wattNiFe30.powerW,12);
-const gt=c.config('gtr',{wire:'nife30'}),klp=c.defaultConfig('klp'),other=c.defaultConfig('415');
+const gt=c.config('gtr',{wire:'nife30'}),klp=c.config('klp',{wire:'nife30'}),other=c.defaultConfig('415');
 assert.equal(gt.regime,'tc');assert.equal(gt.power,16);assert.equal(gt.temp,230);
 assert.equal(klp.regime,'tc');assert.equal(klp.wraps,7);assert.equal(klp.power,13);assert.equal(klp.temp,230);
 assert.equal(other.regime,'tc');
-assert.equal(c.defaultConfig('klp').wire,'nife30');
+assert.equal(c.defaultConfig('klp').wire,'k128');
 const sample={class:'NET complex',name:'Sample',tags:['latakia']};
 const tc=c.config('gtr',{...gt,regime:'tc',chipset:''});
 for(const id of Object.keys(c.nife30Watt.chipsets)){

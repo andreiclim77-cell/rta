@@ -188,7 +188,7 @@ function sameStored(a,b){const keys=[...new Set([...Object.keys(a||{}),...Object
 function physicalUnits(id){
  if(id==='muted')return '<div class="physical-units"><h3>'+inventory[id]+' exemplare Muted+</h3><p>Repartizarea actuală a inserțiilor este necunoscută. Istoric, la 04.11, trei foloseau 0,8 mm jos și 2×0,8 mm lateral pentru tutun și NET simplu, iar unul folosea 1,2 mm jos și 2×0,6 mm lateral pentru complexe. Testul A/B a comparat airflow-ul și nu dovedește un câștig măsurat pe complexe.</p></div>';
  if(id==='kprime')return '<div class="physical-units"><h3>'+inventory[id]+' Kayfun Prime · minimum '+collection.prime.seMinimum+' SE</h3><p>Două SE adăugate în decembrie. Ediția celorlalte două Prime rămâne neprecizată. Referințele tehnice sunt comune familiei.</p></div>';
- const dvarw=taifun.ids.includes(id)?'<p><b>Prima alegere personală</b> · '+esc(taifun.title)+'</p>':collection.dvarw.atoms.includes(id)?'<p><b>Preferință personală</b> · '+esc(core.personalSetups(id)[0].title)+'</p>':'';
+ const dvarw=preferredCoils.ids.includes(id)?'<p><b>Preferință personală</b> · K1 28 GA · 6 spire sau 29 GA · 6 spire'+esc("")+'</p>':collection.dvarw.atoms.includes(id)?'<p><b>Preferință personală</b> · '+esc(core.personalSetups(id)[0].title)+'</p>':'';
  if(id!=='dvarwcl')return '<div class="physical-units"><h3>'+inventory[id]+' '+(inventory[id]===1?'exemplar fizic':'exemplare fizice')+'</h3>'+dvarw+'<p>Inventar confirmat. Configurațiile individuale nu sunt presupuse identice sau montate.</p></div>';
  const snapshot=clSnapshot();
  return '<div class="physical-units"><h3>Cele '+inventory[id]+' exemplare Dvarw CL</h3>'+dvarw+(!snapshot.available?'<p role="status">'+esc(snapshot.error||'Stocare indisponibilă')+'</p>':snapshot.units.map((u,i)=>'<div class="unit-row"><b>CL '+(i+1)+'</b><span>'+esc(u.saved?'Înregistrat'+(u.draft&&!sameStored(u.draft,u.saved)?' · modificări nesalvate':''):u.draft?'Proiect nesalvat':'Neînregistrat')+'</span><small>'+esc(storedBuild(u.saved||u.draft))+'</small></div>').join(''))+'<p>Fișele sunt citite din același browser, fără rescriere. Montajele declarate sunt păstrate separat pentru fiecare exemplar; explorarea de aici nu le rescrie.</p></div>';
@@ -212,7 +212,7 @@ function wireConfig(id,wire){
  if(!base||!core.wires[wire])return null;
  const variants=core.variants(id).filter(v=>v.wire===wire);
  const v=(wire==='nife30'?variants.find(v=>v.wraps===7):
-   (taifun.applies(id,wire)||(id==='415'&&wire==='k128'))?variants.find(v=>v.wraps===6):
+   (preferredCoils.applies(id,wire)||(id==='415'&&wire==='k128'))?variants.find(v=>v.wraps===6):
    variants.find(v=>v.wraps===base.wraps))||variants[0];
  if(!v)return null;
  // A material change chooses that material's own regime. WATT must not leak
@@ -232,19 +232,12 @@ function liquidButtons(cfg){return window.RTA_ATLAS_SEARCH.top(cfg,state.objecti
 /* The platform's own confirmed personal choices come first; remaining materials
  * are computed from the existing engine for the current atomizer/goal/context.
  * Distinct wires mean distinct physical materials, including both NiFe alloys. */
-const taifun=window.RTA_TAIFUN_K1;
-const taifunLeads=taifun.groups.slice(0,2).flatMap(g=>g.options.map(o=>[o.wire,o.wraps]));
+const preferredCoils=window.RTA_PREFERRED_COILS;
+const taifunLeads=preferredCoils.groups.slice(0,2).flatMap(g=>g.options.map(o=>[o.wire,o.wraps]));
 const PERSONAL_LEADS=Object.freeze({
  "415":[["nife30",7],["nife52",6],["k128",6]],
- gtr:taifunLeads,
- klp:[["nife30",7],["nife52",6],["k129",6]],
+ ...Object.fromEntries(preferredCoils.ids.map(id=>[id,taifunLeads])),
  kprime:[["nife30",7],["nife52",6],["k129",5]],
- kx:[["nife30",7],["nife52",6],["k129",6]],
- gtone:taifunLeads,muted:[["nife30",7],["nife52",6],["k128",6]],
- ...Object.fromEntries(collection.dvarw.atoms.map(id=>{
-  const first=core.personalSetups(id)[0];
-  return [id,[[first.wire,first.wraps,first.air]]];
- })),
  asylum:[["k128",6,undefined,"flat"]],kv3:[["k128",6],["k129",6]]
 });
 const PLATFORM_TECHNICAL_LEADS=Object.freeze({
@@ -270,18 +263,18 @@ function collectLeads(id,limit){
  }
  return out;
 }
-function buildLeads(id=state.atom){return collectLeads(id,taifun.ids.includes(id)?4:3);}
+function buildLeads(id=state.atom){return collectLeads(id,preferredCoils.ids.includes(id)?4:3);}
 // Three personal positions, both members accessible from each position.
 // Other platforms keep their existing non-K1 entries after the geometry pair.
 const LEGACY_K1_WIRES=Object.freeze(['k128','k129','k1clap']);
 function remainingBuildLeads(id=state.atom){
- if(!taifun.ids.includes(id))return buildLeads(id).filter(({config})=>!LEGACY_K1_WIRES.includes(config.wire));
+ if(!preferredCoils.ids.includes(id))return buildLeads(id).filter(({config})=>!LEGACY_K1_WIRES.includes(config.wire));
  const base=id===state.atom?state.config:core.defaultConfig(id);
- return taifun.groups.slice(1).map(group=>{
+ return preferredCoils.groups.slice(1).map(group=>{
   const options=group.options.map(({wire,wraps,tcr,title})=>{
-   const config=core.config(id,{...base,wire,wraps,coilMm:2.5,air:taifun.presets[id].air,
-    regime:tcr?"tc":"watt",chipset:"",spacing:"spaced",...core.wireSetup(id,wire,wraps)});
-   if(taifun.tier(config)!==group.tier)throw new Error("Invalid Taifun preset "+id+" "+wire);
+   const config=core.config(id,{...base,wire,wraps,coilMm:2.5,air:preferredCoils.presets[id].air,
+    regime:tcr?"tc":"watt",chipset:"",spacing:preferredCoils.presetSpacing(id,wire,wraps),...core.wireSetup(id,wire,wraps)});
+   if(preferredCoils.tier(config)!==group.tier)throw new Error("Invalid personal preset "+id+" "+wire);
    return {config,title,source:"personal"};
   });
   return {config:options[0].config,source:"personal",group,options};
@@ -325,7 +318,7 @@ function geometryOverview(){
  const rows=window.RTA_K1_GEOMETRY?.rows||[];
  if(!rows.length)return '<p class="module-note">Registrul K1 nu este încărcat; buildurile anterioare rămân disponibile.</p>';
  const td=(value,pos)=>'<td data-label="'+pos+'">'+value+'</td>';
- return '<div class="k1-table-legend"><span>01 · K1 28 GA + K1 29 GA</span><span>GT One și GTR · 02 NiFe în TC · 03 K1 cu 5 spire</span><span>Numărul de poziții diferă după atomizor · Ø2,5 mm la 01</span></div>'+
+ return '<div class="k1-table-legend"><span>01 · K1 28 GA + K1 29 GA</span><span>Cele 11 platforme cu preferințe actualizate · 02 NiFe în TC · 03 K1 cu 5 spire</span><span>Numărul de poziții diferă după atomizor · Ø2,5 mm la 01</span></div>'+
  '<div class="k1-table-wrap" tabindex="0" role="region" aria-label="Configurații adaptate fiecărui atomizor: poziția 01 cu ambele K1 și alternativele platformei">'+
  '<table class="k1-reference-table"><thead><tr><th scope="col">Platforma</th><th scope="col">01 · K1 28 + 29 GA</th><th scope="col">Următoarele alegeri</th></tr></thead><tbody>'+rows.map(row=>{
   const record=byKey(row.id);
@@ -335,12 +328,12 @@ function geometryOverview(){
   const details='<small>×'+(record?.units||inventory[row.id])+' · '+esc(record?row.status:'Airflow: '+(core.platforms[row.id].air.find(a=>a.id===pair[0]?.config.air)?.label||'neprecizat'))+'</small>';
   const firstText=row.variants.length?'<div class="k1-table-pair">'+row.variants.map(v=>'<strong>K1 '+v.gauge+' GA / '+v.wraps+' sp. · '+v.spacing.toUpperCase()+' · Ø2,5'+esc(bellNote(v))+'</strong><small>'+esc((v.label?v.label+' · ':'')+v.styleEvidence)+'</small>').join('')+'</div><small>'+esc(record?'Comparație personală GAIA':row.personalFirst?'Prima alegere personală · două grosimi la egalitate':'Două configurații tehnice separate, fără A/B personal dedus')+'</small>':'Configurație necomunicată. Fișă distinctă de V11.';
   const remaining=old.map((lead,i)=>'<div class="k1-remaining-item"><span class="k1-position-num">'+String(i+2).padStart(2,'0')+'</span><div>'+
-   (lead.options?lead.options.map(o=>'<strong>'+esc(o.title)+'</strong>').join('')+'<small>'+esc(lead.group.label)+' · '+(lead.group.tier===2?'TC':'WATT')+' · SPACED</small>':
+   (lead.options?lead.options.map(o=>'<strong>'+esc(o.title)+' · '+esc(o.config.spacing.toUpperCase())+'</strong>').join('')+'<small>'+esc(lead.group.label)+' · '+(lead.group.tier===2?'TC':'WATT')+'</small>':
     '<strong>'+esc(shortBuild(lead.config))+'</strong><small>'+(lead.source==='personal'?'Preferință personală':'Propunere anterioară')+'</small>')+'</div></div>').join('');
   const after=remaining?'<div class="k1-table-remaining">'+remaining+'</div>':'<span class="k1-empty">Fără alte configurații non-K1 înregistrate</span>';
   return '<tr class="'+(row.unmodeled?'k1-unmodeled':'')+'"><th scope="row">'+name+details+'</th>'+td(firstText,'01 · K1 dublu')+td(after,'02+ · Alternative')+'</tr>';
  }).join('')+'</tbody></table></div>'+
- '<details class="k1-triangulation"><summary>Cum interpretăm triangularea tehnică, personală și senzorială?</summary><p><b>1. Geometrie:</b> #01 cuprinde două variante independente, K1 28 GA și K1 29 GA, cu spire adecvate camerei și jeturilor la Ø2,5 mm. <b>2. Practică:</b> pe GT One și GTR, 02 cuprinde ambele variante NiFe în TC, iar 03 ambele grosimi K1 cu 5 spire. Pe celelalte platforme urmează variantele fără K1, în ordinea păstrată. Istoricul complet rămâne separat în Wire Lab. <b>3. Context:</b> graficul compară numai configurațiile afișate, în același lichid și obiectiv; scorurile sunt modelate, nu procente măsurate de gust. În caz de conflict, experiența practică explicită rămâne distinctă de ipoteză, până la un A/B controlat.</p><p>GAIA are două probe personale în poziția 01. Pentru BY-ka V7+ așteptăm prima probă. Ambele apar în inventar, fără simulare sau scor dedus.</p></details>';
+ '<details class="k1-triangulation"><summary>Cum interpretăm triangularea tehnică, personală și senzorială?</summary><p><b>1. Geometrie:</b> #01 cuprinde două variante independente, K1 28 GA și K1 29 GA, cu spire adecvate camerei și jeturilor la Ø2,5 mm. <b>2. Practică:</b> pe cele 11 platforme cu preferințe actualizate, 02 cuprinde ambele variante NiFe în TC, iar 03 ambele grosimi K1 cu 5 spire. Pe celelalte platforme urmează variantele fără K1, în ordinea păstrată. Istoricul complet rămâne separat în Wire Lab. <b>3. Context:</b> graficul compară numai configurațiile afișate, în același lichid și obiectiv; scorurile sunt modelate, nu procente măsurate de gust. În caz de conflict, experiența practică explicită rămâne distinctă de ipoteză, până la un A/B controlat.</p><p>GAIA are două probe personale în poziția 01. Pentru BY-ka V7+ așteptăm prima probă. Ambele apar în inventar, fără simulare sau scor dedus.</p></details>';
 }
 function buildFacts(config){
  const w=core.wires[config.wire],a=core.platforms[config.atom].air.find(x=>x.id===config.air);
@@ -369,15 +362,15 @@ function geometryPairCard(pair,profile){
   '<p class="module-note">Aceeași poziție 01, două configurații complete pe Ø2,5 mm; '+esc(pair[0].hint.why)+' Nu afirmăm că una câștigă fără A/B izolat.</p>'+
   '<div class="k1-dual-variants">'+variants+'</div></article>';
 }
-function taifunPairCard({group,options},profile){
+function preferredPairCard({group,options},profile){
  const tc=group.tier===2;
  return '<article class="material-path k1-dual-card" data-tier="'+group.tier+'" data-build-wire="'+options.map(o=>o.config.wire).join('+')+'">'+
   '<span class="eyebrow">0'+group.tier+' · '+esc(group.label.toUpperCase())+' · '+(tc?'TC':'WATT')+'</span><h3>'+esc(group.title)+'</h3>'+
-  '<p class="module-note">'+(tc?'Fiecare aliaj are propriul TCR și propriul număr de spire.':'Ambele grosimi au 5 spire. SPACED este presetul de simulare.')+'</p>'+
+  '<p class="module-note">'+(tc?'Fiecare aliaj are propriul TCR și propriul număr de spire.':'Ambele grosimi au 5 spire. Tipul spirelor este indicat pe fiecare variantă.')+'</p>'+
   '<div class="k1-dual-variants">'+options.map(({config,title},i)=>{
    const result=hasLiquid()?core.analyze(config,profile,state.objective):null;
    return '<section class="k1-dual-variant" data-build-wire="'+esc(config.wire)+'" data-build-wraps="'+config.wraps+'" data-build-air="'+esc(config.air)+'">'+
-    '<span class="eyebrow">0'+group.tier+(i?'B':'A')+' · SPACED</span><h4>'+esc(title)+'</h4>'+
+    '<span class="eyebrow">0'+group.tier+(i?'B':'A')+' · '+esc(config.spacing.toUpperCase())+'</span><h4>'+esc(title)+'</h4>'+
     '<div class="material-schematic">'+api.renderCoil(config)+'</div>'+buildFacts(config)+
     (result?'<p>'+esc(api.vapeDescription(result,profile))+'</p><p class="module-note"><b>Accent</b> · '+esc(result.advantages.slice(0,2).join(' · '))+' · <b>Compromis</b> · '+esc(result.tradeoffs[0]||'Verifică practic')+'</p>':'')+
     '<button type="button" class="module-link" data-atlas-build="'+esc(encodeURIComponent(JSON.stringify(config)))+'">Deschide '+esc(title)+' în Wire Lab ↗</button>'+
@@ -390,10 +383,10 @@ function materialPaths(){
  const isCurrent=compared.some(({config})=>["wire","wraps","spacing","air","bell","coilMm","position","power","temp","regime","chipset"].every(k=>config[k]===chosen[k]));
  return '<section class="module-section material-paths" id="atlasBuilds">'+
  '<span class="eyebrow">GEOMETRIE + PREFERINȚE / CONSTRUCȚII COMPLETE</span><h2>'+(pair[0]?.hint.personalFirst?'Trei alegeri personale. Două variante la fiecare.':pair.length===2?leads.length+' poziții: 01 cu K1 28 și 29 GA, apoi '+(leads.length-1)+' fără K1.':'Buildurile istorice ale platformei.')+'</h2>'+
- '<p class="module-note">'+(pair[0]?.hint.personalFirst?taifun.note:pair.length===2?'01 = DOUĂ ipoteze K1 (28 GA + 29 GA) după cameră și airflow, ambele Ø2,5 mm. După 01 rămân numai configurațiile istorice fără K1 (inclusiv fără K1 Clapton), păstrate în ordinea lor și renumerotate consecutiv.':'Această platformă istorică nu are o ipoteză K1 nouă.')+' Preferințele personale și propunerile anterioare sunt etichetate distinct; istoricul tehnic complet rămâne disponibil în Wire Lab. Puterile W/TC rămân preseturi orientative în lipsa măsurătorilor.</p>'+
+ '<p class="module-note">'+(pair[0]?.hint.personalFirst?preferredCoils.note:pair.length===2?'01 = DOUĂ ipoteze K1 (28 GA + 29 GA) după cameră și airflow, ambele Ø2,5 mm. După 01 rămân numai configurațiile istorice fără K1 (inclusiv fără K1 Clapton), păstrate în ordinea lor și renumerotate consecutiv.':'Această platformă istorică nu are o ipoteză K1 nouă.')+' Preferințele personale și propunerile anterioare sunt etichetate distinct; istoricul tehnic complet rămâne disponibil în Wire Lab. Puterile W/TC rămân preseturi orientative în lipsa măsurătorilor.</p>'+
  '<div class="material-path-grid">'+leads.map(({config,source},i)=>{
   if(source==='geometry'&&pair.length===2)return geometryPairCard(pair,profile);
-  if(leads[i].options)return taifunPairCard(leads[i],profile);
+  if(leads[i].options)return preferredPairCard(leads[i],profile);
   const r=core.analyze(config,profile,state.objective),w=core.wires[config.wire];
   return '<article class="material-path" data-build-wire="'+esc(config.wire)+'" data-build-wraps="'+config.wraps+'" data-build-air="'+esc(config.air)+'">'+
   '<span class="eyebrow">0'+(i+1)+' · '+(source==='geometry'?'NOU · IPOTEZĂ GEOMETRICĂ':source==="personal"&&state.atom==='asylum'?"PREFERINȚĂ PERSONALĂ DE COIL/CLOPOT · PIN NECONFIRMAT":source==="personal"?"PREFERINȚĂ PERSONALĂ":"PROPUNERE TEHNICĂ ANTERIOARĂ")+' · '+esc(w.mode)+'</span>'+
@@ -405,19 +398,19 @@ function materialPaths(){
   '<details class="wire-liquid-links"><summary>5 lichide potrivite cu acest build</summary><div class="journey-liquid-list">'+liquidButtons(config)+'</div><p class="module-note">Potriviri calculate dintre cele '+catalog.length+' de lichide; nu teste personale.</p></details></article>';
  }).join("")+'</div>'+
  (!isCurrent?'<div class="material-current"><strong>Configurația ta selectată, în afara celor '+compared.length+' variante</strong>'+buildFacts(chosen)+'<button type="button" class="module-link" data-atlas-build="'+esc(encodeURIComponent(JSON.stringify(chosen)))+'">Deschide configurația selectată ↗</button></div>':'')+
- (hasLiquid()?api.comparisonGraphic(compared.map(({config},i)=>({label:(pair[0]?.hint.personalFirst?'0'+taifun.tier(config)+(i%2?'B':'A'):pair.length===2&&i<2?'01'+(i===0?'A':'B'):'0'+(i+1-(pair.length===2?1:0)))+' · '+core.wires[config.wire].name+" / "+coilText(config),result:core.analyze(config,profile,state.objective)})),"Triangulare contextuală · același lichid, "+compared.length+" configurații în "+leads.length+" poziții"):"")+
+ (hasLiquid()?api.comparisonGraphic(compared.map(({config},i)=>({label:(pair[0]?.hint.personalFirst?'0'+preferredCoils.tier(config)+(i%2?'B':'A'):pair.length===2&&i<2?'01'+(i===0?'A':'B'):'0'+(i+1-(pair.length===2?1:0)))+' · '+core.wires[config.wire].name+" / "+coilText(config),result:core.analyze(config,profile,state.objective)})),"Triangulare contextuală · același lichid, "+compared.length+" configurații în "+leads.length+" poziții"):"")+
  '<p class="module-note">Alte materiale, spire, inserturi și alternative validate sunt disponibile în Wire Lab, fără rescrierea fișelor unităților fizice.</p></section>';
 }
 
 /* Canonical personal wire references are descriptive preferences, NOT a claim
  * that the same coil is installed in all physical atomizer units. */
-const taifunReferences=wire=>taifun.groups.flatMap(g=>g.options.filter(o=>o.wire===wire)
- .flatMap(o=>taifun.ids.map(id=>[id,o.wraps,taifun.presets[id].name+" · "+o.title+" · "+g.label.toLowerCase()])));
+const taifunReferences=wire=>preferredCoils.groups.flatMap(g=>g.options.filter(o=>o.wire===wire)
+ .flatMap(o=>preferredCoils.ids.map(id=>[id,o.wraps,preferredCoils.presets[id].name+" · "+o.title+" · "+g.label.toLowerCase()])));
 const WIRE_REFERENCE=Object.freeze({
- nife30:[...taifunReferences("nife30"),["muted",7,"Muted+ · 7 SPACED · preset actual; 6 SPACED Arcana DNA60C istoric"],["415",7,"415 Cool · prima alegere"],["klp",7,"KLP · coerență TC"],["kx",7,"Kayfun X"],["kprime",7,"Kayfun Prime"]],
- nife52:[["muted",6,"Muted+ · 6 spaced · TC prioritar"],...taifunReferences("nife52"),["415",6,"415 Cool · prima alegere"],["klp",6,"KLP"],["kprime",6,"Kayfun Prime"],["kx",6,"Kayfun X"]],
- k128:[...taifunReferences("k128"),["415",6,"415 Cool · a doua alegere"],["dvarwcl",6,"Dvarw CL · preferat · 3×0,6"],["dvarwfl",6,"Dvarw FL · preferat · 3×0,6"],["muted",6,"Muted+ · K1 28/6 CONTACT după NiFe"],["kv3",6,"Kayfun Mini V3"],["klp",5,"KLP · 28/5"]],
- k129:[...taifunReferences("k129"),["klp",6,"KLP · 29/6 SPACED preferat contextual; CONTACT alternativ"],["kx",6,"KX · 29/6 CONTACT sau SPACED · neales"],["kprime",5,"K Prime · 29/5 CONTACT sau SPACED · neales"],["kprime",6,"K Prime · 29/6 CONTACT sau SPACED · neales"],["kv3",6,"Kayfun Mini V3 · istoric"]],
+ nife30:[...taifunReferences("nife30"),["415",7,"415 Cool · prima alegere"],["kprime",7,"Kayfun Prime"],["muted",6,"Muted+ · Arcana DNA60C · istoric"],["klp",6,"KLP · DNA 220°C · istoric"]],
+ nife52:[...taifunReferences("nife52"),["415",6,"415 Cool · prima alegere"],["kprime",6,"Kayfun Prime"]],
+ k128:[...taifunReferences("k128"),["415",6,"415 Cool · a doua alegere"],["kv3",6,"Kayfun Mini V3"]],
+ k129:[...taifunReferences("k129"),["kprime",5,"K Prime · 29/5 CONTACT sau SPACED · neales"],["kprime",6,"K Prime · 29/6 CONTACT sau SPACED · neales"],["kv3",6,"Kayfun Mini V3 · istoric"]],
  k1clap:[["415",5,"415 Cool · Clapton specialist"]],
  ssclap:[["dvarwfl",5,"Dvarw FL · specialist tehnic"]]
 });
@@ -428,7 +421,7 @@ function wireSavedBuilds(wire){
   const config=core.config(id,{wire,wraps,...settings,regime:core.wires[wire].type==="tc"?"tc":"watt",
    ...(wire==="ssclap"&&id==="dvarwfl"?{air:"single12"}:{})});
   const sold=id==="415"||id==="kv3";
-  return {config,label:label+(sold?" · ISTORIC, VÂNDUT":""),origin:sold?"historical":wire==="ssclap"?"model":"reference"};
+  return {config,label:label+(sold?" · ISTORIC, VÂNDUT":""),origin:sold||(wire==="nife30"&&wraps===6)?"historical":wire==="ssclap"?"model":"reference"};
  }).filter(Boolean);
  const snap=clSnapshot();
  if(snap.available)snap.units.forEach((unit,i)=>{
@@ -470,7 +463,7 @@ function wirePalette(){
   '<span class="eyebrow">RTA LAB / ULTIMELE PREFERINȚE</span>'+
   '<h2>Toate sârmele, coilurile și buildurile tale.</h2>'+
   '<p>Toate cele șase materiale sunt vizibile înainte de alegere. Preseturile TC sunt NiFe30 Dicodes 7 SPACED și NiFe52 Zivipf 6 SPACED. Muted+ 6 SPACED cu NiFe30 rămâne în istoricul testelor. Schemele nu sunt fotografii ale montajelor reale.</p>'+
-  '<p class="module-note"><b>ULTIMELE PREFERINȚE</b> · <strong>'+esc(currentPreference())+' · TOP personal.</strong> <b>GT One și GTR · prima alegere</b> K1 28 sau 29 GA, 6 spire la ambele. SPACED și Ø2,5 mm sunt preseturi. A doua alegere include Dicodes NiFe30 TCR 320 cu 7 spire și Zivipf NiFe52 TCR 310 cu 6. A treia alegere include K1 28 și 29 GA cu 5 spire. KLP K1 29/6 <b>SPACED preferat contextual</b>, <b>CONTACT alternativ</b>; KX K1 29/6 <b>CONTACT SAU SPACED · neales</b>; Kayfun Prime/Prime SE K1 29/5–6 <b>CONTACT SAU SPACED · neales</b>; Muted+ NiFe30/7 sau NiFe52/6 <b>SPACED</b>, alternativ K1 28/6 <b>CONTACT</b>. Pe KLP/KX/Prime, TC NiFe are prioritate față de K1. GTR păstrează ambele variante NiFe pentru TC. „Ambele” nu înseamnă că s-a confirmat montarea unei variante pe fiecare exemplar.</p>'+
+  '<p class="module-note"><b>ULTIMELE PREFERINȚE</b> · <strong>'+esc(currentPreference())+' · TOP personal.</strong> <b>Cele 11 platforme cu preferințe actualizate · prima alegere</b> K1 28 sau 29 GA, 6 spire la ambele. Ø2,5 mm și tipul de spire din fișă sunt preseturi. A doua alegere include Dicodes NiFe30 TCR 320 cu 7 spire și Zivipf NiFe52 TCR 310 cu 6. A treia alegere include K1 28 și 29 GA cu 5 spire. KLP K1 29/6 <b>SPACED preferat contextual</b>, <b>CONTACT alternativ</b>; KX K1 29/6 <b>CONTACT SAU SPACED · neales</b>; Kayfun Prime/Prime SE K1 29/5–6 <b>CONTACT SAU SPACED · neales</b>; Muted+ NiFe30/7 sau NiFe52/6 <b>SPACED</b>, alternativ K1 28/6 <b>CONTACT</b>. Pe KLP/KX/Prime, TC NiFe are prioritate față de K1. GTR păstrează ambele variante NiFe pentru TC. „Ambele” nu înseamnă că s-a confirmat montarea unei variante pe fiecare exemplar.</p>'+
   '</div><div class="wire-family-grid wire-library-grid">'+cards+'</div>'+mutedABNote+klpABNote+
   '<p class="module-note">„Preferat în Lab” nu înseamnă „montat pe fiecare exemplar”. Fișele CL salvate în acest browser apar separat, fără a fi sincronizate automat cu alte dispozitive.</p></section>';
  // Before any choice show ALL six real build cards. After picking a material,

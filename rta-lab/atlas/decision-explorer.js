@@ -136,7 +136,7 @@ function atlasWizard(){
   const n=favoriteWrap(id,w),r=analyzed(id,w,n,profile);return r?{label:core.wires[w].name+' / '+core.coilLabel(r.config),wire:w,result:r}:null;
  }).filter(Boolean);
  const wraps=A.wire?available(A.wire,id):[];
- if(A.wire&&core.taifun.ids.includes(id)){
+ if(A.wire&&core.preferredCoils.ids.includes(id)){
   const preferred=favoriteWrap(id,A.wire);
   wraps.sort((a,b)=>Number(b===preferred)-Number(a===preferred));
  }
@@ -156,7 +156,7 @@ function atlasWizard(){
   'Obiectivele configurației alese','Platformă + sârmă + spire; grafice orientative 1–10.')+
  catsGrid(configs,'atlas',A.family)+'</div>':'')+
  (A.family?'<div class="exp-stage"><h3>4. Alege lichidul din categoria selectată</h3>'+
- liquidSelect(A.family,'expAtlasLiquid',A.liquidIndex)+(A.liquidIndex!=null?'<p class="exp-success">Lichid ales. '+(core.taifun.ids.includes(id)?'01 · K1 cu 6 spire. 02 · Dicodes NiFe30 cu 7 spire sau Zivipf NiFe52 cu 6. 03 · K1 cu 5 spire. Ambele grosimi K1 sunt la egalitate.':'Poziția 01 reunește K1 28 GA și 29 GA. Urmează alternativele specifice atomizorului.')+'</p>':'')+'</div>':'')+
+ liquidSelect(A.family,'expAtlasLiquid',A.liquidIndex)+(A.liquidIndex!=null?'<p class="exp-success">Lichid ales. '+(core.preferredCoils.ids.includes(id)?'01 · K1 cu 6 spire. 02 · Dicodes NiFe30 cu 7 spire sau Zivipf NiFe52 cu 6. 03 · K1 cu 5 spire. Ambele grosimi K1 sunt la egalitate.':'Poziția 01 reunește K1 28 GA și 29 GA. Urmează alternativele specifice atomizorului.')+'</p>':'')+'</div>':'')+
  '</section>';
 }
 /* One owner for the Wire journey, without parallel atomizer or objective

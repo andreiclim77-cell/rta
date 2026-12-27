@@ -49,10 +49,10 @@ const AIRFLOW_BASELINES = {
   "minister": { k128: 5, k129: 6, reason: "Diverterul lat cere 29/6 pentru acoperire; 28/5 limitează masa în camera mică." }
 };
 
-const taifunK1 = window.RTA_TAIFUN_K1;
+const preferredCoils = window.RTA_PREFERRED_COILS;
 const BUILD_RULES = {...AIRFLOW_BASELINES};
-for (const id of taifunK1.ids) {
-  BUILD_RULES[id] = {k128: taifunK1.wraps, k129: taifunK1.wraps, reason: taifunK1.note};
+for (const id of preferredCoils.ids) {
+  BUILD_RULES[id] = {k128: preferredCoils.wraps, k129: preferredCoils.wraps, reason: preferredCoils.note};
 }
 
 const CONTACT_WIDTH_MM = {
@@ -333,8 +333,8 @@ function buildOutput(atom, wire, liquid) {
     note: rule.reason
   };
 
-  if (taifunK1.applies(atom.id, wire.id)) {
-    output.status = "Prima alegere · " + taifunK1.title;
+  if (preferredCoils.applies(atom.id, wire.id)) {
+    output.status = "Prima alegere · " + preferredCoils.title;
     output.noteClass = "context";
     return output;
   }
@@ -695,13 +695,13 @@ function setObjective(value) {
 }
 
 function legacyPosition(atom,wire,index) {
-  if (!taifunK1.ids.includes(atom.id)) return index+1;
-  if (taifunK1.applies(atom.id,wire.id)) return wire.id==="k128"?"1A":"1B";
+  if (!preferredCoils.ids.includes(atom.id)) return index+1;
+  if (preferredCoils.applies(atom.id,wire.id)) return wire.id==="k128"?"1A":"1B";
   return wire.id==="nife30"?"2":"–";
 }
-function legacyTaifunCards(atom) {
-  if (!taifunK1.ids.includes(atom.id)) return "";
-  return taifunK1.groups.slice(1).map(group=>`<article class="build explorer-build" data-preference="${group.tier}">
+function legacyPreferredCards(atom) {
+  if (!preferredCoils.ids.includes(atom.id)) return "";
+  return preferredCoils.groups.slice(1).map(group=>`<article class="build explorer-build" data-preference="${group.tier}">
     <div class="brow"><span class="rank alt">${group.tier}</span><span class="wname">${escapeHtml(group.label+" · "+group.title)}</span></div>
     ${group.options.map(o=>'<div class="spec">'+escapeHtml(o.title)+'</div>').join("")}
     <div class="note">Ø2,5 mm · SPACED · ${group.tier===2?"TC":"WATT"} · Preset Lab</div>
@@ -725,16 +725,16 @@ function renderBuilds() {
     ranking.sort((left, right) => left.wire.id === "nife30" ? -1 : right.wire.id === "nife30" ? 1 : right.score - left.score);
   }
 
-  if (taifunK1.ids.includes(atom.id)) {
-    const priority=wire=>taifunK1.applies(atom.id,wire.id)?taifunK1.wires.indexOf(wire.id):wire.id==="nife30"?2:3;
+  if (preferredCoils.ids.includes(atom.id)) {
+    const priority=wire=>preferredCoils.applies(atom.id,wire.id)?preferredCoils.wires.indexOf(wire.id):wire.id==="nife30"?2:3;
     ranking.sort((a,b)=>priority(a.wire)-priority(b.wire));
   }
   ranking = ranking.slice(0, 3);
   $("builds").innerHTML = ranking.map((item, index) => {
     const wire = item.wire;
-    if (taifunK1.ids.includes(atom.id) && wire.id==="nife30") return legacyTaifunCards(atom);
+    if (preferredCoils.ids.includes(atom.id) && wire.id==="nife30") return legacyPreferredCards(atom);
     const output = buildOutput(atom, wire, liquid);
-    const first = index===0 || taifunK1.applies(atom.id,wire.id);
+    const first = index===0 || preferredCoils.applies(atom.id,wire.id);
     return `<article class="build ${first ? "best" : ""}">
       <div class="brow"><span class="rank ${index ? "alt" : ""}">${legacyPosition(atom,wire,index)}</span><span class="wname">${escapeHtml(wire.name)}</span>${first ? '<span class="besttxt">RECOMANDAREA 1</span>' : ""}</div>
       <div class="spec">${escapeHtml(wire.diam)} · ${escapeHtml(coilGeometryText(atom,wire,output.wraps))} · ${escapeHtml(output.power)}</div>
@@ -800,7 +800,7 @@ function renderAtomExplorer() {
     tags: ["simple"]
   };
 
-  const cards = WIRES.filter(w=>!taifunK1.ids.includes(atom.id)||w.id!=="nife30").map((wire, index) => {
+  const cards = WIRES.filter(w=>!preferredCoils.ids.includes(atom.id)||w.id!=="nife30").map((wire, index) => {
     const output = buildOutput(atom, wire, neutralLiquid);
     return `<article class="build explorer-build ${wire.id === "k128" ? "baseline-build" : ""}">
       <div class="brow"><span class="rank ${index ? "alt" : ""}">${legacyPosition(atom,wire,index)}</span><span class="wname">${escapeHtml(wire.name)}</span></div>
@@ -809,7 +809,7 @@ function renderAtomExplorer() {
       <div class="note"><b>Airflow:</b> ${escapeHtml(footprintText(atom, wire, output))}</div>
       <div class="note ${output.noteClass}"><b>${escapeHtml(output.status)}:</b> ${escapeHtml(output.note)}</div>
     </article>`;
-  }).join("") + legacyTaifunCards(atom);
+  }).join("") + legacyPreferredCards(atom);
 
   target.innerHTML = `<div class="explorer-head">
       <div><span class="explorer-kicker">ANALIZĂ INDEPENDENTĂ DE LICHID</span><h4>${escapeHtml(atom.short)} · ${atom.score.toFixed(1)}/10</h4></div>

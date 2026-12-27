@@ -43,13 +43,13 @@ for(const [atom,wire,wraps,mode,selection] of [
  ["gtr","k129",5,"spaced","spaced"],
  ["gtr","k129",6,"spaced","spaced"],
  ["klp","k129",6,"either","spaced"],
- ["kx","k129",6,"either","unspecified"],
+ ["kx","k129",6,"either","spaced"],
  ["kprime","k129",5,"either","unspecified"],
  ["kprime","k129",6,"either","unspecified"],
  ["muted","nife30",6,"spaced","spaced"],
  ["muted","nife52",6,"spaced","spaced"],
  ["muted","k128",6,"contact","contact"],
- ["dvarwcl","k128",6,"unknown","unspecified"]
+ ["dvarwcl","k128",6,"unknown","spaced"]
 ]){
  assert.equal(api.coilStylePreference(atom,wire,wraps).mode,mode,`style mode ${atom} ${wire}/${wraps}`);
  assert.equal(api.config(atom,{wire,wraps}).spacing,selection,`style preset ${atom} ${wire}/${wraps}`);
@@ -100,7 +100,7 @@ for(const atom of atoms){
  }
  const ordered=api.rankBuilds(atom.id,sample,"complete");
  assert.equal(ordered.length,models.length);
- const taifunFirst=["gtone","gtr"].includes(atom.id);
+ const taifunFirst=['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat'].includes(atom.id);
  if(taifunFirst)assert.deepEqual([...ordered.slice(0,2)].map(x=>x.config.wire).sort(),["k128","k129"]);
  for(let i=1;i<ordered.length;i++){
   if(taifunFirst&&[2,4,6].includes(i))continue; // Three personal pairs, ranks within a pair remain contextual
@@ -169,8 +169,8 @@ assert.ok(api.nife30Family.candidates.includes("kv3"));
 assert.ok(api.nife30Family.untested.includes("kv3"));
 assert.equal(api.nife30Family.reported.includes("klp"),true);
 // Directly declared platform preferences must supersede generic compact-coil priors.
-assert.equal(api.defaultConfig("muted").wire,"nife30");
-assert.equal(api.defaultConfig("muted").wraps,7,"Muted+ new NiFe30/7 SPACED preset");
+assert.equal(api.defaultConfig("muted").wire,"k128");
+assert.equal(api.defaultConfig("muted").wraps,6,"Muted+ new K1/6 preset");
 assert.equal(api.defaultConfig("muted").air,"triple_simple","Keep the reference airflow independent of ownership");
 const gaiaAB=api.personalABCases.find(x=>x.id==="gaia-k1-20261222");
 assert.equal(gaiaAB.a.wire,"k128");assert.equal(gaiaAB.b.wire,"k129");
@@ -201,16 +201,16 @@ assert.deepEqual(JSON.parse(JSON.stringify(mutedAB.differences.map(x=>[x.axis,x.
 ]);
 assert.equal(mutedAB.allocation.reduce((n,x)=>n+x.units,0),4);
 assert.ok(mutedAB.status.includes("nu este un A/B pe lichide complexe"));
-assert.equal(api.personalPreference({atom:"muted",wire:"k128",wraps:6}).tier,2);
-assert.equal(api.personalPreference({atom:"muted",wire:"nife30",wraps:6}).tier,2,"Historical NiFe30/6 SPACED preserved");
-assert.equal(api.personalPreference({atom:"muted",wire:"nife30",wraps:7}).tier,1,"Current NiFe30/7 SPACED first");
-assert.equal(api.personalPreference({atom:"muted",wire:"nife52",wraps:6}).tier,1);
+assert.equal(api.personalPreference({atom:"muted",wire:"k128",wraps:6}).tier,1);
+assert.equal(api.personalPreference({atom:"muted",wire:"nife30",wraps:6}).tier,4,"Historical NiFe30/6 SPACED preserved");
+assert.equal(api.personalPreference({atom:"muted",wire:"nife30",wraps:7}).tier,2,"Current NiFe30/7 SPACED first");
+assert.equal(api.personalPreference({atom:"muted",wire:"nife52",wraps:6}).tier,2);
 assert.equal(api.config("muted",{wire:"nife30"}).wraps,7);
 assert.equal(api.config("muted",{wire:"nife30"}).temp,230,"Historical /6 210°C does not automatically transfer to /7");
-for(const atom of ["gtone","gtr"]){
+for(const atom of ['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat']){
  const initial=api.defaultConfig(atom);
- assert.deepEqual([initial.wire,initial.wraps,initial.regime,initial.spacing,initial.air],["k128",6,"watt","spaced",atom==="gtr"?"both":"single12"]);
- const presets=api.personalSetups(atom);
+ assert.deepEqual([initial.wire,initial.wraps,initial.regime,initial.spacing,initial.air],["k128",6,"watt",atom==="muted"?"contact":"spaced",({gtone:"single12",gtr:"both",kx:"mid",klp:"mid",dvarwcl:"triple06",dvarwfl:"triple06",muted:"triple_simple",pmfree:"pin12",pmstd:"pin12",minister:"d20",diplomat:"pin18"})[atom]]);
+ const presets=api.personalSetups(atom).filter(x=>x.tier);
  assert.deepEqual([...presets].map(x=>[x.wire,x.wraps,x.atom]),[["k128",6,atom],["k129",6,atom],["nife30",7,atom],["nife52",6,atom],["k128",5,atom],["k129",5,atom]]);
  for(const wire of ["k128","k129"]){
   const cfg=api.config(atom,{wire});
@@ -248,7 +248,7 @@ assert.equal(fDefault.air,"triple06");
 assert.equal(fDefault.wire,"k128");
 assert.equal(fDefault.wraps,6);
 assert.equal(api.personalPreference(fDefault).tier,1);
-assert.equal(api.personalPreference({...fDefault,air:"single12"}).tier,2);
+assert.equal(api.personalPreference({...fDefault,air:"single12"}).tier,1);
 // Balkan Milestone is a named personal test, not a fabricated 621st catalog entry.
 assert.equal(catalog.some(x=>x.name==="Balkan Milestone"),false);
 const balkan={name:"Balkan Milestone",brand:"A/B personal",class:"profil netipizat",tags:[]};
@@ -266,20 +266,20 @@ for(const atom of ["klp","gtr","kx","kprime"]){
  const dicodesWraps=7;
  const a=api.personalPreference({atom,wire:"nife30",wraps:dicodesWraps});
  const b=api.personalPreference({atom,wire:"nife52",wraps:6});
- assert.equal(a.tier,atom==="gtr"?2:1,atom);
- assert.equal(b.tier,atom==="gtr"?2:1,atom);
+ assert.equal(a.tier,atom==="kprime"?1:2,atom);
+ assert.equal(b.tier,atom==="kprime"?1:2,atom);
  assert.equal(a.tier,b.tier,"Equal priority for both TC alloys");
- if(atom==="gtr"){assert.match(a.label,/TCR 320 · 7/);assert.match(b.label,/TCR 310 · 6/);}else assert.equal(a.label,b.label);
- assert.equal(api.personalPreference({atom,wire:"k129",wraps:atom==="kprime"?5:6}).tier,atom==="gtr"?1:2);
+ if(atom!=="kprime"){assert.match(a.label,/TCR 320 · 7/);assert.match(b.label,/TCR 310 · 6/);}else assert.equal(a.label,b.label);
+ assert.equal(api.personalPreference({atom,wire:"k129",wraps:atom==="kprime"?5:6}).tier,atom==="kprime"?2:1);
  const d={config:{atom,wire:"nife30",wraps:dicodesWraps},dimensions:{architecture:4,palate:4,harmony:4,energy:4},anchors:[],personalPreference:a};
  const e={...d,config:{atom,wire:"nife52",wraps:6},personalPreference:b};
  assert.equal(api.priority(d,"complete"),api.priority(e,"complete"),
   "Equal personal boost for NiFe30 and NiFe52, independent of actual technical differences");
 }
-assert.equal(api.defaultConfig("klp").wire,"nife30");
-assert.equal(api.defaultConfig("klp").wraps,7);
-assert.equal(api.defaultConfig("kx").wire,"nife30");
-assert.equal(api.defaultConfig("kx").wraps,7);
+assert.equal(api.defaultConfig("klp").wire,"k128");
+assert.equal(api.defaultConfig("klp").wraps,6);
+assert.equal(api.defaultConfig("kx").wire,"k128");
+assert.equal(api.defaultConfig("kx").wraps,6);
 assert.equal(api.defaultConfig("kprime").wire,"nife52");
 // GTR new preference is NiFe30/7 and NiFe52/6; legacy NiFe30/6 still works.
 const gtrTC=api.analyze({atom:"gtr",wire:"nife30",wraps:7},sample);
@@ -313,7 +313,8 @@ assert.ok(gtrTC.dimensions.palate>gtrRW.dimensions.palate);
 const noAnchor=api.analyze({atom:"gtr",wire:"nife30",wraps:6,air:"hole10"},sample);
 assert.equal(noAnchor.anchors.length,0,"No transfer of personal TC test to untested airflow.");
 // Two full physical Dvarw CL pairings: 3×0,6 / K1 28/6 and 1×1,2 / K1 28/5.
-const clPairings=api.personalSetups("dvarwcl");
+assert.equal(api.personalSetups("dvarwcl").length,7);
+const clPairings=api.personalSetups("dvarwcl").filter(x=>["cl-triple-28-6","cl-single-28-5"].includes(x.id));
 assert.equal(clPairings.length,2,"Both CL personal setups must be selectable");
 assert.deepEqual(JSON.parse(JSON.stringify(clPairings.map(x=>x.id))),["cl-triple-28-6","cl-single-28-5"]);
 assert.ok(clPairings.every(x=>x.atom==="dvarwcl"&&x.wire==="k128"&&api.permitted(x.atom,x.wire,x.wraps)));
