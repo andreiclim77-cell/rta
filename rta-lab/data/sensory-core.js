@@ -122,6 +122,7 @@ const [taifunFirst,taifunSecond,taifunThird]=preferredCoils.groups.map(g=>g.opti
 const taifunPrefs=Object.freeze({first:taifunFirst,second:taifunSecond,third:taifunThird});
 const PERSONAL_PREFS=Object.freeze({
  date:preferredCoils.date,
+ byka7plus:{...taifunPrefs,unmodeled:true},
  gtrTC:{dicodes:{wire:"nife30",wraps:7},zivipf:{wire:"nife52",wraps:6},legacyNiFe30:{wire:"nife30",wraps:6}},
  cool415:{first:[{wire:"nife30",wraps:7},{wire:"nife52",wraps:6}],second:{wire:"k128",wraps:6},historical:[{wire:"k128",wraps:5},{wire:"k1clap",wraps:5}]},
  tcEqualAtoms:["kprime"],
@@ -133,7 +134,7 @@ const PERSONAL_PREFS=Object.freeze({
  muted:{...taifunPrefs,historicalFirst:[{wire:"nife30",wraps:7,spacing:"spaced"},{wire:"nife52",wraps:6,spacing:"spaced"}],historicalSecond:{wire:"k128",wraps:6,spacing:"contact"},air:"triple_simple",bottomMm:.8,sideMm:.8,physicalUnits:window.RTA_OWNERSHIP.inventory.muted,allocation:null,historicalAllocation:[{units:3,air:"triple_simple",liquids:"tutun simplu și NET simplu"},{units:1,air:"triple_complex",liquids:"complexe"}],mod:"Arcana DNA60C",temperatureReportedC:210,note:"NiFe30/6 spaced testat A/B pentru airflow; NiFe52/6 spaced alegere declarată; K1 28/6 CONTACT, anterior următor, acum la egalitate cu 29/6 în prima alegere. La 04.11 un exemplar păstra airflow-ul anterior pentru complexe; preferință de utilizare, nu A/B pe complexe. NiFe30/7 SPACED este noua regulă 27.11; NiFe30/6 SPACED rămâne test istoric."},
  dvarwClSingle12:{wire:"k128",wraps:5,air:"single12",status:"alternativă personală reușită, nu A/B controlat față de 3×0,6/6"},
  dvarw:window.RTA_OWNERSHIP.dvarw,
- evidence:"Preferințe personale, cu actualizare pe cele 11 platforme la 27.12.2026. Nu implică un A/B universal."
+ evidence:"Preferințe personale, cu actualizare pe 13 platforme (12 modelate și V7+ în fișa personală) la 27.12.2026. Nu implică un A/B universal."
 });
 /* Tipul spirelor este o variabilă distinctă de material și număr.
  * "either" = ambele variante declarate, fără a pretinde un montaj fizic ales.
@@ -257,7 +258,6 @@ const DEFAULTS={
  kprime:{wire:"nife52",wraps:6,air:"1.2"},
  ...Object.fromEntries(preferredCoils.ids.map(id=>[id,{...taifunFirst[0],air:preferredCoils.presets[id].air}])),
  asylum:{wire:"k128",wraps:6,air:"dual10"},
- byka:{wire:"k129",wraps:5,air:"pin12"},
  kv3:{wire:"k128",wraps:6,air:"screw_mid"},
 };
 function wireSetup(atom,wire,wraps){

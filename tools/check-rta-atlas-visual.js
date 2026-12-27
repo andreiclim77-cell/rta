@@ -90,7 +90,7 @@ async function main(){
    check(sceneBox&&sceneBox.y>0&&sceneBox.y+sceneBox.height<height-60,
     "Computed best must be visible within first mobile viewport");
    const compact=await page.locator("#sceneMatchBuild").evaluate(el=>({text:el.textContent,h:el.clientHeight,scroll:el.scrollHeight}));
-   check(/spire/.test(compact.text)&&/TC|WATT/.test(compact.text)&&compact.scroll<=compact.h+1,"Compact setup must show wraps and energy without truncation");
+   check(/spire/.test(compact.text)&&/TC|WATT/.test(compact.text)&&await page.locator("#sceneMatchBuild").isHidden(),"Setup data must exist but remain hidden before atomizer selection");
    const activeRail=await page.locator("#moodChips").evaluate(rail=>{
     const active=rail.querySelector(".chip.active"),a=active.getBoundingClientRect(),b=rail.getBoundingClientRect();
     return {left:a.left,railLeft:b.left,right:a.right,railRight:b.right};

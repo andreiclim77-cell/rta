@@ -143,5 +143,23 @@ window.RTA_ATLAS_LOCAL_PHOTOS={
     "sha256": "b08ec4dcce2d79c09b6f00e02584baa645fa45287072b3956e73f2a25b251d45",
     "bytes": 175133,
     "provenance": "existing-project-image"
+  },
+  "gaia": {
+    "src": "./media/gaia-product.jpg",
+    "original": "https://baseec-img-mng.akamaized.net/images/item/origin/96917dd9bb8c455bd6523a772285f221.jpg?imformat=generic",
+    "ref": "https://www.clutch-vapor.jp/items/132811121",
+    "credit": "Clutch Vapor",
+    "sha256": "2f44c98bdaec0c4cd23d0f7bada2f3daf33c145c2ee974634b758fe3e85c11af",
+    "bytes": 56348,
+    "provenance": "search-image-returned-copy"
+  },
+  "byka7plus": {
+    "src": "./media/byka-v7plus-product.png",
+    "original": "https://www.svapoebasta.com/75878-medium_default/by-ka-v7-plus-standard-set.jpg",
+    "ref": "https://www.svapoebasta.com/vape-system-atomizzatori-sigaretta-elettronica/18070-by-ka-v7-plus-standard-set.html",
+    "credit": "Svapoebasta",
+    "sha256": "b60d7adfdeaaa5855e8795cbf4c6e1fe22689d422dec3bbb06e56d2fe6f272cb",
+    "bytes": 88962,
+    "provenance": "search-image-returned-copy"
   }
 };

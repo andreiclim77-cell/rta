@@ -101,3 +101,29 @@
 @media (max-width:650px){.lab-pair{grid-template-columns:minmax(0,1fr)}.lab-journal .lab-observation,.lab-personal .lab-observation{padding:14px 0;border:0;border-top:1px solid #546a61;border-radius:0}}
 .lab-picker{grid-template-columns:minmax(0,1fr)}.lab-picker label,.lab-picker select{width:100%;min-width:0;max-width:100%}
 .lab-quick{width:100%;margin-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:12px 15px}.lab-quick span{margin:0;color:#d0e0d9}.lab-quick b{font-size:13px}
+
+/* Galerie de selecție: doar fotografie și denumire. Fișa completă se deschide la selectare. */
+.atom-select-grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:12px;margin:12px 0}
+.atom-select-tile{min-width:0!important;display:flex!important;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:8px!important;border:1px solid rgba(255,255,255,.13);border-radius:12px;background:#102229;color:inherit;cursor:pointer}
+.atom-select-tile:hover,.atom-select-tile.selected{border-color:#d6b682;background:#18333a}
+.atom-select-photo{width:100%;aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;border-radius:8px;background:#f4f3ef}
+.atom-select-photo img,.wire-platform-photo img{width:100%;height:100%;object-fit:contain;display:block}
+.atom-select-tile b,.atom-select-tile strong{font-size:.92rem;line-height:1.2;overflow-wrap:anywhere}
+.atom-photo-action{border:0;background:transparent;padding:0;cursor:pointer;min-width:0;color:inherit}
+.atom-photo-action figcaption,.atom-select-tile figcaption{display:none}
+.personal-product-photo{max-width:250px;margin:0 auto 12px}
+.personal-product-photo img{max-height:300px;object-fit:contain}
+.hero-stats[hidden]{display:none!important}
+.gateway-card .gateway-overline,.gateway-card small,.gateway-card .gateway-bottom,.gateway .section-heading .eyebrow,.hero .overline{display:none!important}
+@media(max-width:520px){.atom-select-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.atom-select-photo{aspect-ratio:1}.atom-select-tile{padding:7px!important}}
+
+#wireLibrary:not(.is-atom-selected) .wire-card-preferences,#wireLibrary:not(.is-atom-selected) .wire-ab-case,#wireLibrary:not(.is-atom-selected) .wire-library-head .module-note{display:none!important}
+
+.duel-card:not(.is-picked) .duel-setup,.duel-card:not(.is-picked) .module-note,.duel-card:not(.is-picked) .module-method{display:none!important}.exp-top-atoms .atom-select-tile{width:100%;height:100%}.exp-top-atoms .atom-select-photo .atlas-product-photo{width:100%;height:100%;margin:0}.exp-top-atoms .atom-select-photo img{object-fit:contain}
+
+#wireLibrary:not(.is-atom-selected) .wire-library-head p{display:none!important}.wire-platform-card:not(.is-current) .wire-platform-copy .module-note{display:none!important}.duel-card:not(.is-picked) label:has([data-duel-build]){display:none!important}
+
+/* Details never appear on unselected atomizers, including computed summaries. */
+.result-card:has(.card-detail[hidden]) .exp-best-overview,.result-card .card-overline,.result-card .card-rank,#sceneMatchBuild[hidden],#liquidComparison[hidden]{display:none!important}
+.atom-name-action{font:inherit;color:inherit;background:none;border:0;text-align:left;padding:0;cursor:pointer}
+.atom-name-action:hover{text-decoration:underline}

@@ -112,7 +112,7 @@ assert.ok(html.includes('45 atomizoare')&&html.includes('cameră conică')&&html
 assert.ok(!fs.readFileSync('rta-lab/data/personal-5wrap.js','utf8').includes('guide.innerHTML'),'Do not overwrite the current V10 guide');
 const home=fs.readFileSync('rta-lab/atlas/index.html','utf8');
 assert.ok(home.includes('<strong>'+c.activeUnits+'</strong><small>ATOMIZOARE')&&home.includes('<strong>'+c.activePlatforms+'</strong><small>PLATFORME'));
-assert.ok(home.includes('id="gaiaQuick"')&&m.wirePalette().includes('GAIA · K1 28 GA · 6 spire · Ø2,5 mm · cameră conică · TOP personal'));
+assert.ok(m.homeGallery().includes('id="gaiaQuick"')&&m.wirePalette().includes('GAIA · K1 28 GA · 6 spire · Ø2,5 mm · cameră conică · TOP personal'));
 
 assert.match(html,/<b>15<\/b> platforme active/,'V10 ownership stat must match Atlas');
 assert.ok(/\['415','kv3','asylum'\]/.test(engine),'V10 rankAtoms must exclude old units');

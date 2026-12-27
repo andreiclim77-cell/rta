@@ -13,7 +13,7 @@ const server=http.createServer((request,response)=>{
  response.setHeader('Content-Type',mime[path.extname(file)]||'application/octet-stream');response.setHeader('Cache-Control','no-cache');response.end(fs.readFileSync(file));
 });
 const receipt=JSON.parse(fs.readFileSync('rta-lab/atlas-preview/media/PRODUCT_PHOTO_RECEIPT.json','utf8'));
-assert.equal(Object.keys(receipt.records).length,16);assert.equal(receipt.failures.length,0);
+assert.equal(Object.keys(receipt.records).length,18);assert.equal(receipt.failures.length,0);
 for(const [id,r] of Object.entries(receipt.records)){const bytes=fs.readFileSync(path.resolve('rta-lab/atlas-preview',r.src));assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),r.sha256,'Unedited image integrity '+id);}
 const wireReceipt=JSON.parse(fs.readFileSync('rta-lab/atlas-preview/media/WIRE_PHOTO_RECEIPT.json','utf8'));
 for(const r of wireReceipt.records){const bytes=fs.readFileSync(path.resolve('rta-lab/atlas-preview',r.src));assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),r.sha256,'Unedited wire image '+r.wire);}
@@ -38,6 +38,9 @@ async function main(){
   await context.setOffline(true);await page.reload({waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>window.RTA_LIQUIDS?.length===700);
   assert.equal(await page.locator('#atlasConnection').textContent().then(t=>t.includes('Offline')),true,'Offline state must be explained');
+  assert.equal(await page.locator('#k1Overview img').count(),15);
+  for(const img of await page.locator('#k1Overview img').all()){await img.scrollIntoViewIfNeeded();assert.ok(await img.evaluate(async x=>{await x.decode();return x.naturalWidth>0;}),'Real offline photo for each active model');}
+  await page.evaluate(()=>scrollTo(0,0));
   await page.locator('#cinemaPause').click();await page.waitForFunction(()=>{const img=document.querySelector('.cinema-frame.is-visible img');return img?.complete&&img.naturalWidth>0;});
   await page.waitForTimeout(850);await page.screenshot({path:path.join(folder,prefix+'offline-home-390.png')});
   for(const route of ['liquid','atomizer','wire','market','duel']){

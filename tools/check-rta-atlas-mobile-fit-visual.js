@@ -80,6 +80,8 @@ async function caseRun(browser,width,height,largeType=false){
   await page.locator('#expLiquidCategories [data-exp-liquid-cat="NET simplu"]').click();
   await page.locator('#liquidSuggestions [data-lp-index]').first().click();
   assert.equal(await page.locator('#resultCards .result-card').count(),3);
+  assert.equal(await page.locator('#liquidComparison').isHidden(),true,'No atomizer comparison until explicitly requested');
+  await page.locator('[data-compare-atoms]').click();
   check=await checkViewport(page,width,'Liquid');
   assert.ok(check.count===1&&!check.bad.length,JSON.stringify(check));
   const mood=await page.evaluate(()=>{const e=document.getElementById('moodChips');return [e.clientWidth,e.scrollWidth]});

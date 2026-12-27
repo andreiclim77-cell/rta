@@ -51,7 +51,7 @@ async function main(){await new Promise(r=>server.listen(0,'127.0.0.1',r));const
     assert.equal(await page.evaluate(()=>window.RTA_ATLAS_PREVIEW.state.route),'home');
    }
    await page.locator('.primary-action').click();await page.locator('#liquidSearch').fill('Balkan Milestone');await page.locator('#liquidSearch').press('Enter');await stable(page);await fit(page,label+' Liquid');
-   await align(page,'#liquidComparison');assert.equal(await page.locator('#liquidComparison .comparison-track').count(),21);await shot(page,'fit-'+label+'-02-chart.png');await align(page,'#liquidComparison .comparison-axis');await shot(page,'fit-'+label+'-02-values.png');
+   await page.locator('[data-compare-atoms]').click();await align(page,'#liquidComparison');assert.equal(await page.locator('#liquidComparison .comparison-track').count(),21);await shot(page,'fit-'+label+'-02-chart.png');await align(page,'#liquidComparison .comparison-axis');await shot(page,'fit-'+label+'-02-values.png');
    await align(page,'.result-card');await shot(page,'fit-'+label+'-03-result.png');
    await page.locator(nav+' [data-route="atomizer"]').click();await page.locator('#atlasPlatform').selectOption('klp');await page.locator('#atlasWire').selectOption('nife30');await stable(page);await fit(page,label+' Atlas');await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));await shot(page,'fit-'+label+'-04-atlas.png');
    await page.locator('.material-path .wire-liquid-links summary').first().click();await align(page,'.material-paths');await fit(page,label+' materials');await shot(page,'fit-'+label+'-05-materials.png');
