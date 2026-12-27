@@ -19,8 +19,9 @@ async function main(){
    await page.goto('file://'+path.resolve('rta-lab/atlas-preview/index.html')+'#wire',{waitUntil:'domcontentloaded'});
    await page.waitForSelector('#wireLibrary .wire-build-entry');
    check(await page.locator('#wireLibrary .wire-build-entry').count()===6,'Show six material cards with preferences');
+   check(await page.locator('#wireLibrary .wire-card-preferences:visible').count()===0,'No atomizer preference data before selection');
    check(await page.locator('#wireLibrary .wire-card-coil svg').count()===6,'Show six coil diagrams');
-   check(await page.locator('#wireLibrary .wire-card-preferences').count()===6,'Show current per-material build preferences');
+   check(await page.locator('#wireLibrary .wire-card-preferences').count()===6,'Keep per-material preferences available after selection');
    check(await page.locator('#expWireWizard').count()===1,'Exactly one guided wizard');
    check(await page.locator('#wirePlatformCatalog').count()===0,'Do not expose atomizers before chosen liquid');
    check(await page.locator('#wireJourneyWraps').count()===0,'No duplicated wrap selector');
@@ -35,6 +36,8 @@ async function main(){
    check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Wire first selection fits viewport');
    await page.goto('file://'+path.resolve('rta-lab/atlas-preview/index.html')+'#atomizer',{waitUntil:'domcontentloaded'});
    await page.waitForSelector('#atlasPlatform');
+   check(await page.locator('#atlasBuilds').count()===0,'No atomizer details before explicit selection');
+   await page.locator('#atlasPlatform').selectOption('gtr');
    check(await page.locator('#atlasBuilds .material-path').count()===3,'Default GTR must show three personal pairs without selecting a liquid');
    check(await page.locator('#atlasBuilds .material-path .material-build-facts').count()===6,'Default GTR must show six complete coil/air/chamber/power fact sets in three positions');
    check(await page.locator('#atlasBuilds .k1-dual-variant').count()===6,'Default GTR must show two variants each on 01, 02, 03');
@@ -67,11 +70,12 @@ async function main(){
     check(await page.locator('#pageDuel .lab-preferred').isVisible(),'Duel opens personal GAIA A/B');
     await page.locator('#pageDuel [data-personal-open="byka7plus"]').click();
     check(await page.locator('#pageAtomizer .lab-journal-entry').count()===0,'V7+ keeps a separate journal');
+    check(await page.locator('#pageAtomizer [data-personal-wire]').count()===6,'V7+ six declared options, no simulation');
     await page.locator('#pageAtomizer [data-lab-go="wire"]').click();
-    check(await page.locator('#pageWire .lab-preferred').isVisible(),'Wire Lab opens personal GAIA A/B');
+    check(await page.locator('#pageWire [data-personal-wire]').count()===6,'Wire Lab opens the selected V7+ preferences');
     await page.locator('#pageWire [data-personal-open="gaia"]').click();
     check((await page.locator('[data-personal-history]').textContent()).includes('#2'),'GAIA unit history survives navigation');
-    for(const id of ids.filter(key=>!['gaia', 'byka7plus', 'gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat'].includes(key))){
+    for(const id of ids.filter(key=>!['gaia', 'byka7plus', 'gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka'].includes(key))){
      await page.locator('#atlasPlatform').selectOption(id);
      const remaining=await page.evaluate(()=>window.RTA_ATLAS_MODULES.remainingBuildLeads().map(x=>x.config.wire));
      check(await page.locator('#atlasBuilds .material-path').count()===1+remaining.length,id+' must have only the first dual K1 position plus surviving non-K1 positions');
@@ -86,7 +90,7 @@ async function main(){
     }
     // The retired model remains as a technical historical record only.
     check(await page.locator('#atlasPlatform option[value="asylum"]').count()===0,'Asylum excluded from active selector');
-    for(const id of ['gtone', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'gtr']){
+    for(const id of ['gtone', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka', 'gtr']){
      await page.locator('#atlasPlatform').selectOption(id);
      const cards=page.locator('#atlasBuilds .k1-dual-variant');
      check((await cards.evaluateAll(items=>items.map(x=>x.dataset.buildWire+'/'+x.dataset.buildWraps).join(',')))==='k128/6,k129/6,nife30/7,nife52/6,k128/5,k129/5',id+' all three equal pairs');
@@ -313,6 +317,10 @@ async function main(){
      await shot(page,'personal-'+id+'-'+width+'.png');
     }
     await page.locator('.bottom-tabs [data-route="home"]').click();
+    check(await page.locator('#k1Overview .atom-select-tile').count()===15,'Home gallery has all fifteen owned models');
+    check(await page.locator('#k1Overview .atom-select-tile img').count()===15,'Every entry uses a real photo');
+    for(const image of await page.locator('#k1Overview .atom-select-tile img').all()){await image.scrollIntoViewIfNeeded();check(await image.evaluate(async el=>{await el.decode();return el.naturalWidth>0;}),'Actual photo decodes on every home tile');}
+    check(await page.locator('#k1Overview .k1-reference-table').count()===0,'No unsolicited configuration table on home');
     await page.locator('#gaiaQuick').click();
     check(await page.locator('#atlasPlatform').inputValue()==='gaia','Open favorite from home');
    }

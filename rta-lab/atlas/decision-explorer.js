@@ -263,18 +263,14 @@ function wireWizard(){
   ' · '+esc(goalChoices.find(([id])=>id===W.goal)?.[1]||W.goal)+
   '. Alte '+other.length+' platforme compatibile rămân accesibile separat. Nu le declarăm incompatibile.</p>'+
   '<div class="exp-top-atoms">'+top.map((r,i)=>
-   '<article><span>0'+(i+1)+'</span><h4>'+esc(r.atom.short)+'</h4>'+
-   '<p>'+esc(core.platforms[r.atom.id].air.find(a=>a.id===r.result.config.air)?.label||"Airflow implicit")+'</p>'+
-   '<p>Configurație estimată · '+esc(core.coilLabel(r.result.config))+'</p>'+
-   '<button type="button" data-exp-open-atom="'+esc(r.atom.id)+'">Deschide buildul în Wire Lab ↗</button></article>').join('')+'</div>'+
+   '<article><button type="button" class="atom-select-tile" data-exp-open-atom="'+esc(r.atom.id)+'"><span class="atom-select-photo">'+api().renderProductPhoto(r.atom,null,true)+'</span><b>'+esc(r.atom.short)+'</b><small>TOP '+(i+1)+'</small></button></article>').join('')+'</div>'+
   '<details class="wire-full-axis-details"><summary>Compară în detaliu cele trei atomizoare · 14 obiective</summary>'+
   matrix(top.map(r=>({label:r.atom.short,result:r.result})), 'Obiectivele celor trei atomizoare',
    'Același material, același lichid, același număr de spire, pe platforme diferite. Scoruri de model, nu A/B confirmat.')+
   '</details>'+
   (other.length?'<details class="exp-compatible-remainder"><summary>Vezi și celelalte '+other.length+' atomizoare compatibile</summary>'+
    '<div class="exp-top-atoms">'+other.map(r=>
-    '<article><h4>'+esc(r.atom.short)+'</h4><p>Compatibil, sub TOP-ul contextual. Nu este exclus din colecție.</p>'+
-    '<button type="button" data-exp-open-atom="'+esc(r.atom.id)+'">Explorează configurația ↗</button></article>').join('')+
+    '<article><button type="button" class="atom-select-tile" data-exp-open-atom="'+esc(r.atom.id)+'"><span class="atom-select-photo">'+api().renderProductPhoto(r.atom,null,true)+'</span><b>'+esc(r.atom.short)+'</b></button></article>').join('')+
    '</div></details>':'')+
   '</div>';
  return html+'</section>';
@@ -406,7 +402,7 @@ function init(){
   if(d.expOpenAtom){
    const c=cfg(d.expOpenAtom,W.final,W.finalWraps);
    if(!c)return;
-   const m=mod();m.state.atom=d.expOpenAtom;m.state.config=c;m.state.wireChosen=true;m.state.wirePlatformChosen=true;
+   const m=mod();m.state.atom=d.expOpenAtom;m.state.atomChosen=true;m.state.personalContextId=null;m.state.config=c;m.state.wireChosen=true;m.state.wirePlatformChosen=true;
    m.show('wire');
    byId('pageWire')?.querySelector('.wire-workspace')?.scrollIntoView({block:'start',behavior:'auto'});return;
   }

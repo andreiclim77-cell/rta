@@ -100,7 +100,7 @@ for(const atom of atoms){
  }
  const ordered=api.rankBuilds(atom.id,sample,"complete");
  assert.equal(ordered.length,models.length);
- const taifunFirst=['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat'].includes(atom.id);
+ const taifunFirst=['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka'].includes(atom.id);
  if(taifunFirst)assert.deepEqual([...ordered.slice(0,2)].map(x=>x.config.wire).sort(),["k128","k129"]);
  for(let i=1;i<ordered.length;i++){
   if(taifunFirst&&[2,4,6].includes(i))continue; // Three personal pairs, ranks within a pair remain contextual
@@ -207,9 +207,9 @@ assert.equal(api.personalPreference({atom:"muted",wire:"nife30",wraps:7}).tier,2
 assert.equal(api.personalPreference({atom:"muted",wire:"nife52",wraps:6}).tier,2);
 assert.equal(api.config("muted",{wire:"nife30"}).wraps,7);
 assert.equal(api.config("muted",{wire:"nife30"}).temp,230,"Historical /6 210°C does not automatically transfer to /7");
-for(const atom of ['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat']){
+for(const atom of ['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka']){
  const initial=api.defaultConfig(atom);
- assert.deepEqual([initial.wire,initial.wraps,initial.regime,initial.spacing,initial.air],["k128",6,"watt",atom==="muted"?"contact":"spaced",({gtone:"single12",gtr:"both",kx:"mid",klp:"mid",dvarwcl:"triple06",dvarwfl:"triple06",muted:"triple_simple",pmfree:"pin12",pmstd:"pin12",minister:"d20",diplomat:"pin18"})[atom]]);
+ assert.deepEqual([initial.wire,initial.wraps,initial.regime,initial.spacing,initial.air],["k128",6,"watt",atom==="muted"?"contact":"spaced",({gtone:"single12",gtr:"both",kx:"mid",klp:"mid",dvarwcl:"triple06",dvarwfl:"triple06",muted:"triple_simple",pmfree:"pin12",pmstd:"pin12",minister:"d20",diplomat:"pin18",byka:"pin12"})[atom]]);
  const presets=api.personalSetups(atom).filter(x=>x.tier);
  assert.deepEqual([...presets].map(x=>[x.wire,x.wraps,x.atom]),[["k128",6,atom],["k129",6,atom],["nife30",7,atom],["nife52",6,atom],["k128",5,atom],["k129",5,atom]]);
  for(const wire of ["k128","k129"]){

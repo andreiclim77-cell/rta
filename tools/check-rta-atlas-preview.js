@@ -76,7 +76,7 @@ for(const i of samples){
     }
     assert.equal(same.size,3,"Do not repeat identical builds");
     const variants=lib.RTA_SENSORY_CORE.visiblePicks(atom.builds);
-    if(['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat'].includes(atom.id)){
+    if(['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka'].includes(atom.id)){
      assert.deepEqual([...variants].map(x=>x.personalPreference.tier),[1,1,2,2,3,3]);
      assert.equal(new Set(variants.map(x=>x.config.wire+"/"+x.config.wraps)).size,6);
     }else assert.equal(variants.length,3);
@@ -179,7 +179,7 @@ assert.ok(refs.findIndex(x=>x.includes("sensory-core.js"))<refs.findIndex(x=>x.i
 assert.ok(refs.some(x=>x.includes('k1-geometry-20261111.js')),'Technical K1 reference must load in preview and published Atlas');
 assert.ok(refs.findIndex(x=>x.includes('k1-geometry-20261111.js'))<refs.findIndex(x=>x.includes('modules.js')),'Dual-first technical reference must load before the Atomizer Atlas renderer');
 assert.ok(html.includes('./k1-geometry.css?')&&html.includes('id="k1Overview"'),'Responsive global build table must be present');
-assert.ok(html.includes('id="k1OverviewTitle">Configurații atomizoare</h2>')&&html.includes('id="k1Overview"'),'Keep the technical table with a concise heading');
+assert.ok(html.includes('id="k1OverviewTitle">Atomizoarele mele</h2>')&&html.includes('id="k1Overview"'),'Keep the technical table with a concise heading');
 assert.ok(!html.includes('ENGINEERING / PERSONAL / CONTEXT')&&!html.includes('Poziția 01 dublă')&&!html.includes('Pentru fiecare atomizor:'),'Do not expose the internal table instructions on HOME');
 assert.ok(refs.findIndex(x=>x.includes("mood-match.js"))<refs.findIndex(x=>x.includes("./app.js")));
 assert.ok(refs.findIndex(x=>x.includes("photo-sources.js"))<refs.findIndex(x=>x.includes("./app.js")));

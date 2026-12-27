@@ -108,3 +108,21 @@ window.RTA_ATLAS_PHOTOS={
   if(window.RTA_ATLAS_PHOTOS[id])window.RTA_ATLAS_PHOTOS[id].fallbackSrc=src;
  }
 })();
+Object.assign(window.RTA_ATLAS_PHOTOS,{
+  "gaia": {
+    "src": "https://baseec-img-mng.akamaized.net/images/item/origin/96917dd9bb8c455bd6523a772285f221.jpg?imformat=generic",
+    "ref": "https://www.clutch-vapor.jp/items/132811121",
+    "credit": "Clutch Vapor",
+    "fallbackSrc": "./media/gaia-product.jpg",
+    "fallbackRef": "https://www.clutch-vapor.jp/items/132811121",
+    "fallbackCredit": "Clutch Vapor · copie locală"
+  },
+  "byka7plus": {
+    "src": "https://www.svapoebasta.com/75878-medium_default/by-ka-v7-plus-standard-set.jpg",
+    "ref": "https://www.svapoebasta.com/vape-system-atomizzatori-sigaretta-elettronica/18070-by-ka-v7-plus-standard-set.html",
+    "credit": "Svapoebasta",
+    "fallbackSrc": "./media/byka-v7plus-product.png",
+    "fallbackRef": "https://www.svapoebasta.com/vape-system-atomizzatori-sigaretta-elettronica/18070-by-ka-v7-plus-standard-set.html",
+    "fallbackCredit": "Svapoebasta · copie locală"
+  }
+});

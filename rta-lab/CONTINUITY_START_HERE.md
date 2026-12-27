@@ -1,5 +1,11 @@
 # RTA Lab — punct de intrare pentru orice conversație nouă
 
+> **Interfață 27.12.2026:** galerie de fotografii reale și denumiri pentru cele 15 modele active. Configurațiile și explicațiile apar doar după selectarea atomizorului; comparațiile numai la comandă. Datele și motorul rămân intacte. Vezi [decizia](RTA_UPDATE_20261227_BYKA.md).
+
+> **27.12.2026 · [BY-ka V7+ și V11](RTA_UPDATE_20261227_BYKA.md)**
+> Ambele au aceeași ordine cu celelalte 11 modele: 01 K1 28/29 GA cu 6 spire, 02 Dicodes NiFe30 TCR320/7 SPACED sau Zivipf NiFe52 TCR310/6 SPACED în TC, 03 K1 28/29 GA cu 5 spire. V11 păstrează pinul 1,2 mm în simulator; V7+ rămâne fișă personală distinctă, cu toate șase asocierile, fără parametri ori scoruri inventate. Total: 13 platforme actualizate, dintre care 12 simulate.
+
+
 > **27.12.2026 · [Extindere pe 11 platforme](RTA_UPDATE_20261227_EXTINDERE.md)**
 > GT One, GTR, KX, KLP, Dvarw CL și FL, Muted+, Prime Minister Freehand și Rhodesian/Standard, Minister MTL și Diplomat v1.5: 01 K1 28 sau 29 GA/6; 02 TC Dicodes NiFe30 TCR320/7 SPACED sau Zivipf NiFe52 TCR310/6 SPACED; 03 K1 28 sau 29 GA/5. Cele două variante ale fiecărui rang sunt egale. Pe Muted+ se păstrează 28/6 CONTACT, pe KLP 28/5 CONTACT. Configurațiile fizice și rezultatele testelor istorice nu sunt rescrise. Aceste decizii prevalează asupra ordinii anterioare de mai jos.
 

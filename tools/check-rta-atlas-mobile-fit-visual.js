@@ -86,7 +86,7 @@ async function caseRun(browser,width,height,largeType=false){
   assert.ok(mood[1]<=mood[0]+1,'Mood options must all be visible, without horizontal scroll');
   const tabs=await page.locator('.bottom-tabs').evaluate(e=>getComputedStyle(e).gridTemplateColumns.split(' ').length);
   assert.equal(tabs,3,'Phone navigation should expose readable labels in 3 columns');
-  await page.locator('#liquidComparison .exp-mobile-metric').first().scrollIntoViewIfNeeded();
+  await page.locator('[data-compare-atoms]').click();await page.locator('#liquidComparison .exp-mobile-metric').first().scrollIntoViewIfNeeded();
   await page.screenshot({path:path.join(shotDir,'liquid-'+width+(largeType?'-font24':'')+'.png')});
   assert.deepEqual(errors,[],'No runtime errors');
   return {width,largeType,checks:3};

@@ -88,7 +88,7 @@ const browser=await chromium.launch({channel:'chrome',headless:true,args:['--no-
   await page.locator('#liquidSearch').fill('Virgnia');assert.ok(await page.locator('[data-liquid-picker="liquid"] [data-lp-count]').textContent().then(t=>t.includes('Nicio potrivire exactă')||t.includes('0 din')));await page.locator('#liquidSearch').press('Escape');await page.locator('#liquidSearch').press('Enter');assert.equal(await page.evaluate(()=>window.RTA_ATLAS_PREVIEW.currentLiquid().name),'Balkan Milestone');
   await page.locator('#liquidSearch').fill('Milestone Balkan');await shot(page,'smart-liquid-'+width+'.png');await page.locator('#liquidSearch').press('Escape');
   assert.equal(await page.locator('#liquidComparison .comparison-track').count(),21,'Three actual atomizers on seven model signals');
-  await chartShot(page,page.locator('#liquidComparison .sensory-comparison'),'flow-liquid-comparison-'+width+'.png');
+  await page.locator('[data-compare-atoms]').click();await chartShot(page,page.locator('#liquidComparison .sensory-comparison'),'flow-liquid-comparison-'+width+'.png');
   await page.locator(nav+' [data-route="atomizer"]').click();
   await page.locator('#atlasPlatform').selectOption('klp');await page.locator('#atlasWire').selectOption('k128');await page.locator('#atlasObjective').selectOption('th');
   const assertTop=async()=>assert.equal(await page.evaluate(()=>JSON.stringify([...document.querySelectorAll('#atlasTopLiquids [data-context-liquid]')].map(b=>Number(b.dataset.contextLiquid)))===JSON.stringify(window.RTA_ATLAS_SEARCH.top(window.RTA_ATLAS_MODULES.state.config,window.RTA_ATLAS_MODULES.state.objective,5).map(r=>r.index))),true,'Top five must follow the exact current full config and objective');

@@ -17,7 +17,7 @@ const rows=[
    air:preferredCoils.presets[id].air,personalFirst:true,why:preferredCoils.presets[id].airLabel+" în simulator. Alegerea personală privește cele două fire K1 cu 6 spire."})),
  ...window.RTA_OWNERSHIP.personal.map(p=>({id:p.key,name:p.label+(p.key==="gaia"?" · Boro":""),unmodeled:true,
    air:null,diameterMm:p.comparison?.diameterMm??null,variants:p.comparison?.variants||Object.freeze([]),
-   status:p.comparison?"test personal":"configurație necomunicată",why:p.evidence})),
+   preferences:preferredCoils.personalOnlyIds.includes(p.key)?preferredCoils.groups:null,status:p.comparison?"test personal":preferredCoils.personalOnlyIds.includes(p.key)?"preferințe declarate · montaj necomunicat":"configurație necomunicată",why:p.evidence})),
  {id:"dvarwcl",name:"Dvarw MTL CL",gauge:28,wraps:6,alternateWraps:5,air:"triple06",why:"Insert multipunct 3×0,6 mm: 28/6 extinde suprafața activă, 29/5 reduce inerția. Nu extrapola la single 1×1,2 mm."},
  {id:"dvarwfl",name:"Dvarw MTL FL",gauge:28,wraps:6,alternateWraps:5,air:"triple06",why:"Perechea 28/6 + 29/5 este numai pentru 3×0,6 mm; cu pinul unic 1,2 mm nu extrapolăm automat."},
  {id:"muted",name:"Arcana Muted+",gauge:29,wraps:6,alternateWraps:6,air:"triple_simple",why:"Cameră compactă, jos 0,8 + laterale 2×0,8 mm: 28/6 cu masă mai mare, 29/6 cu inerție mai mică; varianta pentru complexe cere reconfirmare."},

@@ -132,7 +132,7 @@ async function main(){
    assert.equal(await page.locator('#resultCards .exp-build-compare').count(),3,'Three per-atomizer wire comparisons');
    assert.equal(await page.locator('#liquidComparison .exp-liquid-all-objectives tbody tr').count(),14,'Shared full 14 objective comparison');
    await noOverflow('Liquid comparison');
-   await page.locator('#liquidComparison').scrollIntoViewIfNeeded();
+   await page.locator('[data-compare-atoms]').click();await page.locator('#liquidComparison').scrollIntoViewIfNeeded();
    await page.screenshot({path:path.join(shots,'liquid-'+width+'.png'),fullPage:true});
    assert.deepEqual(errors,[],'No uncaught errors at '+width+'px');
    await context.close();

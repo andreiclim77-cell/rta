@@ -28,7 +28,7 @@ const defaultLiquid=(()=>{
  const similar=catalog.findIndex(x=>x.class==="NET complex"&&/Balkan/i.test(x.name));
  return similar>=0?similar:catalog.findIndex(x=>x.class==="NET complex");
 })();
-const state={route:"home",liquidIndex:Math.max(0,defaultLiquid),mood:"magic",moment:"evening",expandedId:null,search:"",activeSuggestion:0,fromDemo:true,freeProfile:null,objective:null};
+const state={route:"home",liquidIndex:Math.max(0,defaultLiquid),mood:"magic",moment:"evening",expandedId:null,compareShown:false,search:"",activeSuggestion:0,fromDemo:true,freeProfile:null,objective:null};
 const navigationTrail=[];
 const routePositions=new Map();
 const esc=s=>String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
@@ -138,14 +138,14 @@ function rankFor(liquidIndex,moodId,momentId,override={}){
  });
  return {liquid,mood,moment:momentById(momentId),objective:goal,items:selected};
 }
-function renderAbstractAtom(atom,rank){
+function renderAbstractAtom(atom,rank,hideCredit=false){
  const originalRecord=window.RTA_ATLAS_PHOTOS?.[atom.id];
  const local=window.RTA_ATLAS_LOCAL_PHOTOS?.[atom.id];
- const record=originalRecord&&{...originalRecord,src:local?.src||originalRecord.src,credit:originalRecord.credit+(local?.provenance==="exact-source-copy"?" · copie locală":"")};
+ const record=local||originalRecord;
  if(!record)return '<div class="atlas-missing-photo">Fotografie verificată încă indisponibilă pentru '+esc(atom.short)+'</div>';
  return '<figure class="atlas-product-photo" data-photo-model="'+esc(atom.id)+'">'+
   '<img src="'+esc(record.src)+'" loading="lazy" decoding="async" alt="'+esc(atom.short)+' — fotografie de produs" />'+
-  '<figcaption><a href="'+esc(record.ref)+'" target="_blank" rel="noopener noreferrer" title="Fotografie reală: '+esc(record.credit)+'">FOTO: '+esc(record.credit)+' ↗</a></figcaption>'+
+  (hideCredit?'':'<figcaption><a href="'+esc(record.ref)+'" target="_blank" rel="noopener noreferrer" title="Fotografie reală: '+esc(record.credit)+'">FOTO: '+esc(record.credit)+' ↗</a></figcaption>')+
   '</figure>';
 }
 function renderCoil(config){
@@ -199,16 +199,16 @@ function renderResult(item,liquid){
  const variants=core.visiblePicks(item.builds),count=variants.length;
  return '<article class="result-card" data-atom="'+esc(item.id)+'">'+
  '<div class="card-main">'+
- '<div class="atom-portrait">'+renderAbstractAtom(item.atom,item.position)+'<span>STUDIU VIZUAL · SCHEMATIC</span></div>'+
+ '<button type="button" class="atom-portrait atom-photo-action" data-expand="'+esc(item.id)+'" aria-label="Selectează '+esc(item.atom.short)+'">'+renderAbstractAtom(item.atom,item.position,true)+'</button>'+
  '<div class="card-body"><span class="card-overline">0'+item.position+' / '+esc(item.position===1?"POTRIVIREA CONTEXTUALĂ PRINCIPALĂ":"O ALTĂ INTERPRETARE")+'</span>'+
- '<h3>'+esc(item.atom.short)+'</h3>'+
- '<p>'+esc(vapeDescription(best,liquid))+'</p>'+
- '<div class="best-config"><span>'+(best.peer?'PRIMA ALEGERE':'BEST BUILD')+'</span> · '+esc(best.peer?core.preferredCoils.title:buildString(best))+'</div>'+
- '<div class="sensory-tokens">'+strengths+'</div></div>'+
+ '<h3><button type="button" class="atom-name-action" data-expand="'+esc(item.id)+'">'+esc(item.atom.short)+'</button></h3>'+
+ (selected?'<p>'+esc(vapeDescription(best,liquid))+'</p>':'')+
+ (selected?'<div class="best-config"><span>'+(best.peer?'PRIMA ALEGERE':'BEST BUILD')+'</span> · '+esc(best.peer?core.preferredCoils.title:buildString(best))+'</div>'+
+ '<div class="sensory-tokens">'+strengths+'</div>':'')+'</div>'+
  '<div class="card-side"><span class="card-rank">0'+item.position+'</span>'+
  '<button type="button" class="open-builds" data-expand="'+esc(item.id)+'" aria-expanded="'+String(selected)+'" aria-controls="detail-'+esc(item.id)+'">'+(selected?'Închide buildurile':'Vezi '+count+' builduri și diferențele')+' <span aria-hidden="true">'+(selected?'−':'+')+'</span></button></div></div>'+
  '<div class="card-detail" id="detail-'+esc(item.id)+'"'+(selected?'':' hidden')+'>'+
- '<p class="detail-intro"><strong>'+esc(evidence.label)+'.</strong> Configurațiile sunt ordonate pentru '+esc(liquid.name)+' în contextul ales; experiența ta directă primează unde există un test relevant.</p>'+
+ '<button type="button" class="module-link" data-k1-open="'+esc(item.id)+'">Fișa atomizorului ↗</button><p class="detail-intro"><strong>'+esc(evidence.label)+'.</strong> Configurațiile sunt ordonate pentru '+esc(liquid.name)+' în contextul ales; experiența ta directă primează unde există un test relevant.</p>'+
  '<div class="detail-grid">'+variants.map((b,i)=>renderBuild(b,i+1,liquid)).join("")+'</div>'+
  comparisonGraphic(variants.map(b=>({label:core.wires[b.config.wire].name+' / '+core.coilLabel(b.config),result:b})),'Cum diferă configurațiile din cele trei poziții')+
  '<div class="watchlist"><div class="watch-item"><b>01 / De urmărit — din experiența ta</b><p>'+esc(watchInternal(item))+'</p></div>'+
@@ -243,6 +243,7 @@ function updateSceneMatch(result){
  atom.textContent=build?(item.atom?.short||item.id):"Context indisponibil";
  detail.textContent=build?compactBuild(build):"Alege alt context.";
  detail.title=build?buildString(build)+" · "+setupSummary(build):"";
+ detail.hidden=!item||state.expandedId!==item.id;
 }
 function scrollToBest(){
  const target=element("resultCards")?.querySelector(".result-card")||element("resultsSection");
@@ -268,21 +269,20 @@ function renderResults(){
  element("pageLiquid").classList.toggle("is-awaiting-liquid",awaiting);
  element("matchButton").disabled=awaiting;
  element("liquidTitle").innerHTML=awaiting?'Alege lichidul.<br><em>Apoi configurația.</em>':'Lichidul tău.<br><em>9 configurații.</em>';
- if(awaiting){box.innerHTML='';element("resultsSummary").textContent='Alege întâi lichidul din catalog.';element("resultCounter").textContent='—';updateSceneMatch(null);return;}
+ if(awaiting){if(element('liquidComparison'))element('liquidComparison').hidden=true;box.innerHTML='';element("resultsSummary").textContent='Alege întâi lichidul din catalog.';element("resultCounter").textContent='—';updateSceneMatch(null);return;}
  const result=compose(state.liquidIndex,state.mood,state.moment,{liquid:currentLiquid(),objective:state.objective});
  if(!result){
   box.innerHTML='<div class="empty-results">Nu avem suficiente date pentru acest context. Selectează alt lichid sau altă stare.</div>';
   updateSceneMatch(null);
   return;
  }
- if(state.expandedId===null&&result.items.length&&!window.matchMedia?.("(max-width:760px)").matches)state.expandedId=result.items[0].id;
- if(state.expandedId&&!result.items.some(x=>x.id===state.expandedId))
-  state.expandedId=result.items[0]?.id||null;
+ if(state.expandedId&&!result.items.some(x=>x.id===state.expandedId)){
+  state.expandedId=null;state.compareShown=false;}
  element("resultsSummary").textContent=liquidName(result.liquid)+" · "+result.mood.name+" · "+result.moment.name+" · "+(window.RTA_ATLAS_CONTEXT.goals.find(g=>g[0]===result.objective)?.[1]||result.objective)+
  " · ordonare contextuală din "+atoms.length+" profiluri calculate.";
  element("resultCounter").textContent="TOP 3 · 3 × 3";
  box.innerHTML=result.items.map(x=>renderResult(x,result.liquid)).join("");
- if(element('liquidComparison'))element('liquidComparison').innerHTML=comparisonGraphic(result.items.map(x=>({label:x.atom.short,result:x.builds[0]})),'Cum diferă cele trei atomizoare');
+ if(element('liquidComparison')){element('liquidComparison').hidden=!state.compareShown;element('liquidComparison').innerHTML=comparisonGraphic(result.items.map(x=>({label:x.atom.short,result:x.builds[0]})),'Cum diferă cele trei atomizoare');}
  updateSceneMatch(result);
  if(state.route==='liquid'&&window.requestAnimationFrame)window.requestAnimationFrame(revealSelectedChips);
 }
@@ -295,7 +295,7 @@ function renderMoodMoment(){
 }
 function selectLiquid(index,manual=true){
  if(!Number.isInteger(index)||!catalog[index])return false;
- state.freeProfile=null;state.liquidIndex=index;state.fromDemo=!manual;state.expandedId=null;
+ state.freeProfile=null;state.liquidIndex=index;state.fromDemo=!manual;state.expandedId=null;state.compareShown=false;
  element("liquidSearch").value=manual?liquidName(catalog[index]):'';
  element("selectedLiquid").innerHTML=manual?'<span class="check" aria-hidden="true">✓</span><span><b>'+esc(liquidName(catalog[index]))+'</b> · ales de tine</span>':'<span>Caută și alege lichidul tău din cele '+catalog.length+'. Rezultatele apar după alegere.</span>';
  if(manual&&window.RTA_ATLAS_SEARCH)element("selectedLiquid").insertAdjacentHTML("beforeend",window.RTA_ATLAS_SEARCH.sourceNote(catalog[index]));
@@ -314,14 +314,14 @@ function setObjective(id){
  if(element('resultCards'))renderResults();return true;
 }
 function setFreeProfile(input){
- const free=window.RTA_ATLAS_CONTEXT.profile(input);if(!free)return false;state.freeProfile=free;state.fromDemo=false;state.expandedId=null;
+ const free=window.RTA_ATLAS_CONTEXT.profile(input);if(!free)return false;state.freeProfile=free;state.fromDemo=false;state.expandedId=null;state.compareShown=false;
  if(element('liquidSearch')){element('liquidSearch').value='';element('selectedLiquid').innerHTML='<span class="check" aria-hidden="true">◎</span><span><b>'+esc(free.name)+'</b> · '+(free.sourceReview?'profil din review':'profil declarat')+' / '+esc(free.class)+'</span>';closeSuggestions();drawScene();renderResults();}
  return true;
 }
 function setContext(changes){
  if(changes.mood&&!moodById(changes.mood)||changes.moment&&!momentById(changes.moment))return false;
  if(changes.mood)state.mood=changes.mood;if(changes.moment)state.moment=changes.moment;
- state.expandedId=null;renderMoodMoment();renderResults();
+ state.expandedId=null;state.compareShown=false;renderMoodMoment();renderResults();
  window.RTA_ATLAS_MODULES?.show(state.route);return true;
 }
 function renderSuggestions(){
@@ -376,10 +376,10 @@ function init(){
   const d=target.dataset;
   if(d.route){ev.preventDefault();route(d.route);return;}
   if(d.goBest!=null){scrollToBest();return;}
-  if(d.compareAtoms!=null){const graph=element('liquidComparison'),header=document.querySelector('.mast');if(graph)window.scrollTo({top:Math.max(0,window.scrollY+graph.getBoundingClientRect().top-(header?.getBoundingClientRect().height||60)-12),behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return;}
+  if(d.compareAtoms!=null){state.compareShown=true;const graph=element('liquidComparison'),header=document.querySelector('.mast');if(graph){graph.hidden=false;window.scrollTo({top:Math.max(0,window.scrollY+graph.getBoundingClientRect().top-(header?.getBoundingClientRect().height||60)-12),behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});}return;}
   if(d.liquid!=null){selectLiquid(Number(d.liquid));return;}
-  if(d.mood){state.mood=d.mood;state.expandedId=null;renderMoodMoment();renderResults();return;}
-  if(d.moment){state.moment=d.moment;state.expandedId=null;renderMoodMoment();renderResults();return;}
+  if(d.mood){state.mood=d.mood;state.expandedId=null;state.compareShown=false;renderMoodMoment();renderResults();return;}
+  if(d.moment){state.moment=d.moment;state.expandedId=null;state.compareShown=false;renderMoodMoment();renderResults();return;}
   if(d.expand){state.expandedId=state.expandedId===d.expand?"":d.expand;renderResults();}
  });
  if(!window.RTA_ATLAS_SEARCH_UI){
@@ -421,7 +421,7 @@ function init(){
  });
  }
  element("matchButton").addEventListener("click",()=>{
-  state.expandedId=null;renderResults();
+  state.expandedId=null;state.compareShown=false;renderResults();
   scrollToBest();
  });
  element('atlasBack')?.addEventListener('click',()=>{if(navigationTrail.length){window.history.back();}else{route('home',false);window.history.replaceState(null,'','#home');}});
