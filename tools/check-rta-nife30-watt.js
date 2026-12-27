@@ -15,7 +15,7 @@ assert.equal(c.nife30Watt.power,12);
 assert.equal(c.nife30Watt.wrapsObserved,7);
 assert.deepEqual(Object.keys(c.nife30Watt.chipsets),['dicodes','yihi','arc1','dna']);
 assert.equal(all.find(w=>w.id==='nife30').wattNiFe30.powerW,12);
-const gt=c.defaultConfig('gtr'),klp=c.defaultConfig('klp'),other=c.defaultConfig('415');
+const gt=c.config('gtr',{wire:'nife30'}),klp=c.defaultConfig('klp'),other=c.defaultConfig('415');
 assert.equal(gt.regime,'tc');assert.equal(gt.power,16);assert.equal(gt.temp,230);
 assert.equal(klp.regime,'tc');assert.equal(klp.wraps,7);assert.equal(klp.power,13);assert.equal(klp.temp,230);
 assert.equal(other.regime,'tc');
@@ -34,7 +34,7 @@ for(const id of Object.keys(c.nife30Watt.chipsets)){
 }
 assert.equal(c.config('gtr',{wire:'nife30',regime:'watt'}).power,12);
 assert.equal(c.modeFor(tc),'tc');
-assert.equal(c.personalPreference(tc).tier,1,'Original TC preference must remain');
+assert.equal(c.personalPreference(tc).tier,2,'Preserve the TC alternative after the new K1 pair');
 assert.equal(c.analyze(tc,sample,'complete').partialEvidence.length,1,'TC evidence must remain');
 const invalid=c.config('gtr',{...gt,regime:'watt',power:12,chipset:'made-up'});
 assert.equal(invalid.chipset,'','Invalid chipset is not claimed as supported');

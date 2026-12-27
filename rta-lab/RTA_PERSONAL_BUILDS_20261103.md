@@ -1,5 +1,8 @@
 # RTA Lab — Builduri personale actualizate 03.11.2026
 
+> **27.12.2026 · [Preferințe actuale GT One și GTR](RTA_UPDATE_20261227.md)**
+> 01 · K1 28 sau 29 GA cu 6 spire. 02 · Dicodes NiFe30 TCR 320 cu 7 spire sau Zivipf NiFe52 TCR 310 cu 6 spire în TC. 03 · K1 28 sau 29 GA cu 5 spire. Variantele fiecărei poziții sunt la egalitate. Această ordine are prioritate pentru cele două modele, inclusiv în tabelul de pe prima pagină. Păstrează observațiile istorice și inventarul din 22 decembrie.
+
 > **08.11.2026 — COMPLETARE EXPLICITĂ CONTACT / SPACED:** registrul prioritar este `RTA_COIL_STYLE_CURRENT_20261108.md`. Pentru **GT One 29/5 K1** și **GTR 29/5–6 K1**: **SPACED**. Pentru **KLP K1 29/6**: **SPACED preferat** la proba contextuală din 01.11 (13 W, Aerokon ≈1 mm, coil–air 1,8 mm), dar **CONTACT admis**. Pentru **KX K1 29/6** și **Prime K1 29/5 ori 6**: **CONTACT SAU SPACED**, fără montaj curent și fără A/B individual afirmate. Pentru **Muted+**: **NiFe30/6 SPACED** sau **NiFe52/6 SPACED** (prioritare), apoi **K1 28/6 CONTACT**. Pentru NiFe pe GTR/KLP/KX/Prime și alte builduri care nu au o declarație directă: **TIP NECONFIRMAT**. Selectarea manuală a tipului în Lab nu este dovadă nouă de montaj.
 
 > **07.11.2026 — ACTUALIZARE DE PROPRIETATE, NU DE BUILD:** 415 Cool și Kayfun Mini V3 sunt **vândute**; opțiunile lor de sârmă de mai jos devin exclusiv **istorice**. Kayfun Prime a crescut de la 2 la **3 exemplare**, cel nou fiind explicit **Prime SE**. Taifun **GAIA RBA (Boro)** este nou deținut, dar încă fără build personal sau evaluări. Nu inventa configurații noi și nu altera cele patru Muted+ (3× profil tutun/NET simplu, 1× profil complex). Situație completă: `RTA_COLLECTION_STATUS_20261019.md`.

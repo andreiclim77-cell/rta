@@ -53,3 +53,18 @@ assert.ok(/K1 Clapton/.test(order[2]),"Specialist Clapton remains in 415 Explore
 assert.ok(/NiFe30\/7/.test(html)&&/NiFe52\/6/.test(html));
 assert.ok(/K1 28 GA/.test(html)&&/6 spire/.test(html));
 console.log("415 COOL PASS: final V10 overlays keep NiFe30/7 = NiFe52/6 first, K1 28/6 next, and all unrelated families intact.");
+
+// Exercise the effective rule after all V10 overlays, including the final explorer.
+for(const id of ["gtone","gtr"]){
+ input.value=id;
+ vm.runInContext("renderAtomExplorer()",env);
+ const view=target.innerHTML.split('class="explorer-builds explorer-builds-five">')[1]||"";
+ assert.ok(view.includes(">1A<"));
+ assert.ok(view.includes(">1B<")&&view.includes('data-preference="2"')&&view.includes('data-preference="3"'));
+ assert.ok(view.includes("Dicodes NiFe30 · TCR 320 · 7 spire")&&view.includes("Zivipf NiFe52 · TCR 310 · 6 spire"));
+ for(const wire of ["k128","k129"]){
+  const pair=vm.runInContext(`(()=>{const a=ATOMS.find(x=>x.id==="${id}"),w=WIRES.find(x=>x.id==="${wire}");return [buildRule(a,w),buildOutput(a,w,{class:"Tutun simplu",tags:[],name:"QA"})]})()`,env);
+  assert.equal(pair[0].wraps,6);assert.equal(pair[1].wraps,"6");
+  assert.ok(view.includes("K1 "+wire.slice(2)+" GA · 5 spire"));
+ }
+}

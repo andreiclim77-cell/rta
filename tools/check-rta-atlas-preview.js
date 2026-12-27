@@ -75,6 +75,11 @@ for(const i of samples){
      same.add(c.wire+"-"+c.wraps);
     }
     assert.equal(same.size,3,"Do not repeat identical builds");
+    const variants=lib.RTA_SENSORY_CORE.visiblePicks(atom.builds);
+    if(["gtone","gtr"].includes(atom.id)){
+     assert.deepEqual([...variants].map(x=>x.personalPreference.tier),[1,1,2,2,3,3]);
+     assert.equal(new Set(variants.map(x=>x.config.wire+"/"+x.config.wraps)).size,6);
+    }else assert.equal(variants.length,3);
    }
    for(let k=1;k<result.items.length;k++)
      assert.ok(result.items[k-1].score>=result.items[k].score,"Context ranking must be ordered, no random third");

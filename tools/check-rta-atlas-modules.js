@@ -47,8 +47,9 @@ for(const id of Object.keys(m.historicalInventory)){
 // BEFORE an explicit liquid selection. User-confirmed preference order cannot be randomized.
 for(const id of Object.keys(m.historicalInventory)){
  m.selectAtom(id);const top=m.buildLeads(id);
- assert.equal(top.length,3,id+' must have exactly three top builds');
- assert.equal(new Set(top.map(x=>x.config.wire)).size,3,id+' top builds must use distinct owned wire materials');
+ const count=["gtone","gtr"].includes(id)?4:3;
+ assert.equal(top.length,count,id+' must list every distinct priority material');
+ assert.equal(new Set(top.map(x=>x.config.wire)).size,count,id+' top builds must use distinct owned wire materials');
  for(const lead of top){
   assert.equal(lead.config.atom,id);
   assert.ok(c.permitted(id,lead.config.wire,lead.config.wraps),id+' invalid wire/wraps');
@@ -67,11 +68,11 @@ assert.equal(dvarwFlLead.config.wraps,5);
 assert.equal(dvarwFlLead.source,'model','Do not mislabel dedicated FL Clapton specialist as user-controlled A/B');
 const expectedPersonal={
  "415":[['nife30',7],['nife52',6],['k128',6]],
- gtr:[['nife30',7],['nife52',6],['k129',6]],
+ gtr:[['k128',6],['k129',6],['nife30',7]],
  klp:[['nife30',7],['nife52',6],['k129',6]],
  kprime:[['nife30',7],['nife52',6],['k129',5]],
  kx:[['nife30',7],['nife52',6],['k129',6]],
- gtone:[['k129',5]],muted:[['nife30',7],['nife52',6],['k128',6]],
+ gtone:[['k128',6],['k129',6]],muted:[['nife30',7],['nife52',6],['k128',6]],
  dvarwcl:[['k128',6]],dvarwfl:[['k128',6]],
  asylum:[['k128',6]],kv3:[['k128',6],['k129',6]]
 };
@@ -126,7 +127,7 @@ const geometry=w.RTA_K1_GEOMETRY;
 assert.equal(geometry.rows.length,15,'Every active model, including separate Boro, must appear in the technical register');
 assert.equal(geometry.rows.filter(row=>row.unmodeled).length,2,'GAIA and V7+ have no classic models');
 assert.equal(geometry.byId.gaia.id,'gaia');
-const expectedPairs={kprime:[6,6],klp:[5,5],kx:[5,6],gtone:[5,5],gtr:[6,6],gaia:[6,6],dvarwcl:[6,5],dvarwfl:[6,5],muted:[6,6],diplomat:[5,6],pmfree:[5,6],pmstd:[5,6],byka:[5,5],minister:[5,6]};
+const expectedPairs={kprime:[6,6],klp:[5,5],kx:[5,6],gtone:[6,6],gtr:[6,6],gaia:[6,6],dvarwcl:[6,5],dvarwfl:[6,5],muted:[6,6],diplomat:[5,6],pmfree:[5,6],pmstd:[5,6],byka:[5,5],minister:[5,6]};
 assert.equal(geometry.byId.gaia.variants[0].label,'TOP personal');
 assert.ok(geometry.byId.gaia.variants.every(x=>x.spacing==='neconfirmat'));
 assert.ok(m.comparePersonal().includes('TH de corp')&&m.comparePersonal().includes('dulceața'));
@@ -145,16 +146,41 @@ for(const platform of w.RTA_ATLAS_COLLECTION.activeAtoms){
  m.selectAtom(platform.id);
  const before=m.buildLeads(),four=m.fourBuildLeads(),reference=geometry.byId[platform.id],pair=m.geometryPair(platform.id);
  const survivors=before.filter(x=>!['k128','k129','k1clap'].includes(x.config.wire));
- assert.equal(four.length,1+survivors.length,platform.id+' must show only 01 and surviving non-K1 positions');
+ const isTaifun=['gtone','gtr'].includes(platform.id);
+ if(isTaifun){
+  assert.deepEqual([...before].map(x=>x.config.wire+':'+x.config.wraps),['k128:6','k129:6','nife30:7','nife52:6']);
+  for(const name of ['k128','k129','nife30','nife52']){
+   const matches=m.wireSavedBuilds(name).filter(x=>x.config.atom===platform.id&&x.origin==='reference');
+   assert.deepEqual([...matches].map(x=>x.config.wraps),name==='nife30'?[7]:name==='nife52'?[6]:[6,5]);
+  }
+  assert.equal(four.length,3);
+  assert.deepEqual([...four.slice(1)].map(x=>x.group.tier),[2,3]);
+  const all=[...pair,...four[1].options,...four[2].options];
+  assert.deepEqual(all.map(x=>x.config.wire+':'+x.config.wraps),['k128:6','k129:6','nife30:7','nife52:6','k128:5','k129:5']);
+  assert.deepEqual(all.map(x=>c.personalPreference(x.config).tier),[1,1,2,2,3,3]);
+  assert.deepEqual(all.map(x=>x.config.regime),['watt','watt','tc','tc','watt','watt']);
+  const payloads=[...m.materialPaths().matchAll(/data-atlas-build="([^"]+)"/g)].map(m=>JSON.parse(decodeURIComponent(m[1])));
+  assert.deepEqual(payloads,all.map(x=>JSON.parse(JSON.stringify(x.config))),'All six Taifun handoffs must be exact');
+  for(const {config} of all){
+   assert.ok(m.setConfig({wire:config.wire,wraps:config.wraps}));
+   for(const k of ['regime','power','temp','wraps','wire','spacing'])assert.equal(m.state.config[k],config[k],platform.id+' '+k);
+  }
+  assert.ok(m.setConfig({wire:'nife30'}));
+  assert.ok(m.setConfig({wire:'k128'}));
+  assert.equal(m.state.config.power,c.wireSetup(platform.id,'k128',6).power);
+  m.selectAtom(platform.id);
+ }else{
+  assert.equal(four.length,1+survivors.length,platform.id+' must show only 01 and surviving non-K1 positions');
+  assert.equal(JSON.stringify(four.slice(1)),JSON.stringify(survivors),'Non-K1 original order and data on '+platform.id);
+  assert.ok(four.slice(1).every(x=>!x.config.wire.startsWith('k1')),'No unrequested K1 repetition on '+platform.id);
+ }
  assert.equal(four[0].source,'geometry');
  assert.equal(four[0].config.wire,'k1'+reference.gauge);
  assert.equal(four[0].config.wraps,reference.wraps);
  assert.equal(four[0].config.coilMm,2.5);
  assert.equal(four[0].config.air,reference.air,'Airflow must match the engineering condition for '+platform.id);
- assert.equal(JSON.stringify(four.slice(1)),JSON.stringify(survivors),'Preserve order and data of only non-K1 historical positions on '+platform.id);
  assert.equal(JSON.stringify(m.buildLeads()),JSON.stringify(before),'Do not erase K1 personal/technical history from Wire Lab on '+platform.id);
- assert.equal(new Set(four.slice(1).map(x=>x.config.wire)).size,survivors.length,'Survivor materials must remain distinct on '+platform.id);
- assert.ok(four.slice(1).every(x=>!x.config.wire.startsWith('k1')),'No plain K1 or K1 Clapton after position 01 on '+platform.id);
+ assert.equal(new Set(four.slice(1).map(x=>x.config.wire)).size,four.length-1,'Survivor materials must remain distinct on '+platform.id);
  assert.ok(c.permitted(platform.id,four[0].config.wire,four[0].config.wraps));
  assert.equal(pair.length,2,platform.id+' must expose both K1 gauges inside position 01');
  for(let i=0;i<2;i++){
@@ -171,10 +197,10 @@ for(const platform of w.RTA_ATLAS_COLLECTION.activeAtoms){
  }
  const markup=m.materialPaths();
  assert.equal((markup.match(/class="material-path(?: [^"]*)?"/g)||[]).length,four.length,'Dynamic visible positions on '+platform.id);
- assert.equal((markup.match(/class="k1-dual-variant"/g)||[]).length,2,'Two dedicated K1 sections inside first card on '+platform.id);
+ assert.equal((markup.match(/class="k1-dual-variant"/g)||[]).length,isTaifun?6:2,'Both options in each paired position on '+platform.id);
  assert.ok((markup.match(/class="material-build-facts"/g)||[]).length>=2+survivors.length,'Both K1s and every surviving full fact set on '+platform.id);
  assert.ok((markup.match(/data-atlas-build=/g)||[]).length>=2+survivors.length,'Both K1s and every surviving exact Wire Lab handoff on '+platform.id);
- assert.ok(markup.includes('NOU · DOUĂ IPOTEZE K1'),'Do not claim an engineering guess is personal proof');
+ assert.ok(markup.includes(['gtone','gtr'].includes(platform.id)?'PRIMA ALEGERE PERSONALĂ · 6 SPIRE':'NOU · DOUĂ IPOTEZE K1'),'Do not claim an engineering guess is personal proof');
  assert.ok(markup.includes('Ø2,5 mm'),'Fixed 2.5mm diameter must be visible');
  assert.equal((markup.match(/Tipul spirelor:<\/b>/g)||[]).length,2,'Both 01A and 01B need a prominent style and evidence');
 }
@@ -195,7 +221,9 @@ for(let i=0;i<geometry.rows.length;i++){
  const row=geometry.rows[i],html=tableRows[i],old=row.unmodeled?[]:m.remainingBuildLeads(row.id);
  assert.equal((html.match(/class="k1-remaining-item"/g)||[]).length,old.length,row.id+' must show exactly its remaining historical non-K1 configurations');
  const after01=html.split('</td>')[1]||'';
- assert.ok(!/<strong>K1 (?:28|29|Clapton)/.test(after01),row.id+' must never repeat any K1 material in positions 02+');
+ if(['gtone','gtr'].includes(row.id)){
+  assert.match(after01,/Dicodes NiFe30 · TCR 320 · 7 spire.*Zivipf NiFe52 · TCR 310 · 6 spire.*K1 28 GA · 5 spire.*K1 29 GA · 5 spire/);
+ }else assert.ok(!/<strong>K1 (?:28|29|Clapton)/.test(after01),row.id+' must never repeat any K1 material in positions 02+');
  for(let k=0;k<old.length;k++)assert.ok(after01.includes('class="k1-position-num">'+String(k+2).padStart(2,'0')+'</span>'),row.id+' must number remaining slots without gaps');
 }
 assert.ok(overview.includes('Triangularea')||overview.includes('triangularea'));
@@ -228,20 +256,27 @@ m.setConfig({wire:'nife30'});assert.equal(m.state.config.wraps,7);assert.equal(c
 const before=JSON.stringify(m.state.config);assert.equal(m.setConfig({wraps:5}),false);assert.equal(JSON.stringify(m.state.config),before);
 
 m.selectAtom('gtr');
+assert.equal(m.state.config.wire,'k128');
+assert.equal(m.state.config.wraps,6);
+assert.equal(c.personalPreference(m.state.config).tier,1);
+assert.ok(m.setConfig({wire:'k129'}));
+assert.equal(m.state.config.wraps,6);
+assert.equal(c.personalPreference(m.state.config).tier,1);
+assert.ok(m.setConfig({wire:'nife30'}));
 assert.equal(m.state.config.wire,'nife30');
 assert.equal(m.state.config.wraps,7,'New GTR Dicodes default must have seven wraps');
 assert.equal(m.state.config.temp,230);
 assert.equal(m.state.config.power,16);
-assert.equal(c.personalPreference(m.state.config).tier,1);
+assert.equal(c.personalPreference(m.state.config).tier,2);
 assert.equal(m.setConfig({wraps:6}),true,'NiFe30/6 stays available only by explicit selection for historical comparison');
 assert.equal(m.state.config.wraps,6);
-assert.equal(c.personalPreference(m.state.config).tier,2,'Historical 6-wrap coil is not the preferred GTR choice');
+assert.equal(c.personalPreference(m.state.config).tier,4,'Historical 6-wrap coil is not the preferred GTR choice');
 assert.equal(m.setConfig({wraps:7}),true);
 assert.equal(m.state.config.wraps,7);
-assert.equal(c.personalPreference(m.state.config).tier,1);
+assert.equal(c.personalPreference(m.state.config).tier,2);
 assert.equal(m.setConfig({wire:'nife52'}),true);
 assert.equal(m.state.config.wraps,6);
-assert.equal(c.personalPreference(m.state.config).tier,1);
+assert.equal(c.personalPreference(m.state.config).tier,2);
 const gtr52=JSON.stringify(m.state.config);
 assert.equal(m.setConfig({wraps:7}),false,'NiFe52/7 must never be enabled');
 assert.equal(JSON.stringify(m.state.config),gtr52);
@@ -284,7 +319,7 @@ assert.equal(legacy.units[0].saved,null);assert.equal(legacy.units[0].draft.atom
 assert.equal(m.clSnapshot({getItem:()=>'{malformed'}).available,false);assert.equal(m.clSnapshot({getItem:()=>{throw new Error('blocked');}}).available,false);
 assert.equal(m.clSnapshot(null).available,false);
 m.selectAtom('gtr');let stress=0;
-for(let i=0;i<w.RTA_LIQUIDS.length;i++){a.state.liquidIndex=i;const result=m.contextual();assert.equal(result.builds.length,3);assert.equal(result.config.atom,'gtr');stress++;}
+for(let i=0;i<w.RTA_LIQUIDS.length;i++){a.state.liquidIndex=i;const result=m.contextual();assert.equal(result.builds.length,3);assert.equal(result.config.atom,'gtr');assert.deepEqual([...c.visiblePicks(result.builds)].map(x=>c.taifun.tier(x.config)),[1,1,2,2,3,3]);stress++;}
 assert.equal(stress,700);assert.equal(JSON.stringify([w.RTA_CORE.atoms,w.RTA_LIQUIDS,c.observations,c.personalPreferences]),original,'Adapters must preserve all canonical data');
 const duel=w.RTA_ATLAS_DUEL;
 const base=c.config('klp',{wire:'nife30',wraps:7,power:16,temp:230});
@@ -324,7 +359,7 @@ assert.equal(m.wireSavedBuilds('nife30')[0].config.wraps,7);
 assert.ok(m.wireSavedBuilds('nife30').some(x=>x.config.atom==='muted'&&x.config.wraps===7&&x.config.spacing==='spaced'),'Muted+ current seven-SPACED preset must appear');
 assert.ok(c.variants('muted').some(x=>x.wire==='nife30'&&x.wraps===6),'Muted+ historical NiFe30/6 must remain selectable');
 assert.equal(m.wireSavedBuilds('nife52')[0].config.wraps,6);
-m.state.wireChosen=true;m.state.atom='gtr';m.state.config=c.defaultConfig('gtr');
+m.state.wireChosen=true;m.state.atom='gtr';m.state.config=c.config('gtr',{wire:'nife30'});
 const countStages=[
  [{wrapsConfirmed:false,objective:null,family:null,liquidIndex:null},1,8],
  [{wrapsConfirmed:true,objective:null,family:null,liquidIndex:null},2,6],

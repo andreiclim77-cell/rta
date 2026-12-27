@@ -56,8 +56,8 @@ for(const [atom,wire,wraps,mode,selection] of [
  assert.ok(api.coilLabel(api.config(atom,{wire,wraps})).includes(selection==="unspecified"?"contact sau spaced":selection==="contact"?"contact":"spaced")||mode==="unknown",`style label ${atom}`);
 }
 assert.equal(api.config("gtr",{wire:"k129",wraps:5,spacing:"contact"}).spacing,"contact","explicit manual choice survives the config round trip");
-assert.equal(api.personalPreference(api.config("gtone",{wire:"k129",wraps:5,spacing:"contact"})),null,"personal spaced observation must not endorse contact");
-assert.equal(api.personalPreference(api.config("gtone",{wire:"k129",wraps:5,spacing:"spaced"}))?.tier,1,"personal spaced observation remains prioritized");
+assert.equal(api.personalPreference(api.config("gtone",{wire:"k129",wraps:5,spacing:"contact"})).tier,3,"the preference concerns gauge and wraps, not a new contact observation");
+assert.equal(api.personalPreference(api.config("gtone",{wire:"k129",wraps:5,spacing:"spaced"}))?.tier,3,"29/5 is now a third choice");
 assert.ok(fs.readFileSync(path.join(root,"RTA_COIL_STYLE_CURRENT_20261108.md"),"utf8").includes("SPACED preferat"),"new canonical registry must be in repository");
 // New 27.11.2026 global NiFe TC geometry; historical /6 can still be selected explicitly.
 for(const atom of atoms){
@@ -100,7 +100,12 @@ for(const atom of atoms){
  }
  const ordered=api.rankBuilds(atom.id,sample,"complete");
  assert.equal(ordered.length,models.length);
- for(let i=1;i<ordered.length;i++)assert.ok(ordered[i-1].rankScore>=ordered[i].rankScore);
+ const taifunFirst=["gtone","gtr"].includes(atom.id);
+ if(taifunFirst)assert.deepEqual([...ordered.slice(0,2)].map(x=>x.config.wire).sort(),["k128","k129"]);
+ for(let i=1;i<ordered.length;i++){
+  if(taifunFirst&&[2,4,6].includes(i))continue; // Three personal pairs, ranks within a pair remain contextual
+  assert.ok(ordered[i-1].rankScore>=ordered[i].rankScore);
+ }
  const picks=api.matchLiquids(base,catalog,"complete");
  assert.equal(picks.length,620,"Catalog truncated "+atom.id);
  assert.equal(new Set(picks.map(x=>x.index)).size,620);
@@ -202,10 +207,32 @@ assert.equal(api.personalPreference({atom:"muted",wire:"nife30",wraps:7}).tier,1
 assert.equal(api.personalPreference({atom:"muted",wire:"nife52",wraps:6}).tier,1);
 assert.equal(api.config("muted",{wire:"nife30"}).wraps,7);
 assert.equal(api.config("muted",{wire:"nife30"}).temp,230,"Historical /6 210°C does not automatically transfer to /7");
-assert.equal(api.defaultConfig("gtone").wire,"k129");
-assert.equal(api.defaultConfig("gtone").wraps,5);
-assert.equal(api.personalPreference({atom:"gtone",wire:"k129",wraps:5}).tier,1);
-assert.equal(api.personalPreference({atom:"gtone",wire:"k129",wraps:6}).tier,2);
+for(const atom of ["gtone","gtr"]){
+ const initial=api.defaultConfig(atom);
+ assert.deepEqual([initial.wire,initial.wraps,initial.regime,initial.spacing,initial.air],["k128",6,"watt","spaced",atom==="gtr"?"both":"single12"]);
+ const presets=api.personalSetups(atom);
+ assert.deepEqual([...presets].map(x=>[x.wire,x.wraps,x.atom]),[["k128",6,atom],["k129",6,atom],["nife30",7,atom],["nife52",6,atom],["k128",5,atom],["k129",5,atom]]);
+ for(const wire of ["k128","k129"]){
+  const cfg=api.config(atom,{wire});
+  assert.equal(cfg.wraps,6);
+  assert.equal(api.personalPreference(cfg).tier,1);
+  assert.equal(api.personalPreference({...cfg,spacing:"contact"}).tier,1);
+  assert.equal(api.config(atom,{wire,wraps:5}).wraps,5);
+  assert.equal(api.personalPreference(api.config(atom,{wire,wraps:5}))?.tier,3);
+ }
+ for(const goal of ["complete","layers","th","body","tobacco","smooth"]){
+  const order=api.rankBuilds(atom,sample,goal);
+  assert.deepEqual([...order.slice(0,2)].map(x=>x.config.wire+"/"+x.config.wraps).sort(),["k128/6","k129/6"]);
+  assert.deepEqual([...order.slice(2,4)].map(x=>x.config.wire+"/"+x.config.wraps).sort(),["nife30/7","nife52/6"]);
+  assert.deepEqual([...order.slice(4,6)].map(x=>x.config.wire+"/"+x.config.wraps).sort(),["k128/5","k129/5"]);
+  assert.deepEqual([...api.visiblePicks(api.preferencePicks(order))].map(x=>x.personalPreference.tier),[1,1,2,2,3,3]);
+  assert.ok(order.filter(x=>x.config.wire==="nife30").every(x=>x.config.regime==="tc"));
+ }
+}
+assert.equal(api.analyze({atom:"gtone",wire:"k129",wraps:6,spacing:"spaced"},sample).anchors.length,0);
+assert.ok(api.analyze({atom:"gtone",wire:"k129",wraps:6,spacing:"contact"},sample).anchors.length>0);
+assert.equal(api.personalPreference({atom:"gtone",wire:"k129",wraps:5}).tier,3);
+assert.equal(api.personalPreference({atom:"gtone",wire:"k129",wraps:6}).tier,1);
 assert.equal(api.personalPreference({atom:"gtone",wire:"k128",wraps:5}).tier,3);
 assert.equal(api.defaultConfig("dvarwcl").air,"triple06");
 for(const id of ["dvarwcl","dvarwfl"]){
@@ -239,10 +266,11 @@ for(const atom of ["klp","gtr","kx","kprime"]){
  const dicodesWraps=7;
  const a=api.personalPreference({atom,wire:"nife30",wraps:dicodesWraps});
  const b=api.personalPreference({atom,wire:"nife52",wraps:6});
- assert.equal(a.tier,1,atom);
- assert.equal(b.tier,1,atom);
- assert.equal(a.label,b.label,"Personal first-choice tie across different NiFe alloys");
- assert.equal(api.personalPreference({atom,wire:"k129",wraps:atom==="kprime"?5:6}).tier,2);
+ assert.equal(a.tier,atom==="gtr"?2:1,atom);
+ assert.equal(b.tier,atom==="gtr"?2:1,atom);
+ assert.equal(a.tier,b.tier,"Equal priority for both TC alloys");
+ if(atom==="gtr"){assert.match(a.label,/TCR 320 · 7/);assert.match(b.label,/TCR 310 · 6/);}else assert.equal(a.label,b.label);
+ assert.equal(api.personalPreference({atom,wire:"k129",wraps:atom==="kprime"?5:6}).tier,atom==="gtr"?1:2);
  const d={config:{atom,wire:"nife30",wraps:dicodesWraps},dimensions:{architecture:4,palate:4,harmony:4,energy:4},anchors:[],personalPreference:a};
  const e={...d,config:{atom,wire:"nife52",wraps:6},personalPreference:b};
  assert.equal(api.priority(d,"complete"),api.priority(e,"complete"),
@@ -254,19 +282,19 @@ assert.equal(api.defaultConfig("kx").wire,"nife30");
 assert.equal(api.defaultConfig("kx").wraps,7);
 assert.equal(api.defaultConfig("kprime").wire,"nife52");
 // GTR new preference is NiFe30/7 and NiFe52/6; legacy NiFe30/6 still works.
-const gtrTC=api.analyze("gtr",sample);
+const gtrTC=api.analyze({atom:"gtr",wire:"nife30",wraps:7},sample);
 assert.equal(gtrTC.config.wire,"nife30");
 assert.equal(gtrTC.config.wraps,7);
 assert.equal(gtrTC.config.temp,230);
 assert.equal(gtrTC.config.power,16);
-assert.equal(gtrTC.personalPreference.tier,1);
+assert.equal(gtrTC.personalPreference.tier,2);
 assert.equal(gtrTC.anchors.length,0,"7-wrap result is not a controlled same-liquid A/B");
 assert.equal(gtrTC.partialEvidence.length,1,"Keep 7-wrap report as partial evidence");
 assert.ok(gtrTC.pleasure.includes("coerență"));
 const gtrSix=api.analyze({atom:"gtr",wire:"nife30",wraps:6},sample);
 assert.ok(gtrSix.pleasure?.includes("magie"),"Retain historical NiFe30/6 sensory report");
-assert.equal(gtrSix.personalPreference.tier,2,"6-wrap still usable but not GTR first-choice");
-assert.equal(api.personalPreference({atom:"gtr",wire:"nife52",wraps:6}).tier,1);
+assert.equal(gtrSix.personalPreference.tier,4,"6-wrap still usable but not GTR first-choice");
+assert.equal(api.personalPreference({atom:"gtr",wire:"nife52",wraps:6}).tier,2);
 assert.equal(api.config("gtr",{wire:"nife52",wraps:6}).wraps,6);
 assert.equal(api.permitted("gtr","nife52",7),false);
 assert.ok(api.variants("gtr").some(v=>v.wire==="nife30"&&v.wraps===7));
@@ -293,7 +321,7 @@ assert.equal(clPairings[0].air,"triple06");
 assert.equal(clPairings[0].wraps,6);
 assert.equal(clPairings[1].air,"single12");
 assert.equal(clPairings[1].wraps,5);
-assert.equal(api.personalSetups("gtr").length,0,"CL pairings must not leak to other platforms");
+assert.equal(api.personalSetups("gtr").filter(x=>x.atom==="dvarwcl").length,0,"CL pairings must not leak to other platforms");
 const cl=api.analyze("dvarwcl",sample);
 const clSingle=api.analyze({atom:"dvarwcl",air:"single12"},sample);
 const clSingle5=api.analyze({atom:"dvarwcl",air:"single12",wire:"k128",wraps:5},sample);
@@ -386,7 +414,12 @@ vm.runInContext(fs.readFileSync(path.join(root,"sensory-ui.js"),"utf8"),sandbox)
 find("atomExplorer").value="gtr";
 doc.events.DOMContentLoaded();
 assert.ok(find("sensoryExplorer").innerHTML.includes("GTR"));
-assert.ok(find("sensoryExplorer").innerHTML.includes("coerență TC"),"GTR must show the new personal seven-wrap finding");
+assert.ok(find("sensoryExplorer").innerHTML.includes("Prima alegere · K1 28 sau 29 GA cu 6 spire"));
+find("sensoryExplorer").trigger("change",{target:{dataset:{sdField:"wire"},value:"nife30"}});
+assert.equal(sandbox.window.RTA_SENSORY_UI.configFor("gtr","explorer").wraps,7);
+assert.ok(find("sensoryExplorer").innerHTML.includes("coerență TC"),"GTR must show the seven-wrap finding on NiFe30");
+find("sensoryExplorer").trigger("change",{target:{dataset:{sdField:"wire"},value:"k129"}});
+assert.equal(sandbox.window.RTA_SENSORY_UI.configFor("gtr","explorer").wraps,6);
 // Three-zone navigation and landmarks must be present in both paths.
 function checkThreeZones(view){
  const html=find("sensory"+(view==="explorer"?"Explorer":"Main")).innerHTML;

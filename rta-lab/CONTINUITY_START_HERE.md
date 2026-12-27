@@ -1,5 +1,8 @@
 # RTA Lab — punct de intrare pentru orice conversație nouă
 
+> **27.12.2026 · [Preferințe actuale GT One și GTR](RTA_UPDATE_20261227.md)**
+> 01 · K1 28 sau 29 GA cu 6 spire. 02 · Dicodes NiFe30 TCR 320 cu 7 spire sau Zivipf NiFe52 TCR 310 cu 6 spire în TC. 03 · K1 28 sau 29 GA cu 5 spire. Variantele fiecărei poziții sunt la egalitate. Această ordine are prioritate pentru cele două modele, inclusiv în tabelul de pe prima pagină. Păstrează observațiile istorice și inventarul din 22 decembrie.
+
 > **22.12.2026 · Inventar și probe curente**
 > Începe cu [actualizarea din decembrie](RTA_UPDATE_20261222.md) și [inventarul](RTA_INVENTAR_20261222.json). Sursa aplicației este RTA_OWNERSHIP din data/core.js. În total sunt **15 platforme și 45 de atomizoare active**. Cele 43 RTA includ 4 Dvarw CL, 2 Dvarw FL, un BY-ka V7+ separat de V11 și 6 Prime (minimum 4 SE). Pe Dvarw CL și FL este confirmată preferința K1 28 GA cu 6 spire. Primele trei fișe CL se păstrează, iar CL 4 pornește fără montaj înregistrat. Sunt 2 GAIA și, separat, 2 moduri Dicodes Boro. GAIA **K1 28 GA / 6 spire / Ø2,5 mm cu cameră conică** este TOP personal. 29 GA / 6 rămâne alternativa testată, cu camera nespecificată. Tipul spirelor este neconfirmat. Numai cele 13 profiluri senzoriale documentate intră în topuri. Datele mai vechi de mai jos păstrează istoricul. Inventarul și observațiile din decembrie au prioritate.
 

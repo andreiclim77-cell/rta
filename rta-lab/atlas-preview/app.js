@@ -123,6 +123,7 @@ function rankFor(liquidIndex,moodId,momentId,override={}){
   // entry is never substituted with a second NiFe duplicate. Fill remaining
   // slots with the best contextual non-NiFe material.
   const candidates=core.rankBuilds(a.id,liquid,goal);
+  if(core.taifun.ids.includes(a.id))return {id:a.id,atom:atomById(a.id),score:a.score,position:i+1,builds:core.preferencePicks(candidates)};
   const picks=[],used=new Set();
   for(const item of candidates){
    if(used.has(item.config.wire))continue;
@@ -168,10 +169,12 @@ function renderCoil(config){
 }
 function renderBuild(result,rank,liquid){
  const cfg=result.config,w=core.wires[cfg.wire];
+ const tier=core.taifun.tier(cfg);
+ if(tier)rank=tier;
  const evidence=evidenceFor(result,liquid);
  const line=vapeDescription(result,liquid);
  return '<article class="build-card'+(rank===1?' build-lead':'')+'">'+
-  '<span class="build-badge">'+(rank===1?'01 · CEA MAI BUNĂ POTRIVIRE CALCULATĂ':'0'+rank+' · ALTERNATIVĂ CONTEXTUALĂ')+'</span>'+
+  '<span class="build-badge">'+(tier?'0'+tier+' · '+core.taifun.groups[tier-1].label.toUpperCase():rank===1?'01 · CEA MAI BUNĂ POTRIVIRE CALCULATĂ':'0'+rank+' · ALTERNATIVĂ CONTEXTUALĂ')+'</span>'+
   '<strong>'+esc(w.name)+' / '+esc(core.coilLabel(cfg))+'</strong>'+
   '<div class="build-visual">'+renderCoil(cfg)+'</div>'+
   '<div class="build-technical"><b>Insert:</b> '+esc(tech(cfg.atom).air.find(a=>a.id===cfg.air)?.label||"variabil")+'<br>'+
@@ -193,21 +196,21 @@ function renderResult(item,liquid){
  const best=item.builds[0],evidence=evidenceFor(best,liquid);
  const selected=state.expandedId===item.id;
  const strengths=qualities(best).map(s=>'<span class="sensory-token">'+esc(s)+'</span>').join("");
- const count=item.builds.length;
+ const variants=core.visiblePicks(item.builds),count=variants.length;
  return '<article class="result-card" data-atom="'+esc(item.id)+'">'+
  '<div class="card-main">'+
  '<div class="atom-portrait">'+renderAbstractAtom(item.atom,item.position)+'<span>STUDIU VIZUAL · SCHEMATIC</span></div>'+
  '<div class="card-body"><span class="card-overline">0'+item.position+' / '+esc(item.position===1?"POTRIVIREA CONTEXTUALĂ PRINCIPALĂ":"O ALTĂ INTERPRETARE")+'</span>'+
  '<h3>'+esc(item.atom.short)+'</h3>'+
  '<p>'+esc(vapeDescription(best,liquid))+'</p>'+
- '<div class="best-config"><span>BEST BUILD</span> · '+esc(buildString(best))+'</div>'+
+ '<div class="best-config"><span>'+(best.peer?'PRIMA ALEGERE':'BEST BUILD')+'</span> · '+esc(best.peer?core.taifun.title:buildString(best))+'</div>'+
  '<div class="sensory-tokens">'+strengths+'</div></div>'+
  '<div class="card-side"><span class="card-rank">0'+item.position+'</span>'+
  '<button type="button" class="open-builds" data-expand="'+esc(item.id)+'" aria-expanded="'+String(selected)+'" aria-controls="detail-'+esc(item.id)+'">'+(selected?'Închide buildurile':'Vezi '+count+' builduri și diferențele')+' <span aria-hidden="true">'+(selected?'−':'+')+'</span></button></div></div>'+
  '<div class="card-detail" id="detail-'+esc(item.id)+'"'+(selected?'':' hidden')+'>'+
  '<p class="detail-intro"><strong>'+esc(evidence.label)+'.</strong> Configurațiile sunt ordonate pentru '+esc(liquid.name)+' în contextul ales; experiența ta directă primează unde există un test relevant.</p>'+
- '<div class="detail-grid">'+item.builds.map((b,i)=>renderBuild(b,i+1,liquid)).join("")+'</div>'+
- comparisonGraphic(item.builds.map(b=>({label:core.wires[b.config.wire].name+' / '+core.coilLabel(b.config),result:b})),'Cum diferă cele trei builduri')+
+ '<div class="detail-grid">'+variants.map((b,i)=>renderBuild(b,i+1,liquid)).join("")+'</div>'+
+ comparisonGraphic(variants.map(b=>({label:core.wires[b.config.wire].name+' / '+core.coilLabel(b.config),result:b})),'Cum diferă configurațiile din cele trei poziții')+
  '<div class="watchlist"><div class="watch-item"><b>01 / De urmărit — din experiența ta</b><p>'+esc(watchInternal(item))+'</p></div>'+
  '<div class="watch-item market"><b>02 / De urmărit — din piață</b><p>'+(window.RTA_ATLAS_MARKET?.watch(liquid)||'Semnalul extern pentru acest setup este încă în cercetare. Nu inventăm consensul din review-uri; sursele vor fi legate numai după verificare.')+'</p></div></div>'+
  '<p class="detail-foot">Graficele și schemele sunt ilustrații tehnice. Nu sunt măsurători ale temperaturii, debitului, gustului sau procente ale plăcerii.</p></div></article>';

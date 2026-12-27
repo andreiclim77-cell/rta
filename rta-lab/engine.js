@@ -28,13 +28,15 @@ const escapeHtml = value => String(value ?? "")
  * - Ambele Claptonuri sunt fixe la 5 spire, Ø2,5 mm.
  * - NiFe30 Dicodes TCR320 = 7 spire global; NiFe52 Zivipf TCR310 = 6 spire pe Ø2,5 mm preset.
  */
-const BUILD_RULES = {
+// Keep the original airflow baseline for audit. Apply current personal
+// preferences before using the rules in V10 (cards, explorer and output).
+const AIRFLOW_BASELINES = {
   "415":      { k128: 5, k129: 6, reason: "Cele trei jeturi 3×0,9 mm cer mai multă acoperire pentru 29 GA; 28/5 rămâne alternativa round-wire mai plină." },
   "kprime":   { k128: 5, k129: 5, reason: "03.11.2026: după NiFe30/7 sau NiFe52/6, K1 29 GA / 5 ori 6 spire, contact sau spaced. 29/5 este defaultul V10; 29/6 rămâne alternativă, fără superioritate A/B universală." },
-  "gtone":    { k128: 5, k129: 5, reason: "03.11.2026: K1 29 GA / 5 spire spaced montat pe GT One și descris ca perfect, noul default. A/B istoric 12.10.2026: 29/6 contact > 28/5; nu îl șterge și nu îl transforma în regula actuală." },
+  "gtone":    { k128: 5, k129: 5, reason: "Istoric noiembrie · 29/5 SPACED apreciat. A/B anterior între 29/6 și 28/5." },
   "dvarwcl":  { k128: 6, k129: 5, reason: "Preferință principală: insert 3×0,6 mm + K1 28 GA / Ø2,5 / 6 spire pentru airflow multipunct și layering; alternativă bună validată personal: 1×1,2 mm + K1 28 GA / 5 spire. Se schimbă simultan și insertul, și numărul de spire; nu declara 1×1,2 inferior universal. 29 GA rămâne contextual." },
   "muted":    { k128: 6, k129: 6, reason: "03.11.2026: Muted+ Triple Air (1,2 mm jos, laterale minimum): prima familie NiFe30/7 spaced sau NiFe52/6 spaced, apoi K1 28 GA / 6 spire CONTACT. NiFe30/6 este montajul ISTORIC validat pe Arcana DNA60C; NiFe30/7 SPACED este presetul actual la 210°C; wattajul neprecizat. Excepție de la regula globală NiFe30/7; 29/6 numai alternativă tehnică." },
-  "gtr":      { k128: 5, k129: 6, reason: "03.11.2026: primele NiFe30/7 și NiFe52/6 în TC; alternative K1 29/5 sau 29/6 spaced pe canalele oblice duale. V10 alege 29/6 ca reper, fără a invalida 29/5." },
+  "gtr":      { k128: 5, k129: 6, reason: "Istoric noiembrie · alternative de 5 și 6 spire. Canale oblice." },
   "dvarwfl":  { k128: 6, k129: 5, reason: "Dvarw FL: insertul 3×0,6 mm este airflow-ul preferat personal. K1 28/6 a fost testat pe Balkan Milestone cu orizont mai larg, palat ≈25% mai bogat perceput și simultaneitate superioară față de FL 1×1,2/K1/6, cu TH doar puțin mai mic. Pe single 1×1,2, 28/5 rămâne alternativă." },
   "diplomat": { k128: 5, k129: 6, reason: "Diverterul multipunct este lat: 29/6 favorizează acoperirea, iar 28/5 este alternativa round-wire mai densă." },
   "kx":       { k128: 5, k129: 6, reason: "03.11.2026: prioritate NiFe30/7 ori NiFe52/6 în TC, apoi K1 29 GA / 6 spire spaced sau contact. Nu inventa A/B pe Kayfun X; Aerokon și poziția rămân variabile separate." },
@@ -46,6 +48,12 @@ const BUILD_RULES = {
   "kv3":      { k128: 6, k129: 6, reason: "Excepție validată practic: pe Kayfun Mini V3, K1 28 GA / Ø2,5 / 6 și K1 29 GA / Ø2,5 / 6 acoperă mai bine zona utilă de airflow decât variantele compacte." },
   "minister": { k128: 5, k129: 6, reason: "Diverterul lat cere 29/6 pentru acoperire; 28/5 limitează masa în camera mică." }
 };
+
+const taifunK1 = window.RTA_TAIFUN_K1;
+const BUILD_RULES = {...AIRFLOW_BASELINES};
+for (const id of taifunK1.ids) {
+  BUILD_RULES[id] = {k128: taifunK1.wraps, k129: taifunK1.wraps, reason: taifunK1.note};
+}
 
 const CONTACT_WIDTH_MM = {
   k128: { 5: "1,61", 6: "1,93" },
@@ -325,6 +333,11 @@ function buildOutput(atom, wire, liquid) {
     note: rule.reason
   };
 
+  if (taifunK1.applies(atom.id, wire.id)) {
+    output.status = "Prima alegere · " + taifunK1.title;
+    output.noteClass = "context";
+    return output;
+  }
   if (wire.id === "k128" && atomRule.k129 === 6) {
     output.status = "Alternativă round-wire";
     output.noteClass = "context";
@@ -681,6 +694,20 @@ function setObjective(value) {
   }
 }
 
+function legacyPosition(atom,wire,index) {
+  if (!taifunK1.ids.includes(atom.id)) return index+1;
+  if (taifunK1.applies(atom.id,wire.id)) return wire.id==="k128"?"1A":"1B";
+  return wire.id==="nife30"?"2":"–";
+}
+function legacyTaifunCards(atom) {
+  if (!taifunK1.ids.includes(atom.id)) return "";
+  return taifunK1.groups.slice(1).map(group=>`<article class="build explorer-build" data-preference="${group.tier}">
+    <div class="brow"><span class="rank alt">${group.tier}</span><span class="wname">${escapeHtml(group.label+" · "+group.title)}</span></div>
+    ${group.options.map(o=>'<div class="spec">'+escapeHtml(o.title)+'</div>').join("")}
+    <div class="note">Ø2,5 mm · SPACED · ${group.tier===2?"TC":"WATT"} · Preset Lab</div>
+  </article>`).join("");
+}
+
 function renderBuilds() {
   if (!state.liquid || !state.atom) {
     $("builds").innerHTML = '<div class="empty">Alege lichidul și atomizorul. TOP 3 sunt selectate inteligent din cele 5 sârme active.</div>';
@@ -698,12 +725,18 @@ function renderBuilds() {
     ranking.sort((left, right) => left.wire.id === "nife30" ? -1 : right.wire.id === "nife30" ? 1 : right.score - left.score);
   }
 
+  if (taifunK1.ids.includes(atom.id)) {
+    const priority=wire=>taifunK1.applies(atom.id,wire.id)?taifunK1.wires.indexOf(wire.id):wire.id==="nife30"?2:3;
+    ranking.sort((a,b)=>priority(a.wire)-priority(b.wire));
+  }
   ranking = ranking.slice(0, 3);
   $("builds").innerHTML = ranking.map((item, index) => {
     const wire = item.wire;
+    if (taifunK1.ids.includes(atom.id) && wire.id==="nife30") return legacyTaifunCards(atom);
     const output = buildOutput(atom, wire, liquid);
-    return `<article class="build ${index === 0 ? "best" : ""}">
-      <div class="brow"><span class="rank ${index ? "alt" : ""}">${index + 1}</span><span class="wname">${escapeHtml(wire.name)}</span>${index === 0 ? '<span class="besttxt">RECOMANDAREA 1</span>' : ""}</div>
+    const first = index===0 || taifunK1.applies(atom.id,wire.id);
+    return `<article class="build ${first ? "best" : ""}">
+      <div class="brow"><span class="rank ${index ? "alt" : ""}">${legacyPosition(atom,wire,index)}</span><span class="wname">${escapeHtml(wire.name)}</span>${first ? '<span class="besttxt">RECOMANDAREA 1</span>' : ""}</div>
       <div class="spec">${escapeHtml(wire.diam)} · ${escapeHtml(coilGeometryText(atom,wire,output.wraps))} · ${escapeHtml(output.power)}</div>
       <div class="why"><b>De ce pentru lichid:</b> ${escapeHtml(whyForLiquid(wire, ax, state.objective, liquid))}.</div>
       <div class="note"><b>Diferență de vape:</b> ${escapeHtml(comparisonText(atom, wire, output))}</div>
@@ -767,16 +800,16 @@ function renderAtomExplorer() {
     tags: ["simple"]
   };
 
-  const cards = WIRES.map((wire, index) => {
+  const cards = WIRES.filter(w=>!taifunK1.ids.includes(atom.id)||w.id!=="nife30").map((wire, index) => {
     const output = buildOutput(atom, wire, neutralLiquid);
     return `<article class="build explorer-build ${wire.id === "k128" ? "baseline-build" : ""}">
-      <div class="brow"><span class="rank ${index ? "alt" : ""}">${index + 1}</span><span class="wname">${escapeHtml(wire.name)}</span></div>
+      <div class="brow"><span class="rank ${index ? "alt" : ""}">${legacyPosition(atom,wire,index)}</span><span class="wname">${escapeHtml(wire.name)}</span></div>
       <div class="spec">${escapeHtml(wire.diam)} · ${escapeHtml(coilGeometryText(atom,wire,output.wraps))} · ${escapeHtml(output.power)}</div>
       <div class="why"><b>Vape pe această platformă:</b> ${escapeHtml(explorerVapeText(atom, wire, output))}</div>
       <div class="note"><b>Airflow:</b> ${escapeHtml(footprintText(atom, wire, output))}</div>
       <div class="note ${output.noteClass}"><b>${escapeHtml(output.status)}:</b> ${escapeHtml(output.note)}</div>
     </article>`;
-  }).join("");
+  }).join("") + legacyTaifunCards(atom);
 
   target.innerHTML = `<div class="explorer-head">
       <div><span class="explorer-kicker">ANALIZĂ INDEPENDENTĂ DE LICHID</span><h4>${escapeHtml(atom.short)} · ${atom.score.toFixed(1)}/10</h4></div>

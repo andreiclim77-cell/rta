@@ -8,8 +8,8 @@
 (() => {
   window.RTA_LAB_TC_PLATFORM_MAP = {
     date: "2026-11-27",
-    principle: "Pe KLP, GTR, KX și K Prime, utilizatorul pune la egalitate ca PREFERINȚĂ SENZORIALĂ Dicodes NiFe30 TCR320 și Zivipf NiFe52 TCR310. Nu sunt aliaje identice, iar setările TC se aleg separat. Baseline personal actual: Dicodes NiFe30/7 SPACED pe orice atomizor compatibil, Zivipf NiFe52/6 SPACED; NiFe30/6 rămâne istoric selectabil. Pe 415 urmează K1 28 GA / 6 spire.",
-    personalEqualPreference: {atoms:["klp","gtr","kx","kprime","415","muted"],first:["Dicodes RESISTHERM NiFe30","Zivipf NiFe52"],second:"Kanthal A1 (K1)",evidence:"declarație directă 14.10.2026; nu confirmă A/B cross-alloy pe fiecare atomizor"},
+    principle: "Pe GTR se pornește cu K1 28 sau 29 GA, 6 spire. În modul TC pe KLP, GTR, KX și K Prime, utilizatorul pune la egalitate ca PREFERINȚĂ SENZORIALĂ Dicodes NiFe30 TCR320 și Zivipf NiFe52 TCR310. Nu sunt aliaje identice, iar setările TC se aleg separat. Baseline personal actual: Dicodes NiFe30/7 SPACED pe orice atomizor compatibil, Zivipf NiFe52/6 SPACED; NiFe30/6 rămâne istoric selectabil. Pe 415 urmează K1 28 GA / 6 spire.",
+    personalEqualPreference: {atoms:["klp","kx","kprime","415","muted"],first:["Dicodes RESISTHERM NiFe30","Zivipf NiFe52"],second:"Kanthal A1 (K1)",evidence:"declarație directă 14.10.2026; nu confirmă A/B cross-alloy pe fiecare atomizor"},
     materials: {
       dicodesResisthermNiFe30: {
         wire: "Dicodes RESISTHERM NiFe30",
@@ -35,6 +35,11 @@
         k128Alternative:{wire:"K1 28 GA",wraps:6},
         historicalAlternatives:[{wire:"K1 28 GA",wraps:5},{wire:"K1 Clapton",wraps:5},{wire:"Dicodes RESISTHERM NiFe30",wraps:6}],
         status:"declarație personală 15.10.2026: NiFe30/7 = NiFe52/6, apoi K1 28/6; fără test controlat ori TC măsurat"
+      },
+      gtone: {
+        wire:"Dicodes RESISTHERM NiFe30",tcr:320,resistanceOhmPerM:5.5,diam:"Ø2,5 mm (preset Lab)",wraps:7,
+        zivipfAlternative:{wire:"Zivipf NiFe52",tcr:310,wraps:6},
+        status:"27.12.2026 · A doua alegere, după K1 cu 6 spire și înainte de K1 cu 5 spire."
       },
       gtr: {
         wire: "Dicodes RESISTHERM NiFe30",
@@ -102,9 +107,15 @@
       output.note = "KLP actual: Dicodes NiFe30 TCR320/7 = Zivipf NiFe52 TCR310/6 ca preferință personală, apoi K1. NiFe30/7 se simte mai coerent TC; TH direct poate scădea, dar crește bogăția percepută pe palat. Testul DNA 220°C/16 W, cu rezultate față de K1 28/5, aparține EXCLUSIV vechiului NiFe30/6; nu atribui aceste setări noului /7 și nici aliajului NiFe52. Nu este A/B controlat pe toate lichidele.";
       return output;
     }
+    if (atom.id === "gtone") {
+      output.wraps="7";
+      output.status="GT One · a doua alegere · NiFe în TC";
+      output.note="Dicodes NiFe30 TCR320 cu 7 spire sau Zivipf NiFe52 TCR310 cu 6 spire. Presete SPACED.";
+      return output;
+    }
     if (atom.id === "gtr") {
       output.wraps = "7";
-      output.status = "Preferință #1 la egalitate · GTR · NiFe30/7 / NiFe52/6";
+      output.status = "GTR · a doua alegere · TC la egalitate · NiFe30/7 sau NiFe52/6";
       output.noteClass = "valid";
       output.note = "Pe GTR, Dicodes RESISTHERM NiFe30 TCR320 / 7 spire funcționează mai coerent în TC potrivit noului test personal la 230°C, plafon 16 W; Zivipf NiFe52 TCR310 / 6 spire este la egalitate ca preferință personală. NiFe30/6 rămâne funcțional, nu este eliminat. Nu atribui exclusiv spirei îmbunătățirea, fiindcă montajul a fost refăcut. Nu transfera 230°C/16 W la NiFe52.";
       return output;
