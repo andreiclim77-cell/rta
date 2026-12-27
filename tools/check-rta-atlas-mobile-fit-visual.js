@@ -80,13 +80,15 @@ async function caseRun(browser,width,height,largeType=false){
   await page.locator('#expLiquidCategories [data-exp-liquid-cat="NET simplu"]').click();
   await page.locator('#liquidSuggestions [data-lp-index]').first().click();
   assert.equal(await page.locator('#resultCards .result-card').count(),3);
+  assert.equal(await page.locator('#liquidComparison').isHidden(),true,'No atomizer comparison until explicitly requested');
+  await page.locator('[data-compare-atoms]').click();
   check=await checkViewport(page,width,'Liquid');
   assert.ok(check.count===1&&!check.bad.length,JSON.stringify(check));
   const mood=await page.evaluate(()=>{const e=document.getElementById('moodChips');return [e.clientWidth,e.scrollWidth]});
   assert.ok(mood[1]<=mood[0]+1,'Mood options must all be visible, without horizontal scroll');
   const tabs=await page.locator('.bottom-tabs').evaluate(e=>getComputedStyle(e).gridTemplateColumns.split(' ').length);
   assert.equal(tabs,3,'Phone navigation should expose readable labels in 3 columns');
-  await page.locator('[data-compare-atoms]').click();await page.locator('#liquidComparison .exp-mobile-metric').first().scrollIntoViewIfNeeded();
+  await page.locator('#liquidComparison .exp-mobile-metric').first().scrollIntoViewIfNeeded();
   await page.screenshot({path:path.join(shotDir,'liquid-'+width+(largeType?'-font24':'')+'.png')});
   assert.deepEqual(errors,[],'No runtime errors');
   return {width,largeType,checks:3};
