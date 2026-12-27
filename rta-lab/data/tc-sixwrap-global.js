@@ -10,6 +10,7 @@
     coilDiameterMm: 2.5, wraps: 7,
     dicodesNiFe30Wraps: 7, zivipfNiFe52Wraps: 6, historicalDicodesWraps: 6,
     overrides: {
+      gtone: {dicodesNiFe30Wraps:7,zivipfNiFe52Wraps:6},
       gtr: {dicodesNiFe30Wraps:7,zivipfNiFe52Wraps:6,dicodesNiFe30LegacyWraps:6},
       "415": {dicodesNiFe30Wraps:7,zivipfNiFe52Wraps:6,k128Wraps:6,dicodesNiFe30LegacyWraps:6},
       muted:{dicodesNiFe30Wraps:7,zivipfNiFe52Wraps:6,k128Wraps:6,tcSpacing:"spaced",k1Spacing:"contact",historicalDicodesWraps:6,status:"NiFe30/7 SPACED current; /6 historical"}
@@ -40,7 +41,7 @@
           return out;
         }
         out.wraps="7";
-        if(!["gtr","415","klp","kx","kprime"].includes(atom?.id)){
+        if(!["gtone","gtr","415","klp","kx","kprime"].includes(atom?.id)){
           out.status="Regulă personală 27.11 · Dicodes NiFe30/7 SPACED";
           out.noteClass="context";
           out.note="NiFe30 TCR320/7 SPACED și Zivipf NiFe52 TCR310/6 SPACED sunt presetele actuale. Testul direct de corectare TC este pe GTR; alte platforme nu au A/B nou. NiFe30/6 istoric.";

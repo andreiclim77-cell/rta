@@ -70,10 +70,10 @@ async function caseRun(browser,width,height,largeType=false){
   await page.locator('[data-exp-wraps="atlas"][data-exp-value="7"]').click();
   check=await checkViewport(page,width,'Atlas');
   assert.ok(check.count>=2&&!check.bad.length,JSON.stringify(check));
-  assert.deepEqual(await page.locator('#atlasBuilds .material-path').evaluateAll(cards=>cards.map(el=>el.dataset.buildWire)),['k128+k129','nife30','nife52'],'One paired K1 position and two NiFe positions');
+  assert.deepEqual(await page.locator('#atlasBuilds .material-path').evaluateAll(cards=>cards.map(el=>el.dataset.buildWire)),['k128+k129','nife30+nife52','k128+k129'],'GTR personal positions 01, 02 and 03');
   const configurations=page.locator('#atlasBuilds .k1-dual-variant, #atlasBuilds .material-path:not(.k1-dual-card)');
-  assert.deepEqual(await configurations.evaluateAll(els=>els.map(el=>el.dataset.buildWire)),['k128','k129','nife30','nife52'],'Four distinct coils without a repeated K1');
-  assert.equal(await configurations.locator('[data-atlas-build]').count(),4,'Each configuration opens its own build');
+  assert.deepEqual(await configurations.evaluateAll(els=>els.map(el=>el.dataset.buildWire+'/'+el.dataset.buildWraps)),['k128/6','k129/6','nife30/7','nife52/6','k128/5','k129/5'],'All six exact Taifun coils');
+  assert.equal(await configurations.locator('[data-atlas-build]').count(),6,'Each configuration opens its own build');
   await page.locator('#expAtlasWizard .exp-mobile-metric').first().scrollIntoViewIfNeeded();
   await page.screenshot({path:path.join(shotDir,'atlas-'+width+(largeType?'-font24':'')+'.png')});
   await page.locator('[data-route="liquid"]:visible').first().click();

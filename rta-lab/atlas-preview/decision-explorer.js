@@ -41,7 +41,7 @@ function available(wire,id){
 function cfg(atom,wire,wraps){
  if(!core.permitted(atom,wire,wraps))return null;
  const base=core.defaultConfig(atom),settings=core.wireSetup(atom,wire,wraps);
- const result=core.config(atom,{...base,wire,wraps,spacing:core.coilStylePreference(atom,wire,wraps).defaultSpacing,...settings});
+ const result=core.config(atom,{...base,wire,wraps,regime:core.wires[wire].type==="tc"?"tc":"watt",chipset:"",spacing:core.coilStylePreference(atom,wire,wraps).defaultSpacing,...settings});
  return result.wire===wire&&result.wraps===wraps?result:null;
 }
 function candidates(wire,wraps){
@@ -136,6 +136,10 @@ function atlasWizard(){
   const n=favoriteWrap(id,w),r=analyzed(id,w,n,profile);return r?{label:core.wires[w].name+' / '+core.coilLabel(r.config),wire:w,result:r}:null;
  }).filter(Boolean);
  const wraps=A.wire?available(A.wire,id):[];
+ if(A.wire&&core.taifun.ids.includes(id)){
+  const preferred=favoriteWrap(id,A.wire);
+  wraps.sort((a,b)=>Number(b===preferred)-Number(a===preferred));
+ }
  const variants=wraps.map(n=>{const result=analyzed(id,A.wire,n,profile);return {wraps:n,label:core.coilLabel(result.config),result};});
  const configs=A.wire&&A.wraps?[cfg(id,A.wire,A.wraps)].filter(Boolean):[];
  return '<section class="exp-flow" id="expAtlasWizard"><span class="eyebrow">DECIZIE EXPLICATĂ / ATLAS</span><h2>Alege în cunoștință de cauză.</h2>'+
@@ -152,7 +156,7 @@ function atlasWizard(){
   'Obiectivele configurației alese','Platformă + sârmă + spire; grafice orientative 1–10.')+
  catsGrid(configs,'atlas',A.family)+'</div>':'')+
  (A.family?'<div class="exp-stage"><h3>4. Alege lichidul din categoria selectată</h3>'+
- liquidSelect(A.family,'expAtlasLiquid',A.liquidIndex)+(A.liquidIndex!=null?'<p class="exp-success">Lichid ales. Mai jos, poziția 01 reunește K1 28 GA + 29 GA; după ea sunt păstrate exclusiv variantele anterioare fără K1, în ordine, cu numărul de poziții adaptat atomizorului. Motorul contextual TOP 3 este păstrat separat, cu propria logică de lichid.</p>':'')+'</div>':'')+
+ liquidSelect(A.family,'expAtlasLiquid',A.liquidIndex)+(A.liquidIndex!=null?'<p class="exp-success">Lichid ales. '+(core.taifun.ids.includes(id)?'01 · K1 cu 6 spire. 02 · Dicodes NiFe30 cu 7 spire sau Zivipf NiFe52 cu 6. 03 · K1 cu 5 spire. Ambele grosimi K1 sunt la egalitate.':'Poziția 01 reunește K1 28 GA și 29 GA. Urmează alternativele specifice atomizorului.')+'</p>':'')+'</div>':'')+
  '</section>';
 }
 /* One owner for the Wire journey, without parallel atomizer or objective
@@ -325,13 +329,13 @@ function detailComparisons(){
   const detail=card.querySelector('.card-detail'),body=card.querySelector('.card-body');
   if(body&&!body.querySelector('.exp-best-overview')){
    const r=item.builds[0];
-   body.insertAdjacentHTML('beforeend','<div class="exp-best-overview"><strong>Obiective · buildul principal / 10</strong>'+
+   body.insertAdjacentHTML('beforeend','<div class="exp-best-overview"><strong>Obiective · '+(r.peer?esc(core.wires[r.config.wire].name)+' · 6 spire':'buildul principal')+' / 10</strong>'+
      ['th','offense','layers','smooth'].map(key=>'<span>'+esc(AXES.find(x=>x[0]===key)[1])+': <b>'+String(score10(metric(r.signals,key))).replace('.',',')+'</b></span>').join('')+'</div>');
   }
   if(detail&&!detail.querySelector('.exp-build-compare')){
-   detail.insertAdjacentHTML('beforeend','<div class="exp-build-compare">'+matrix(item.builds.map(x=>({label:core.wires[x.config.wire].name+' / '+core.coilLabel(x.config),result:x})),
+   detail.insertAdjacentHTML('beforeend','<div class="exp-build-compare">'+matrix(core.visiblePicks(item.builds).map(x=>({label:core.wires[x.config.wire].name+' / '+core.coilLabel(x.config),result:x})),
     'Toate obiectivele · sârmele acestui atomizor',
-    'Același atomizor și lichid; se compară cele trei builduri recomandate, fără a pretinde că schimbarea sârmei este un A/B controlat.')+'</div>');
+    'Același atomizor și lichid; se compară variantele din cele trei poziții, fără a pretinde că schimbarea sârmei este un A/B controlat.')+'</div>');
   }
  }
 }

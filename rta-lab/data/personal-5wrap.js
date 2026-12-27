@@ -1,14 +1,14 @@
-/* RTA Lab — preferință personală recurentă, actualizat 14.10.2026.
+/* RTA Lab — preferință personală recurentă, actualizat 27.12.2026.
  * PERSONAL 5-WRAP PREFERENCE / COMPACT-COIL BIAS
- * Priorul global 29/5 contact nu prevalează asupra preferințelor explicite 03.11.2026; GT One folosește 29/5 spaced.
+ * Priorul global 29/5 contact nu prevalează asupra preferințelor explicite 03.11.2026; GT One și GTR aleg 28/6 sau 29/6.
  */
 (() => {
   window.RTA_LAB_PERSONAL_BUILD_DNA = {
-    date: "2026-10-14",
+    date: window.RTA_TAIFUN_K1.date,
     name: "PERSONAL 5-WRAP PREFERENCE / COMPACT-COIL BIAS",
-    principle: "Priorul 29/5 contact se aplică numai când platforma nu are preferințe directe mai puternice: KLP/GTR/KX/K Prime preferă egal familia TC NiFe30/NiFe52, GT One preferă K1 29/5 spaced, Muted+ preferă NiFe30/7 sau NiFe52/6 spaced apoi K1 28/6 contact, Dvarw CL/FL preferă insert 3×0,6.",
+    principle: "Priorul 29/5 contact se aplică numai când platforma nu are preferințe directe mai puternice: KLP/KX/K Prime preferă egal familia TC NiFe30/NiFe52, GT One și GTR preferă K1 28 sau 29 GA cu 6 spire, Muted+ preferă NiFe30/7 sau NiFe52/6 spaced apoi K1 28/6 contact, Dvarw CL/FL preferă insert 3×0,6.",
     interpretation: "Preferința sugerează masă termică redusă + footprint compact + ramp-up rapid + vaporizare focalizată. Este interpretare mecanică, nu fapt universal demonstrat.",
-    guardrail: "Excepții 28/6: KV3 Mini și Asylum Flat validate anterior, Dvarw CL 3×0,6 validat, Dvarw FL 3×0,6/K1 28/6 preferat în A/B pe Balkan Milestone, Muted+ K1 28/6 CONTACT secundar după NiFe30/7 sau NiFe52/6 SPACED. GT One: K1 29/5 spaced actual, 29/6 istoric. Pe KLP, K1 29/6 contact sau spaced este alternativa după NiFe TC."
+    guardrail: "Excepții 28/6: KV3 Mini și Asylum Flat validate anterior, Dvarw CL 3×0,6 validat, Dvarw FL 3×0,6/K1 28/6 preferat în A/B pe Balkan Milestone, Muted+ K1 28/6 CONTACT secundar după NiFe30/7 sau NiFe52/6 SPACED. GT One și GTR au K1 28/6 și 29/6 pe primul loc. Pe KLP, K1 29/6 contact sau spaced este alternativa după NiFe TC."
   };
 
   if (typeof wireBonus !== "function" || typeof buildOutput !== "function") return;
@@ -33,20 +33,18 @@
     if (atom.id === "pmfree" && isNet(liquid)) return true;
     if (atom.id === "415" && Number(output.wraps) === 6) return true;
     if (["kv3", "dvarwcl", "dvarwfl", "muted", "asylum"].includes(atom.id) && Number(output.wraps) === 6) return true;
-    if (atom.id === "gtone" && Number(output.wraps) === 6) return true;
     return false;
   }
 
   wireBonus = function(atom, wire, ax, objective, liquid) {
     let bonus = baseWireBonus(atom, wire, ax, objective, liquid);
-    if (!wire) return bonus;
+    if (!wire || window.RTA_TAIFUN_K1.ids.includes(atom?.id)) return bonus;
     if (wire.id === "k129") bonus += 0.55;
     if (wire.id === "k128") bonus += 0.30;
-    if (atom && atom.id === "gtone" && wire.id === "k129") bonus += 0.35;
-    if (atom && ["klp","gtr","kx","kprime"].includes(atom.id) && wire.id === "k129") bonus += 0.45; // K1 29 GA = secondary choice after NiFe TC, Nov 3
+    if (atom && ["klp","kx","kprime"].includes(atom.id) && wire.id === "k129") bonus += 0.45; // K1 29 GA = secondary choice after NiFe TC, Nov 3
     if (atom && atom.id === "muted" && wire.id === "k128") bonus += 0.45; // Secondary Kanthal choice after NiFe TC
     if (atom && atom.id === "dvarwfl" && wire.id === "k128") bonus += 0.6;
-    if (atom && ["klp","gtr","kx","kprime"].includes(atom.id) && wire.id === "nife30") bonus += 1.0; // Single legacy NiFe slot represents both separate TC alloys
+    if (atom && ["klp","kx","kprime"].includes(atom.id) && wire.id === "nife30") bonus += 1.0; // Single legacy NiFe slot represents both separate TC alloys
     return bonus;
   };
 
@@ -55,15 +53,13 @@
     if (!atom || !wire || !output) return output;
 
     // Priorități noi ale utilizatorului, înaintea logicii generice 29/5 contact.
-    if (wire.id === "k129" && ["gtone","gtr","klp","kx","kprime"].includes(atom.id)) {
-      const main=atom.id==="gtone"||atom.id==="kprime"?5:6;
-      const shape=atom.id==="gtone"||atom.id==="gtr"?"spaced":"contact sau spaced";
+    if (window.RTA_TAIFUN_K1.applies(atom.id,wire.id)) return output;
+    if (wire.id === "k129" && ["klp","kx","kprime"].includes(atom.id)) {
+      const main=atom.id==="kprime"?5:6;
       output.wraps=String(main);
-      output.status="Preferință curentă 03.11.2026 · 29/"+main+" · "+shape;
+      output.status="Preferință curentă 03.11.2026 · 29/"+main+" · contact sau spaced";
       output.noteClass="valid";
-      output.note=atom.id==="gtone"
-        ?"GT One cu K1 29 GA / 5 spire spaced a fost montat și declarat perfect; 29/6 rămâne istoric."
-        :"După NiFe30 Dicodes/7 ori NiFe52 Zivipf/6, K1 29 GA "+(atom.id==="gtr"?"5 sau 6 spire spaced":atom.id==="kprime"?"5 ori 6 spire contact sau spaced":"6 spire contact ori spaced")+". Variante declarate, nu toate testate A/B.";
+      output.note="După NiFe30 Dicodes/7 ori NiFe52 Zivipf/6, K1 29 GA "+(atom.id==="kprime"?"5 ori 6 spire contact sau spaced":"6 spire contact ori spaced")+". Variante declarate, nu toate testate A/B.";
       return output;
     }
     if (wire.id === "k128") {
@@ -157,12 +153,11 @@
     whyForLiquid = function(wire, ax, objective, liquid) {
       const base = baseWhyForLiquid(wire, ax, objective, liquid);
       const atom = (typeof state !== "undefined" && state && state.atom) || null;
-      if (!wire || !atom) return base;
+      if (!wire || !atom || window.RTA_TAIFUN_K1.applies(atom.id,wire.id)) return base;
       if (wire.id === "k129") {
         if (atom.id === "pmfree" && isNet(liquid)) return base;
         if (atom.id === "415" && Number(buildOutput(atom, wire, liquid).wraps) === 6) return base;
         if (atom.id === "kv3") return `${base}; pe KV3 Mini 29/6 este excepția activă validată`;
-        if (atom.id === "gtone") return `${base}; GT One are K1 29/5 spaced montat și declarat perfect; 29/6 este istoric`;
         return `${base}; 29/5 contact are prior personal transversal pentru gustul utilizatorului`;
       }
       if (wire.id === "k128" && atom.id === "415") return `${base}; 415 Cool: K1 28/6 este a doua preferință, după NiFe30/7 și NiFe52/6; 28/5 rămâne reper istoric`;
@@ -180,7 +175,7 @@
   if (baseComparisonText) {
     comparisonText = function(atom, wire, output) {
       const base = baseComparisonText(atom, wire, output);
-      if (!atom || !wire) return base;
+      if (!atom || !wire || window.RTA_TAIFUN_K1.applies(atom.id,wire.id)) return base;
       if (wire.id === "k129" && Number(output && output.wraps) === 5) {
         return `${base} · Prior personal: 29/5 contact înainte de 29/6, dacă platforma nu are o excepție validată.`;
       }
@@ -191,7 +186,6 @@
       if (wire.id === "k128" && atom.id === "muted") return `${base} · Muted+ K1 28/6 CONTACT este secundar după NiFe30/7 sau NiFe52/6 SPACED în TC.`;
       if (wire.id === "k128" && atom.id === "asylum") return `${base} · Asylum V3 Flat validat: 28/6 pe Ø2,5.`;
       if (wire.id === "k128" && atom.id === "klp") return `${base} · KLP 28/5 > 29/6 numai într-un A/B istoric; prioritatea actuală NiFe TC, apoi K1 29/6.`;
-      if (wire.id === "k129" && atom.id === "gtone") return `${base} · GT One K1 29/5 spaced actual, «perfect»; 29/6 > 28/5 = A/B istoric.`;
       if (wire.id === "k128") return `${base} · Prior personal secundar: 28/5 contact.`;
       return base;
     };

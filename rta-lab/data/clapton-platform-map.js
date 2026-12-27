@@ -207,11 +207,16 @@
         orderedWires = orderedWires.sort((left, right) => order.indexOf(left.id) - order.indexOf(right.id));
       }
 
+      if(window.RTA_TAIFUN_K1.ids.includes(atom.id)){
+        orderedWires = orderedWires.filter(w=>w.id!=="nife30");
+        orderedWires.splice(2,0,{id:"taifun-pairs"});
+      }
       const cards = orderedWires.map((wire, index) => {
+        if(wire.id==="taifun-pairs")return legacyTaifunCards(atom);
         const output = buildOutput(atom, wire, neutralLiquid);
-        const preferredClass = atom.id === "415" && wire.id === "nife30";
+        const preferredClass = window.RTA_TAIFUN_K1.applies(atom.id,wire.id) || (atom.id === "415" && wire.id === "nife30");
         return `<article class="build explorer-build ${preferredClass ? "best" : wire.id === "k128" ? "baseline-build" : ""}">
-          <div class="brow"><span class="rank ${index ? "alt" : ""}">${index + 1}</span><span class="wname">${escapeHtml(wire.name)}</span>${preferredClass ? '<span class="besttxt">PREFERINȚĂ PLATFORMĂ</span>' : ""}</div>
+          <div class="brow"><span class="rank ${index ? "alt" : ""}">${legacyPosition(atom,wire,index)}</span><span class="wname">${escapeHtml(wire.name)}</span>${preferredClass ? '<span class="besttxt">PREFERINȚĂ PLATFORMĂ</span>' : ""}</div>
           <div class="spec">${escapeHtml(wire.diam)} · ${output.wraps} spire · ${escapeHtml(output.power)}</div>
           <div class="why"><b>Vape pe această platformă:</b> ${escapeHtml(explorerVapeText(atom, wire, output))}</div>
           <div class="note"><b>Airflow:</b> ${escapeHtml(footprintText(atom, wire, output))}</div>

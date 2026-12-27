@@ -1,5 +1,8 @@
 # LAB RTA — REGULA ACTUALĂ NI-FE ÎN TC (27.11.2026)
 
+> **27.12.2026 · [Preferințe actuale GT One și GTR](RTA_UPDATE_20261227.md)**
+> 01 · K1 28 sau 29 GA cu 6 spire. 02 · Dicodes NiFe30 TCR 320 cu 7 spire sau Zivipf NiFe52 TCR 310 cu 6 spire în TC. 03 · K1 28 sau 29 GA cu 5 spire. Variantele fiecărei poziții sunt la egalitate. Această ordine are prioritate pentru cele două modele, inclusiv în tabelul de pe prima pagină. Păstrează observațiile istorice și inventarul din 22 decembrie.
+
 **Decizia directă a utilizatorului (prioritate maximă):** Pentru **toate atomizoarele compatibile** în care este aleasă sârma **Dicodes RESISTHERM NiFe30, TCR 320**, presetul actual este **7 spire SPACED (distanțate)**. Pentru **Zivipf NiFe52, TCR 310**, presetul este **6 spire SPACED**. Ø interior 2,5 mm rămâne doar presetul LAB atunci când nu există diametru real comunicat pentru un anumit exemplar.
 
 **Dovadă directă pentru motivul schimbării:** pe Taifun GTR cu NiFe30/7, Ø2,5 mm, Evolv DNA60, utilizatorul a verificat că trecerea de la CONTACT la SPACED **a rezolvat comportamentul TC care îl nemulțumea**. Înainte, la 240°C și putere-limită 15 W, modul stabiliza ≈6,1 W și vaporul părea rece; la 260°C ≈8,2 W. După coil SPACED utilizatorul spune „Acum merge ok”. Nu interpreta cei 6 W drept dovadă universală de defect; nu inventa wattaj nou ori emisii de substanțe. Rezistența măsurată la rece pe GTR era aproximativ 0,38–0,385 Ω. Curba NiFethal 30 din EScribe era consistentă cu TCR 320. **Nu îngheța temperatura/wattajul** pentru alte atomizoare sau pentru Zivipf NiFe52 pe baza testului GTR.

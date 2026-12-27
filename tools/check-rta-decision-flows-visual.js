@@ -110,11 +110,11 @@ async function main(){
    assert.equal(await page.locator('#expAtlasLiquid option').count(),108,'All 107 simple tobaccos');
    const id2=await page.locator('#expAtlasLiquid option').nth(1).getAttribute('value');
    await page.locator('#expAtlasLiquid').selectOption(id2);
-   assert.deepEqual(await page.locator('#atlasBuilds .material-path').evaluateAll(cards=>cards.map(el=>el.dataset.buildWire)),['k128+k129','nife30','nife52'],'One paired K1 position and two NiFe positions');
+   assert.deepEqual(await page.locator('#atlasBuilds .material-path').evaluateAll(cards=>cards.map(el=>el.dataset.buildWire)),['k128+k129','nife30+nife52','k128+k129'],'GTR personal positions 01, 02 and 03');
    const configurations=page.locator('#atlasBuilds .k1-dual-variant, #atlasBuilds .material-path:not(.k1-dual-card)');
-   assert.deepEqual(await configurations.evaluateAll(els=>els.map(el=>el.dataset.buildWire)),['k128','k129','nife30','nife52'],'Four distinct coils without a repeated K1');
-   assert.equal(await configurations.locator('[data-atlas-build]').count(),4,'Each configuration opens its own build');
-   assert.equal(await page.locator('#atlasBuilds .material-path .material-build-facts').count(),4);
+   assert.deepEqual(await configurations.evaluateAll(els=>els.map(el=>el.dataset.buildWire+'/'+el.dataset.buildWraps)),['k128/6','k129/6','nife30/7','nife52/6','k128/5','k129/5'],'All six exact Taifun coils');
+   assert.equal(await configurations.locator('[data-atlas-build]').count(),6,'Each configuration opens its own build');
+   assert.equal(await page.locator('#atlasBuilds .material-path .material-build-facts').count(),6);
    await noOverflow('Atomizer flow');
    await page.locator('#expAtlasWizard').scrollIntoViewIfNeeded();
    await page.screenshot({path:path.join(shots,'atomizer-'+width+'.png'),fullPage:true});

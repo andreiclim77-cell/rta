@@ -27,6 +27,7 @@ const DIMENSIONS=[
  {id:"pleasure",title:"Plăcere și personalitate",description:"Doar din observațiile personale, nu prezise fizic."}
 ];
 const AIR=(id,label,pattern,holes,spread,extra={})=>({id,label,pattern,holes,spread,...extra});
+const taifun=window.RTA_TAIFUN_K1;
 const PLATFORMS={
  "415":{pattern:"multipoint",volume:"compact-mediu",air:[
  AIR("tasty","Tasty MTL 3×0,9 (documentat)","multipoint",[.9,.9,.9],1.8)],
@@ -39,7 +40,7 @@ const PLATFORMS={
  AIR("single12","Pin 1×1,2 mm (standard)","single",[1.2],1.25),
  AIR("single10","Pin 1×1,0 mm (opțional)","single",[1.0],1.20,{optional:true}),
  AIR("single15","Pin 1×1,5 mm (opțional)","single",[1.5],1.5,{optional:true})],
- traits:{spectrum:4.15,simultaneity:3.9,focus:4.9,palate:4.0,offense:4.65,th:4.6,harmony:4.1},note:"Jet vertical unic; K1 29/5 spaced «perfect» la 03.11.2026; 29/6 rămâne A/B istoric."},
+ traits:{spectrum:4.15,simultaneity:3.9,focus:4.9,palate:4.0,offense:4.65,th:4.6,harmony:4.1},note:"Jet vertical unic. Prima alegere · K1 28 sau 29 GA, 6 spire. 29/5 SPACED rămâne în istoric."},
  dvarwcl:{pattern:"single",volume:"mediu",air:[
  AIR("triple06","Insert 3×0,6 mm (validat)","multipoint",[.6,.6,.6],1.95),
  AIR("single12","Insert 1×1,2 mm (alternativă reușită cu K1 28/5)","single",[1.2],1.25),
@@ -56,7 +57,7 @@ const PLATFORMS={
  AIR("both","Canale 1,0 + 1,2 mm, ambele","dual",[1.0,1.2],1.95),
  AIR("hole10","Canal 1×1,0 mm","single",[1.0],1.24),
  AIR("hole12","Canal 1×1,2 mm","single",[1.2],1.3)],
- traits:{spectrum:4.95,simultaneity:4.75,focus:3.8,palate:4.8,offense:3.4,th:3.3,harmony:4.8},note:"Două jeturi oblice; magia TC este personal validată, nu proprietate universală."},
+ traits:{spectrum:4.95,simultaneity:4.75,focus:3.8,palate:4.8,offense:3.4,th:3.3,harmony:4.8},note:"Două jeturi oblice. Prima alegere · K1 28 sau 29 GA, 6 spire. În TC se păstrează NiFe30/7 și NiFe52/6."},
  dvarwfl:{pattern:"single",volume:"compact",air:[
  AIR("single12","Insert 1×1,2 mm (standard)","single",[1.2],1.25),
  AIR("triple06","Insert 3×0,6 mm (preferat personal pe FL)","multipoint",[.6,.6,.6],1.95),
@@ -117,26 +118,29 @@ const NIFE30_FAMILY=Object.freeze({
    Dicodes NiFe30 (TCR320) and Zivipf NiFe52 (TCR310) are equal personal
    FIRST choices on four platforms; K1 remains the second-family choice.
    No cross-alloy controlled A/B is inferred on every platform. */
+const [taifunFirst,taifunSecond,taifunThird]=taifun.groups.map(g=>g.options);
+const taifunPrefs=Object.freeze({first:taifunFirst,second:taifunSecond,third:taifunThird});
 const PERSONAL_PREFS=Object.freeze({
- date:"2026-11-03",
+ date:taifun.date,
  gtrTC:{dicodes:{wire:"nife30",wraps:7},zivipf:{wire:"nife52",wraps:6},legacyNiFe30:{wire:"nife30",wraps:6}},
  cool415:{first:[{wire:"nife30",wraps:7},{wire:"nife52",wraps:6}],second:{wire:"k128",wraps:6},historical:[{wire:"k128",wraps:5},{wire:"k1clap",wraps:5}]},
- tcEqualAtoms:["klp","gtr","kx","kprime"],
+ tcEqualAtoms:["klp","gtone","gtr","kx","kprime"],
  tcEqualWires:["nife30","nife52"],
- gtone:{first:{wire:"k129",wraps:5,spacing:"spaced"},historical:[{wire:"k129",wraps:6},{wire:"k128",wraps:5}]},
- currentK1:{gtone:[5],gtr:[5,6],klp:[6],kx:[6],kprime:[5,6]},
+ gtone:{...taifunPrefs,historical:[{wire:"k129",wraps:5,spacing:"spaced"},{wire:"k129",wraps:6,spacing:"contact"},{wire:"k128",wraps:5}]},
+ gtr:{...taifunPrefs,historical:[{wire:"k129",wraps:5,spacing:"spaced"}]},
+ currentK1:{gtone:[6,5],gtr:[6,5],klp:[6],kx:[6],kprime:[5,6]},
  muted:{first:[{wire:"nife30",wraps:7,spacing:"spaced"},{wire:"nife52",wraps:6,spacing:"spaced"}],second:{wire:"k128",wraps:6,spacing:"contact"},air:"triple_simple",bottomMm:.8,sideMm:.8,physicalUnits:window.RTA_OWNERSHIP.inventory.muted,allocation:null,historicalAllocation:[{units:3,air:"triple_simple",liquids:"tutun simplu și NET simplu"},{units:1,air:"triple_complex",liquids:"complexe"}],mod:"Arcana DNA60C",temperatureReportedC:210,note:"NiFe30/6 spaced testat A/B pentru airflow; NiFe52/6 spaced alegere declarată; K1 28/6 contact următor. La 04.11 un exemplar păstra airflow-ul anterior pentru complexe; preferință de utilizare, nu A/B pe complexe. NiFe30/7 SPACED este noua regulă 27.11; NiFe30/6 SPACED rămâne test istoric."},
  dvarwClSingle12:{wire:"k128",wraps:5,air:"single12",status:"alternativă personală reușită, nu A/B controlat față de 3×0,6/6"},
  dvarw:window.RTA_OWNERSHIP.dvarw,
- evidence:"preferințe personale declarate direct 14.10.2026; fără identitate materială sau A/B universal"
+ evidence:"Preferințe personale, cu actualizare GT One și GTR la 27.12.2026. Nu implică un A/B universal."
 });
 /* Tipul spirelor este o variabilă distinctă de material și număr.
  * "either" = ambele variante declarate, fără a pretinde un montaj fizic ales.
  * "unknown" = utilizatorul nu a confirmat contact/spaced pentru această combinație.
  * Nu atribui un câștig senzorial numeric formei în absența unui A/B izolat. */
 const COIL_STYLE=Object.freeze({
- gtone:{k129:{5:["spaced","Montat, «perfect» la 03.11; 29/6 contact este istoric."],6:["contact","Reper A/B istoric, nu prima alegere curentă."]}},
- gtr:{k129:{5:["spaced","Alternativă declarată."],6:["spaced","Alternativă declarată."]}},
+ gtone:{k129:{5:["spaced","A treia alegere. Montaj SPACED apreciat la 03.11.2026."],6:["unknown","SPACED este propus în simulator. 29/6 CONTACT a fost testat anterior față de 28/5.","spaced"]}},
+ gtr:{k129:{5:["spaced","A treia alegere. SPACED declarat anterior."],6:["spaced","SPACED declarat anterior pentru 29/6. Preferința din 27.12 privește ambele grosimi."]}},
  klp:{k129:{6:["either","KLP 29/6 ușor spaced este montajul preferat în A/B-ul contextual din 01.11 (13 W, Aerokon ≈1 mm, coil–air 1,8 mm); contact rămâne alternativă, nu verdict universal.","spaced"]},k128:{5:["contact","Reper istoric A/B 12–13.10, nu prioritatea de azi."]}},
  kx:{k129:{6:["either","Contact ori spaced: ambele variante declarate, fără A/B nou."]}},
  kprime:{k129:{5:["either","Contact ori spaced: ambele variante declarate, fără ierarhie A/B."],6:["either","Contact ori spaced: ambele variante declarate, fără ierarhie A/B."]}},
@@ -147,9 +151,11 @@ function coilStylePreference(atom,wire,wraps){
  if((wire==="nife30"&&Number(wraps)===7)||(wire==="nife52"&&Number(wraps)===6))
   return {mode:"spaced",defaultSpacing:"spaced",declared:"spaced",
    note:"Preset personal 27.11: Dicodes NiFe30 TCR320/7 SPACED sau Zivipf NiFe52 TCR310/6 SPACED. Confirmarea directă a remedierii TC privește GTR + NiFe30; restul nu sunt A/B pe fiecare atomizor."};
+ if(taifun.applies(atom,wire)&&wire==="k128")
+  return {mode:"unknown",defaultSpacing:"spaced",declared:"neconfirmat",note:taifun.note};
  const data=COIL_STYLE[atom]?.[wire]?.[Number(wraps)];
  const mode=data?.[0]||"unknown";
- return {mode,defaultSpacing:mode==="either"?(data?.[2]||"unspecified"):mode==="unknown"?"unspecified":mode,
+ return {mode,defaultSpacing:mode==="either"?(data?.[2]||"unspecified"):mode==="unknown"?(data?.[2]||"unspecified"):mode,
   declared:mode==="either"?"contact sau spaced":mode==="unknown"?"neconfirmat":mode,
   note:data?.[1]||"Tipul contact/spaced nu a fost confirmat pentru această combinație. Nu presupunem că este montată."};
 }
@@ -172,6 +178,15 @@ function coilStyleNote(config){
    atomizer ranking. 28/5 with single insert has no measured W/Ø/liquid. */
 const dvarwPreset=Object.freeze({...PERSONAL_PREFS.dvarw.preferred,air:PERSONAL_PREFS.dvarw.firstAir});
 const PERSONAL_SETUPS=Object.freeze({
+ ...Object.fromEntries(taifun.ids.map(atom=>{
+  const preset=taifun.presets[atom];
+  return [atom,Object.freeze(taifun.groups.flatMap(({tier,label,options})=>options.map(({wire,wraps,title,tcr},i)=>Object.freeze({
+   atom,wire,wraps,tier,id:atom+"-"+wire+"-"+wraps,air:preset.air,
+   title,status:label+" · 0"+tier+(i?"B":"A"),regime:tcr?"tc":"watt",
+   detail:preset.airLabel+" · preset Lab",evidence:"Preferință personală din 27.12.2026. Variante la egalitate în cadrul aceleiași alegeri."
+  }))))];
+ })),
+
  dvarwfl:Object.freeze([
   Object.freeze({
    id:"fl-triple-28-6",atom:"dvarwfl",...dvarwPreset,
@@ -199,6 +214,18 @@ function personalSetups(atomId){return (PERSONAL_SETUPS[atomId]||[]).map(x=>({..
 function personalPreference(config){
  // Do not extrapolate earlier NiFe TC preferences to the optional NiFe30 WATT mode.
  if(config.wire==="nife30"&&config.regime==="watt")return null;
+ // K1 priority concerns gauge and wraps. NiFe entries are for spaced TC only.
+ if(taifun.ids.includes(config.atom)){
+  const tier=taifun.tier(config);
+  if(tier){
+   const group=taifun.groups[tier-1],choice=group.options.find(o=>o.wire===config.wire);
+   return {tier,label:taifun.presets[config.atom].name+" · "+group.label.toLowerCase()+" · "+choice.title,
+    note:tier===2?"Dicodes NiFe30 TCR 320 cu 7 spire și Zivipf NiFe52 TCR 310 cu 6 spire sunt la egalitate în TC. Setările sunt specifice fiecărui aliaj.":taifun.note};
+  }
+  if(config.wire==="nife30"&&Number(config.wraps)===6&&config.spacing!=="contact")
+   return {tier:4,label:"NiFe30/6 · istoric",note:"Reper de comparație. Pentru Dicodes NiFe30 preferința curentă este de 7 spire."};
+  return null;
+ }
  // A spaced-only personal preference must never endorse a changed contact coil,
  // nor vice versa. An unknown/dual preference remains descriptive, not a test.
  const style=coilStylePreference(config.atom,config.wire,config.wraps);
@@ -212,17 +239,10 @@ function personalPreference(config){
    return {tier:2,label:"415 Cool · K1 28 GA / 6 spire · a doua alegere",
     note:"Preferință personală nouă; 28/5 istoric și K1 Clapton/5 specialist rămân disponibile."};
  }
- // Preferința K1 este contextuală: afișăm tipul ales, nu o etichetă generică.
  if(config.wire==="k129"&&PERSONAL_PREFS.currentK1[config.atom]?.includes(config.wraps)){
-  const first=config.atom==="gtone";
-  const geometry=coilStyleLabel(config);
-  return {tier:first?1:2,label:(first?"GT One · prima alegere":"Alternativă K1 · după NiFe")+" · 29 GA / "+config.wraps+" spire · "+geometry,
-   note:first?"Montaj K1 29/5 spaced declarat perfect la 03.11.2026; 29/6 rămâne istoric.":"Preferință declarată la 03.11.2026; fără presupunerea că toate variantele au fost testate A/B."};
+  return {tier:2,label:"Alternativă K1 · după NiFe · 29 GA / "+config.wraps+" spire · "+coilStyleLabel(config),
+   note:"Preferință declarată la 03.11.2026, fără A/B pentru toate variantele."};
  }
- if(config.atom==="gtone"&&config.wire==="k129"&&config.wraps===6)
-  return {tier:2,label:"GT One · 29/6 · istoric",note:"A/B anterior; alegerea curentă 29/5 spaced."};
- if(config.atom==="gtone"&&config.wire==="k128"&&config.wraps===5)
-  return {tier:3,label:"GT One · 28/5 · istoric",note:"A/B anterior; nu anulează 29/5 spaced."};
  // Muted+ NiFe30/6 spaced este istoric; noua regulă 27.11 este NiFe30/7 spaced.
  if(config.atom==="muted"){
   if((config.wire==="nife30"&&config.wraps===7)||(config.wire==="nife52"&&config.wraps===6))
@@ -231,17 +251,6 @@ function personalPreference(config){
    return {tier:2,label:"Muted+ · NiFe30/6 SPACED · istoric",note:"Test personal Arcana DNA60C din noiembrie, păstrat pentru comparație."};
   if(config.wire==="k128"&&config.wraps===6)
    return {tier:2,label:"Muted+ · K1 28 GA / 6 contact · după NiFe TC",note:"Alternativa secundară declarată; fără A/B nou."};
- }
- // New GTR-specific personal finding, 15.10.2026: alloy-specific wraps.
- // NiFe30/6 remains usable; NiFe30/7 and NiFe52/6 share tier #1.
- if(config.atom==="gtr"){
-  if((config.wire==="nife30"&&config.wraps===7)||
-     (config.wire==="nife52"&&config.wraps===6))
-   return {tier:1,label:"Prima preferință personală · NiFe30/7 = NiFe52/6",
-     note:"Dicodes RESISTHERM NiFe30 TCR320 cu 7 spire pe GTR sau Zivipf NiFe52 TCR310 cu 6; egale ca preferință, nu aliaje/temperaturi identice."};
-  if(config.wire==="nife30"&&config.wraps===6)
-   return {tier:2,label:"NiFe30/6 funcțional · alternativă GTR",
-     note:"6 spire funcționează, însă noul montaj cu 7 a fost perceput mai coerent în TC. Refacerea coilului a schimbat și alte condiții."};
  }
  if(PERSONAL_PREFS.tcEqualAtoms.includes(config.atom)){
   if((config.wire==="nife30"&&config.wraps===7)||(config.wire==="nife52"&&config.wraps===6))
@@ -282,10 +291,9 @@ function modeFor(config){return config?.wire==="nife30"&&config?.regime==="watt"
 const DEFAULTS={
  "415":{wire:"nife30",wraps:7,air:"tasty"},
  kprime:{wire:"nife52",wraps:6,air:"1.2"},
- gtone:{wire:"k129",wraps:5,air:"single12"},
+ ...Object.fromEntries(taifun.ids.map(id=>[id,{...taifunFirst[0],air:taifun.presets[id].air}])),
  dvarwcl:dvarwPreset,
  muted:{wire:"nife30",wraps:7,air:"triple_simple"},
- gtr:{wire:"nife30",wraps:7,air:"both"},
  dvarwfl:dvarwPreset,
  diplomat:{wire:"k129",wraps:5,air:"pin18"},
  kx:{wire:"nife30",wraps:7,air:"mid"},
@@ -406,8 +414,8 @@ const OBS=[
   affinity:"foarte bun · magie TC absentă",evidence:"comparație personală 13.10.2026"},
  {atom:"gtone",wire:"k129",wraps:5,partial:true,title:"GT One · K1 29/5 spaced perfect (03.11)",
   text:"K1 29 GA / 5 spire spaced montat pe GT One și descris drept perfect; fără procent ori efect cauzal izolat.",
-  affinity:"prima alegere · 29/5 spaced",evidence:"declarație 03.11.2026"},
- {atom:"gtone",wire:"k129",wraps:6,title:"GT One K1 29/6 · istoric",
+  spacing:"spaced",affinity:"istoric · 29/5 spaced",evidence:"declarație 03.11.2026"},
+ {atom:"gtone",wire:"k129",wraps:6,spacing:"contact",title:"GT One K1 29/6 CONTACT · A/B istoric",
   text:"29/6 preferat personal prin A/B direct față de 28/5.",
   patch:{focus:4.9,offense:4.7},
   affinity:"special · preferat pe GT One",evidence:"A/B direct 12.10.2026"},
@@ -468,7 +476,7 @@ function variants(id){
  if(!PLATFORMS[id])return [];
  const opts=[];
  for(const w of Object.keys(WIRES)){
-  for(const wraps of ((w==="k128"||w==="k129")?(id==="415"&&w==="k128"?[6,5]:[5,6]):(w==="nife30")?[7,6]:[WIRES[w].type==="tc"?6:5])){
+  for(const wraps of ((w==="k128"||w==="k129")?((taifun.applies(id,w)||(id==="415"&&w==="k128"))?[6,5]:[5,6]):(w==="nife30")?[7,6]:[WIRES[w].type==="tc"?6:5])){
    if(permitted(id,w,wraps))opts.push({wire:w,wraps});
   }
  }
@@ -492,7 +500,7 @@ function configuration(id,changes={}) {
   if(changes.wire==="nife30")value.wraps=7;
   else if(changes.wire==="nife52")value.wraps=6;
   else if(WIRES[changes.wire]?.type==="clapton")value.wraps=5;
-  else if(WIRES[changes.wire]?.type==="round")value.wraps=5;
+  else if(WIRES[changes.wire]?.type==="round")value.wraps=taifun.applies(id,changes.wire)?taifun.wraps:5;
  }
  // Selecting a different wire without explicit thermal settings loads the
  // appropriate platform/wire preset. In particular KLP NiFe30 = DNA 220°C / 16 W.
@@ -562,6 +570,7 @@ function anchorsFor(config) {
  return OBS.filter(o=>!o.partial&&o.atom===config.atom&&o.wire===config.wire &&
    (o.air?o.air===config.air:config.air===defaults.air) &&
    (o.wraps==null||o.wraps===config.wraps) &&
+   (!o.spacing||o.spacing===config.spacing) &&
    (!o.bell||o.bell===config.bell));
 }
 function partialReportsFor(config){
@@ -569,6 +578,7 @@ function partialReportsFor(config){
  // Do not transfer this report to untested TC settings; airflow/liquid were not recorded.
  return OBS.filter(o=>o.partial && o.atom===config.atom && o.wire===config.wire &&
    (o.wraps==null||o.wraps===config.wraps) &&
+   (!o.spacing||o.spacing===config.spacing) &&
    (o.air==null||o.air===config.air) &&
    (o.bell==null||o.bell===config.bell) &&
    (o.coilMm==null||o.coilMm===config.coilMm) &&
@@ -750,11 +760,27 @@ function priority(result,objective="complete"){
 function rankBuilds(atomId,liquid={},objective="complete",context={}){
  const base=configuration(atomId,context);if(!base)return [];
  return variants(atomId).map(v=>{
-  const c=configuration(atomId,{...base,...v,spacing:coilStylePreference(atomId,v.wire,v.wraps).defaultSpacing,...wireSetup(atomId,v.wire,v.wraps)});
+  const c=configuration(atomId,{...base,...v,
+   ...(taifun.ids.includes(atomId)&&v.wire==="nife30"?{regime:"tc",chipset:""}:{}),spacing:coilStylePreference(atomId,v.wire,v.wraps).defaultSpacing,...wireSetup(atomId,v.wire,v.wraps)});
   const result=analyze(c,liquid,objective);
   return {...result,rankScore:priority(result,objective)};
- }).sort((a,b)=>b.rankScore-a.rankScore);
+ }).sort((a,b)=>{
+  // Apply personal precedence without manufacturing a flavour score.
+  const order=taifun.ids.includes(atomId)?(taifun.tier(a.config)||4)-(taifun.tier(b.config)||4):0;
+  return order||b.rankScore-a.rankScore;
+ });
 }
+// Keep three positions for Liquid Match and attach both actual configurations
+// to each Taifun position. Order within one tier is contextual, not a new rank.
+function preferencePicks(ranked){
+ if(!taifun.ids.includes(ranked[0]?.config?.atom))return ranked.slice(0,3);
+ return taifun.groups.map(({tier})=>{
+  const [first,peer]=ranked.filter(x=>taifun.tier(x.config)===tier);
+  if(!first||!peer)throw new Error("Missing Taifun pair for position "+tier);
+  return {...first,peer};
+ });
+}
+function visiblePicks(picks){return picks.flatMap(x=>x.peer?[x,x.peer]:[x]);}
 function matchLiquids(config,catalog,objective="complete",limit=0){
  const input=configuration(config.atom,config);if(!input||!Array.isArray(catalog))return [];
  const fit=window.RTA_BELL_LIQUID_FIT;
@@ -794,6 +820,6 @@ function readClUnits(data){
 }
 window.RTA_SENSORY_CORE={version:V,clCount,readClUnits,axioms:AXIOMS,dimensions:DIMENSIONS,platforms:PLATFORMS,
  nife30Watt:NIFE30_WATT,allowedRegimes,modeFor,
- wires:WIRES,observations:OBS,personalABCases:PERSONAL_AB_CASES,nife30Family:NIFE30_FAMILY,personalPreferences:PERSONAL_PREFS,personalSetups,personalPreference,wireSetup,defaultConfig:defaults,config:configuration,variants,coilStylePreference,coilStyleLabel,coilStyleNote,coilLabel,
+ wires:WIRES,observations:OBS,personalABCases:PERSONAL_AB_CASES,nife30Family:NIFE30_FAMILY,taifun,preferencePicks,visiblePicks,personalPreferences:PERSONAL_PREFS,personalSetups,personalPreference,wireSetup,defaultConfig:defaults,config:configuration,variants,coilStylePreference,coilStyleLabel,coilStyleNote,coilLabel,
  physical,analyze,priority,rankBuilds,matchLiquids,bestForLiquid,liquidTags,permitted};
 })();

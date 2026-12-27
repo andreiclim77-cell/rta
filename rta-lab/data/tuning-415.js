@@ -10,8 +10,8 @@ window.RTA_LAB_CONTINUITY = {
   validated: {
     "415": "Actualizare 15.10.2026: 415 Cool preferă Dicodes NiFe30/7 și Zivipf NiFe52/6 la egalitate, apoi K1 28 GA/6. Anterior 28/5 a fost echilibrat, 29/5 compact și 29/6 mai dry; K1 Clapton/5 rămâne perechea specialistă preferată în familia Clapton.",
     "kprime": "29/5 contact = round-wire principal; 28/5 = echilibru. NiFe52/6 și NiFe30/7 sunt preferințele TC actuale; NiFe30/6 este benchmark istoric 80/20.",
-    "gtone": "A/B direct 12.10.2026: K1 29 GA / Ø2,5 / 6 contact > K1 28 GA / Ø2,5 / 5. 29/6 devine preferința round-wire curentă.",
-    "gtr": "NiFe30 TC = potrivire naturală/validată, finețe și layering.",
+    "gtone": "A/B direct 12.10.2026: K1 29 GA / Ø2,5 / 6 contact > K1 28 GA / Ø2,5 / 5. Istoric. Din 27.12, K1 28 și 29 GA cu 6 spire au aceeași prioritate.",
+    "gtr": "Prima alegere · K1 28 sau 29 GA cu 6 spire. Alternativă TC · NiFe30 sau NiFe52.",
     "kx": "28/5 = extraordinar; NiFe30 TC = extraordinar; platformă foarte purtabilă.",
     "dvarw": "FL păstrează validarea generică 28/5; CL este acum calibrat separat: insert 3×0,6 + K1 28 GA / Ø2,5 / 6 spire.",
     "klp": "A/B direct 12.10.2026: K1 28 GA / Ø2,5 / 5 contact > K1 29 GA / Ø2,5 / 6 pentru redare generală/completă; 29/5 rămâne specialist hit/TH/focus.",
@@ -224,15 +224,6 @@ window.RTA_LAB_CONTINUITY = {
       }
     }
 
-    if (atom.id === "gtone" && ["k128", "k129"].includes(wire.id)) {
-      output.wraps = wire.id === "k129" ? "6" : "5";
-      output.status = "Validat practic · GT One · A/B 12.10.2026";
-      output.noteClass = "valid";
-      output.note = wire.id === "k129"
-        ? "K1 29 GA / Ø2,5 / 6 contact este preferat practic față de 28/5: mai fin, mai separat și mai potrivit ADN-ului actual al GT One."
-        : "K1 28 GA / Ø2,5 / 5 contact rămâne alternativa mai plină, dar A/B-ul direct favorizează 29/6.";
-    }
-
     if (atom.id === "gtr" && wire.id === "nife30") {
       output.status = "Validat practic · GTR TC specialist";
       output.noteClass = "valid";
@@ -298,8 +289,7 @@ window.RTA_LAB_CONTINUITY = {
     const atom = (typeof state !== "undefined" && state && state.atom) || null;
     if (!atom) return baseWhyForLiquid(wire, ax, objective, liquid);
     if (atom.id === "kprime" && wire.id === "k129") return "K Prime folosește acum 29/5 contact ca round-wire principal: precis, prompt și concentrat";
-    if (atom.id === "gtone" && wire.id === "k129") return "GT One a validat direct 29/6 contact ca preferință round-wire față de 28/5";
-    if (atom.id === "gtone" && wire.id === "k128") return "GT One păstrează 28/5 ca alternativă mai plină; A/B-ul direct favorizează 29/6";
+    if (window.RTA_TAIFUN_K1.applies(atom.id,wire.id)) return "Una dintre cele două variante K1 preferate cu 6 spire pe "+atom.short;
     if (atom.id === "gtr" && wire.id === "nife30") return "GTR este natural cu NiFe30 TC, unde finețea, layering-ul și stabilitatea termică sunt punctele forte";
     if (atom.id === "kx" && wire.id === "k128") return "KX a validat 28/5 ca build round-wire extraordinar și foarte echilibrat";
     if (atom.id === "kx" && wire.id === "nife30") return "KX a validat NiFe30 TC ca potrivire de top pentru smoothness și consistență";
@@ -314,8 +304,7 @@ window.RTA_LAB_CONTINUITY = {
   comparisonText = function(atom, wire, output) {
     if (!atom) return baseComparisonText(atom, wire, output);
     if (atom.id === "kprime" && wire.id === "k129") return "+ 29/5 contact = round-wire principal, prompt și concentrat; 28/5 rămâne echilibrul de corp/completitudine.";
-    if (atom.id === "gtone" && wire.id === "k129") return "+ A/B direct: 29/6 contact > 28/5; mai fin, separat și potrivit platformei.";
-    if (atom.id === "gtone" && wire.id === "k128") return "+ 28/5 rămâne mai plin/corpolent; A/B-ul direct pune 29/6 înainte.";
+    if (window.RTA_TAIFUN_K1.applies(atom.id,wire.id)) return "28 și 29 GA la egalitate. Compară aceeași rețetă pe 6 spire.";
     if (atom.id === "gtr" && wire.id === "nife30") return "+ finețe, layering și consistență TC; acesta este ADN-ul validat al platformei pentru utilizator.";
     if (atom.id === "kx" && wire.id === "k128") return "+ 28/5 = round-wire extraordinar, daily și echilibrat; NiFe30 este alternativa premium la fel de naturală.";
     if (atom.id === "klp" && wire.id === "k129") return Number(output.wraps) === 5
@@ -334,8 +323,8 @@ window.RTA_LAB_CONTINUITY = {
     const base = baseGeometrySummary(atom);
     if (!atom || atom.id === "415") return base;
     if (atom.id === "kprime") return base + dnaBox("K Prime · ADN validat", ["<b>29/5 contact</b>round-wire principal", "<b>28/5</b>echilibru", "<b>NiFe52/6</b>direcție TC curentă", "<b>NiFe30/7</b>actual · /6 istoric 80/20", "<b>Geometrie</b>compactă"]);
-    if (atom.id === "gtone") return base + dnaBox("GT One · A/B round-wire validat", ["<b>29/6 contact</b>preferat practic", "<b>28/5</b>alternativă mai plină", "<b>A/B 12.10.2026</b>29/6 > 28/5", "<b>Rol</b>finețe + separare", "<b>Țintă</b>tobacco precision"]);
-    if (atom.id === "gtr") return base + dnaBox("GTR · TC specialist", ["<b>NiFe30</b>potrivire naturală", "<b>TC</b>finețe", "<b>TC</b>layering", "<b>TC</b>smoothness", "<b>Calibrare</b>rece + TCR corect"]);
+    if (window.RTA_TAIFUN_K1.ids.includes(atom.id)) return base + dnaBox(atom.short+" · preferințe personale",
+      window.RTA_TAIFUN_K1.groups.map(g=>"<b>0"+g.tier+"</b>"+g.options.map(o=>o.title).join(" sau ")));
     if (atom.id === "kx") return base + dnaBox("KX · daily premium", ["<b>28/5</b>extraordinar", "<b>NiFe30/7 TC</b>geometrie actuală · /6 test istoric", "<b>Caracter</b>echilibrat", "<b>TC</b>smooth/constant", "<b>Ergonomie</b>foarte purtabil"]);
     if (atom.id === "dvarwcl") return base + dnaBox("Dvarw CL · 3×0,6 · ADN validat", ["<b>K1 28 GA</b>Ø2,5 · 6 spire", "<b>Insert</b>3×0,6 mm", "<b>Footprint</b>multipunct / mediu-lat", "<b>Rol</b>layering + completitudine", "<b>Status</b>validat practic"]);
     if (atom.id === "dvarwfl") return base + dnaBox("Dvarw FL · confirmare curentă", ["<b>28/5</b>validat round-wire", "<b>FL/CL</b>calibrate separat", "<b>Nu se copiază</b>automat airflow-ul", "<b>Clapton SS</b>pereche dedicată", "<b>Rol</b>claritate / separare"]);
@@ -347,8 +336,7 @@ window.RTA_LAB_CONTINUITY = {
   explorerVapeText = function(atom, wire, output) {
     if (!atom) return baseExplorerVapeText(atom, wire, output);
     if (atom.id === "kprime" && wire.id === "k129") return "VALIDAT: 29/5 contact = round-wire principal, prompt și concentrat.";
-    if (atom.id === "gtone" && wire.id === "k129") return "VALIDAT: 29/5 contact = foarte direct, precis și tobacco-first.";
-    if (atom.id === "gtone" && wire.id === "k128") return "VALIDAT: 28/5 contact = foarte bun, mai echilibrat și mai plin decât 29/5.";
+    if (window.RTA_TAIFUN_K1.applies(atom.id,wire.id)) return "Alegere personală · K1 "+wire.id.slice(2)+" GA cu 6 spire. Cele două variante au aceeași prioritate.";
     if (atom.id === "gtr" && wire.id === "nife30") return "VALIDAT: NiFe30 TC este ADN-ul de finețe/layering al GTR.";
     if (atom.id === "kx" && wire.id === "k128") return "VALIDAT: 28/5 este extraordinar pe KX.";
     if (atom.id === "kx" && wire.id === "nife30") return "VALIDAT: NiFe30 TC este extraordinar și natural pe KX.";
@@ -414,9 +402,9 @@ window.RTA_LAB_CONTINUITY = {
     const orderedWires = explorerWireOrder(atom);
     const cards = orderedWires.map((wire, index) => {
       const output = buildOutput(atom, wire, neutralLiquid);
-      const preferredClass = atom.id === "415" && wire.id === "nife30";
+      const preferredClass = window.RTA_TAIFUN_K1.applies(atom.id,wire.id) || (atom.id === "415" && wire.id === "nife30");
       return `<article class="build explorer-build ${preferredClass ? "best" : wire.id === "k128" ? "baseline-build" : ""}">
-        <div class="brow"><span class="rank ${index ? "alt" : ""}">${index + 1}</span><span class="wname">${escapeHtml(wire.name)}</span>${preferredClass ? '<span class="besttxt">PREFERINȚĂ PLATFORMĂ</span>' : ""}</div>
+        <div class="brow"><span class="rank ${index ? "alt" : ""}">${legacyPosition(atom,wire,index)}</span><span class="wname">${escapeHtml(wire.name)}</span>${preferredClass ? '<span class="besttxt">PREFERINȚĂ PLATFORMĂ</span>' : ""}</div>
         <div class="spec">${escapeHtml(wire.diam)} · ${output.wraps} spire · ${escapeHtml(output.power)}</div>
         <div class="why"><b>Vape pe această platformă:</b> ${escapeHtml(explorerVapeText(atom, wire, output))}</div>
         <div class="note"><b>Airflow:</b> ${escapeHtml(footprintText(atom, wire, output))}</div>

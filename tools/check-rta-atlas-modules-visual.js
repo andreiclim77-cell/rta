@@ -35,9 +35,9 @@ async function main(){
    check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Wire first selection fits viewport');
    await page.goto('file://'+path.resolve('rta-lab/atlas-preview/index.html')+'#atomizer',{waitUntil:'domcontentloaded'});
    await page.waitForSelector('#atlasPlatform');
-   check(await page.locator('#atlasBuilds .material-path').count()===3,'Default GTR must show dual K1 then its two non-K1 historical builds without selecting a liquid');
-   check(await page.locator('#atlasBuilds .material-path .material-build-facts').count()===4,'Default GTR must show four complete coil/air/chamber/power fact sets in three positions');
-   check(await page.locator('#atlasBuilds .k1-dual-variant').count()===2,'Both 28 GA and 29 GA are visible inside position 01');
+   check(await page.locator('#atlasBuilds .material-path').count()===3,'Default GTR must show three personal pairs without selecting a liquid');
+   check(await page.locator('#atlasBuilds .material-path .material-build-facts').count()===6,'Default GTR must show six complete coil/air/chamber/power fact sets in three positions');
+   check(await page.locator('#atlasBuilds .k1-dual-variant').count()===6,'Default GTR must show two variants each on 01, 02, 03');
    await page.locator('#atlasLiquidSearch').fill('Milestone Balcan Centenary Mods');
    await page.locator('#atlasLiquidSearch').press('Enter');
    await page.waitForTimeout(650);
@@ -71,7 +71,7 @@ async function main(){
     check(await page.locator('#pageWire .lab-preferred').isVisible(),'Wire Lab opens personal GAIA A/B');
     await page.locator('#pageWire [data-personal-open="gaia"]').click();
     check((await page.locator('[data-personal-history]').textContent()).includes('#2'),'GAIA unit history survives navigation');
-    for(const id of ids.filter(key=>!['gaia','byka7plus'].includes(key))){
+    for(const id of ids.filter(key=>!['gaia','byka7plus','gtone','gtr'].includes(key))){
      await page.locator('#atlasPlatform').selectOption(id);
      const remaining=await page.evaluate(()=>window.RTA_ATLAS_MODULES.remainingBuildLeads().map(x=>x.config.wire));
      check(await page.locator('#atlasBuilds .material-path').count()===1+remaining.length,id+' must have only the first dual K1 position plus surviving non-K1 positions');
@@ -86,7 +86,18 @@ async function main(){
     }
     // The retired model remains as a technical historical record only.
     check(await page.locator('#atlasPlatform option[value="asylum"]').count()===0,'Asylum excluded from active selector');
-    await page.locator('#atlasPlatform').selectOption('gtr');
+    for(const id of ['gtone','gtr']){
+     await page.locator('#atlasPlatform').selectOption(id);
+     const cards=page.locator('#atlasBuilds .k1-dual-variant');
+     check((await cards.evaluateAll(items=>items.map(x=>x.dataset.buildWire+'/'+x.dataset.buildWraps).join(',')))==='k128/6,k129/6,nife30/7,nife52/6,k128/5,k129/5',id+' all three equal pairs');
+     check(await page.locator('#atlasBuilds .material-path').count()===3,id+' three paired cards');
+     check(await page.locator('#atlasBuilds .material-path .material-build-facts>div').count()===30,id+' all facts');
+     check(await page.locator('#atlasBuilds .material-path [data-atlas-build]').count()===6,id+' six Wire Lab handoffs');
+     const tcText=await page.locator('#atlasBuilds .k1-dual-card').nth(1).innerText();
+     check(tcText.includes('TCR 320')&&tcText.includes('TCR 310'),id+' alloy-specific TCR');
+     check((await page.locator('#atlasBuilds .k1-dual-card').first().innerText()).includes('PRIMA ALEGERE PERSONALĂ'),id+' visible personal priority');
+     check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id+' no horizontal overflow');
+    }
     check(await page.locator('#atlasAir').inputValue()==='both','GTR airflow preserved');
     const payload=await page.locator('#atlasBuilds [data-atlas-build]').first().getAttribute('data-atlas-build');
     await page.locator('#atlasBuilds [data-atlas-build]').first().click();
