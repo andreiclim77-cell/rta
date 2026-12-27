@@ -1,5 +1,9 @@
 # RTA Lab · 27 decembrie 2026
 
+> **27.12.2026 · [Extindere pe 11 platforme](RTA_UPDATE_20261227_EXTINDERE.md)**
+> GT One, GTR, KX, KLP, Dvarw CL și FL, Muted+, Prime Minister Freehand și Rhodesian/Standard, Minister MTL și Diplomat v1.5: 01 K1 28 sau 29 GA/6; 02 TC Dicodes NiFe30 TCR320/7 SPACED sau Zivipf NiFe52 TCR310/6 SPACED; 03 K1 28 sau 29 GA/5. Cele două variante ale fiecărui rang sunt egale. Pe Muted+ se păstrează 28/6 CONTACT, pe KLP 28/5 CONTACT. Configurațiile fizice și rezultatele testelor istorice nu sunt rescrise. Aceste decizii prevalează asupra ordinii anterioare de mai jos.
+
+
 ## Taifun GT One și Taifun GTR
 
 Preferințele declarate sunt aceleași pe ambele modele. Fiecare poziție cuprinde două variante la egalitate.

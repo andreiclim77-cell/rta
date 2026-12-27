@@ -1,5 +1,9 @@
 # RTA LAB — PROTOCOL CANONIC DE RELUARE ȘI SALVARE
 
+> **27.12.2026 · [Extindere pe 11 platforme](RTA_UPDATE_20261227_EXTINDERE.md)**
+> GT One, GTR, KX, KLP, Dvarw CL și FL, Muted+, Prime Minister Freehand și Rhodesian/Standard, Minister MTL și Diplomat v1.5: 01 K1 28 sau 29 GA/6; 02 TC Dicodes NiFe30 TCR320/7 SPACED sau Zivipf NiFe52 TCR310/6 SPACED; 03 K1 28 sau 29 GA/5. Cele două variante ale fiecărui rang sunt egale. Pe Muted+ se păstrează 28/6 CONTACT, pe KLP 28/5 CONTACT. Configurațiile fizice și rezultatele testelor istorice nu sunt rescrise. Aceste decizii prevalează asupra ordinii anterioare de mai jos.
+
+
 > **27.12.2026 · [Preferințe actuale GT One și GTR](RTA_UPDATE_20261227.md)**
 > 01 · K1 28 sau 29 GA cu 6 spire. 02 · Dicodes NiFe30 TCR 320 cu 7 spire sau Zivipf NiFe52 TCR 310 cu 6 spire în TC. 03 · K1 28 sau 29 GA cu 5 spire. Variantele fiecărei poziții sunt la egalitate. Această ordine are prioritate pentru cele două modele, inclusiv în tabelul de pe prima pagină. Păstrează observațiile istorice și inventarul din 22 decembrie.
 

@@ -4,7 +4,7 @@
  */
 (() => {
   window.RTA_LAB_PERSONAL_BUILD_DNA = {
-    date: window.RTA_TAIFUN_K1.date,
+    date: window.RTA_PREFERRED_COILS.date,
     name: "PERSONAL 5-WRAP PREFERENCE / COMPACT-COIL BIAS",
     principle: "Priorul 29/5 contact se aplică numai când platforma nu are preferințe directe mai puternice: KLP/KX/K Prime preferă egal familia TC NiFe30/NiFe52, GT One și GTR preferă K1 28 sau 29 GA cu 6 spire, Muted+ preferă NiFe30/7 sau NiFe52/6 spaced apoi K1 28/6 contact, Dvarw CL/FL preferă insert 3×0,6.",
     interpretation: "Preferința sugerează masă termică redusă + footprint compact + ramp-up rapid + vaporizare focalizată. Este interpretare mecanică, nu fapt universal demonstrat.",
@@ -38,7 +38,7 @@
 
   wireBonus = function(atom, wire, ax, objective, liquid) {
     let bonus = baseWireBonus(atom, wire, ax, objective, liquid);
-    if (!wire || window.RTA_TAIFUN_K1.ids.includes(atom?.id)) return bonus;
+    if (!wire || window.RTA_PREFERRED_COILS.ids.includes(atom?.id)) return bonus;
     if (wire.id === "k129") bonus += 0.55;
     if (wire.id === "k128") bonus += 0.30;
     if (atom && ["klp","kx","kprime"].includes(atom.id) && wire.id === "k129") bonus += 0.45; // K1 29 GA = secondary choice after NiFe TC, Nov 3
@@ -53,7 +53,7 @@
     if (!atom || !wire || !output) return output;
 
     // Priorități noi ale utilizatorului, înaintea logicii generice 29/5 contact.
-    if (window.RTA_TAIFUN_K1.applies(atom.id,wire.id)) return output;
+    if (window.RTA_PREFERRED_COILS.applies(atom.id,wire.id)) return output;
     if (wire.id === "k129" && ["klp","kx","kprime"].includes(atom.id)) {
       const main=atom.id==="kprime"?5:6;
       output.wraps=String(main);
@@ -153,7 +153,7 @@
     whyForLiquid = function(wire, ax, objective, liquid) {
       const base = baseWhyForLiquid(wire, ax, objective, liquid);
       const atom = (typeof state !== "undefined" && state && state.atom) || null;
-      if (!wire || !atom || window.RTA_TAIFUN_K1.applies(atom.id,wire.id)) return base;
+      if (!wire || !atom || window.RTA_PREFERRED_COILS.applies(atom.id,wire.id)) return base;
       if (wire.id === "k129") {
         if (atom.id === "pmfree" && isNet(liquid)) return base;
         if (atom.id === "415" && Number(buildOutput(atom, wire, liquid).wraps) === 6) return base;
@@ -175,7 +175,7 @@
   if (baseComparisonText) {
     comparisonText = function(atom, wire, output) {
       const base = baseComparisonText(atom, wire, output);
-      if (!atom || !wire || window.RTA_TAIFUN_K1.applies(atom.id,wire.id)) return base;
+      if (!atom || !wire || window.RTA_PREFERRED_COILS.applies(atom.id,wire.id)) return base;
       if (wire.id === "k129" && Number(output && output.wraps) === 5) {
         return `${base} · Prior personal: 29/5 contact înainte de 29/6, dacă platforma nu are o excepție validată.`;
       }

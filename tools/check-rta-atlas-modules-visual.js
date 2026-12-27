@@ -71,7 +71,7 @@ async function main(){
     check(await page.locator('#pageWire .lab-preferred').isVisible(),'Wire Lab opens personal GAIA A/B');
     await page.locator('#pageWire [data-personal-open="gaia"]').click();
     check((await page.locator('[data-personal-history]').textContent()).includes('#2'),'GAIA unit history survives navigation');
-    for(const id of ids.filter(key=>!['gaia','byka7plus','gtone','gtr'].includes(key))){
+    for(const id of ids.filter(key=>!['gaia', 'byka7plus', 'gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat'].includes(key))){
      await page.locator('#atlasPlatform').selectOption(id);
      const remaining=await page.evaluate(()=>window.RTA_ATLAS_MODULES.remainingBuildLeads().map(x=>x.config.wire));
      check(await page.locator('#atlasBuilds .material-path').count()===1+remaining.length,id+' must have only the first dual K1 position plus surviving non-K1 positions');
@@ -86,7 +86,7 @@ async function main(){
     }
     // The retired model remains as a technical historical record only.
     check(await page.locator('#atlasPlatform option[value="asylum"]').count()===0,'Asylum excluded from active selector');
-    for(const id of ['gtone','gtr']){
+    for(const id of ['gtone', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'gtr']){
      await page.locator('#atlasPlatform').selectOption(id);
      const cards=page.locator('#atlasBuilds .k1-dual-variant');
      check((await cards.evaluateAll(items=>items.map(x=>x.dataset.buildWire+'/'+x.dataset.buildWraps).join(',')))==='k128/6,k129/6,nife30/7,nife52/6,k128/5,k129/5',id+' all three equal pairs');

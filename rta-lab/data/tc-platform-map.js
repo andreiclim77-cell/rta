@@ -7,9 +7,9 @@
  */
 (() => {
   window.RTA_LAB_TC_PLATFORM_MAP = {
-    date: "2026-11-27",
-    principle: "Pe GTR se pornește cu K1 28 sau 29 GA, 6 spire. În modul TC pe KLP, GTR, KX și K Prime, utilizatorul pune la egalitate ca PREFERINȚĂ SENZORIALĂ Dicodes NiFe30 TCR320 și Zivipf NiFe52 TCR310. Nu sunt aliaje identice, iar setările TC se aleg separat. Baseline personal actual: Dicodes NiFe30/7 SPACED pe orice atomizor compatibil, Zivipf NiFe52/6 SPACED; NiFe30/6 rămâne istoric selectabil. Pe 415 urmează K1 28 GA / 6 spire.",
-    personalEqualPreference: {atoms:["klp","kx","kprime","415","muted"],first:["Dicodes RESISTHERM NiFe30","Zivipf NiFe52"],second:"Kanthal A1 (K1)",evidence:"declarație directă 14.10.2026; nu confirmă A/B cross-alloy pe fiecare atomizor"},
+    date: "2026-12-27",
+    principle: "Pe cele 11 platforme actualizate se pornește cu K1 28 sau 29 GA, 6 spire, apoi familia NiFe în TC. În modul TC pe KLP, GTR, KX și K Prime, utilizatorul pune la egalitate ca PREFERINȚĂ SENZORIALĂ Dicodes NiFe30 TCR320 și Zivipf NiFe52 TCR310. Nu sunt aliaje identice, iar setările TC se aleg separat. Baseline personal actual: Dicodes NiFe30/7 SPACED pe orice atomizor compatibil, Zivipf NiFe52/6 SPACED; NiFe30/6 rămâne istoric selectabil. Pe 415 urmează K1 28 GA / 6 spire.",
+    personalEqualPreference: {atoms:["kprime","415"],secondOn:window.RTA_PREFERRED_COILS.ids,first:["Dicodes RESISTHERM NiFe30","Zivipf NiFe52"],second:"Kanthal A1 (K1)",evidence:"declarație directă 14.10.2026; nu confirmă A/B cross-alloy pe fiecare atomizor"},
     materials: {
       dicodesResisthermNiFe30: {
         wire: "Dicodes RESISTHERM NiFe30",
@@ -102,7 +102,7 @@
     if (atom.id === "klp") {
       output.wraps = "7";
       output.power = "TC · valorile W/°C sunt orientative, nu test KLP/7";
-      output.status = "Preferință #1 la egalitate · KLP · Dicodes NiFe30 / Zivipf NiFe52";
+      output.status = "A doua alegere la egalitate · KLP · Dicodes NiFe30 / Zivipf NiFe52";
       output.noteClass = "valid";
       output.note = "KLP actual: Dicodes NiFe30 TCR320/7 = Zivipf NiFe52 TCR310/6 ca preferință personală, apoi K1. NiFe30/7 se simte mai coerent TC; TH direct poate scădea, dar crește bogăția percepută pe palat. Testul DNA 220°C/16 W, cu rezultate față de K1 28/5, aparține EXCLUSIV vechiului NiFe30/6; nu atribui aceste setări noului /7 și nici aliajului NiFe52. Nu este A/B controlat pe toate lichidele.";
       return output;
@@ -123,9 +123,9 @@
 
     if (atom.id === "kx") {
       output.wraps = "7";
-      output.status = "Preferință #1 la egalitate · KX · NiFe30/7 / NiFe52/6";
+      output.status = "A doua alegere la egalitate · KX · NiFe30/7 / NiFe52/6";
       output.noteClass = "valid";
-      output.note = "Pe Kayfun X, Dicodes RESISTHERM NiFe30 TCR320/7 și Zivipf NiFe52 TCR310/6 sunt la egalitate ca preferință actuală, K1 fiind alternativa secundară. Testul istoric NiFe30/6 rămâne valabil numai în condițiile sale, fără A/B izolat al noului /7.";
+      output.note = "Pe Kayfun X, Dicodes RESISTHERM NiFe30 TCR320/7 și Zivipf NiFe52 TCR310/6 sunt la egalitate ca preferință actuală, K1 cu 6 spire fiind prima alegere. Testul istoric NiFe30/6 rămâne valabil numai în condițiile sale, fără A/B izolat al noului /7.";
       return output;
     }
 

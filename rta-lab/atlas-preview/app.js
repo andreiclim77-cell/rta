@@ -123,7 +123,7 @@ function rankFor(liquidIndex,moodId,momentId,override={}){
   // entry is never substituted with a second NiFe duplicate. Fill remaining
   // slots with the best contextual non-NiFe material.
   const candidates=core.rankBuilds(a.id,liquid,goal);
-  if(core.taifun.ids.includes(a.id))return {id:a.id,atom:atomById(a.id),score:a.score,position:i+1,builds:core.preferencePicks(candidates)};
+  if(core.preferredCoils.ids.includes(a.id))return {id:a.id,atom:atomById(a.id),score:a.score,position:i+1,builds:core.preferencePicks(candidates)};
   const picks=[],used=new Set();
   for(const item of candidates){
    if(used.has(item.config.wire))continue;
@@ -169,12 +169,12 @@ function renderCoil(config){
 }
 function renderBuild(result,rank,liquid){
  const cfg=result.config,w=core.wires[cfg.wire];
- const tier=core.taifun.tier(cfg);
+ const tier=core.preferredCoils.tier(cfg);
  if(tier)rank=tier;
  const evidence=evidenceFor(result,liquid);
  const line=vapeDescription(result,liquid);
  return '<article class="build-card'+(rank===1?' build-lead':'')+'">'+
-  '<span class="build-badge">'+(tier?'0'+tier+' · '+core.taifun.groups[tier-1].label.toUpperCase():rank===1?'01 · CEA MAI BUNĂ POTRIVIRE CALCULATĂ':'0'+rank+' · ALTERNATIVĂ CONTEXTUALĂ')+'</span>'+
+  '<span class="build-badge">'+(tier?'0'+tier+' · '+core.preferredCoils.groups[tier-1].label.toUpperCase():rank===1?'01 · CEA MAI BUNĂ POTRIVIRE CALCULATĂ':'0'+rank+' · ALTERNATIVĂ CONTEXTUALĂ')+'</span>'+
   '<strong>'+esc(w.name)+' / '+esc(core.coilLabel(cfg))+'</strong>'+
   '<div class="build-visual">'+renderCoil(cfg)+'</div>'+
   '<div class="build-technical"><b>Insert:</b> '+esc(tech(cfg.atom).air.find(a=>a.id===cfg.air)?.label||"variabil")+'<br>'+
@@ -203,7 +203,7 @@ function renderResult(item,liquid){
  '<div class="card-body"><span class="card-overline">0'+item.position+' / '+esc(item.position===1?"POTRIVIREA CONTEXTUALĂ PRINCIPALĂ":"O ALTĂ INTERPRETARE")+'</span>'+
  '<h3>'+esc(item.atom.short)+'</h3>'+
  '<p>'+esc(vapeDescription(best,liquid))+'</p>'+
- '<div class="best-config"><span>'+(best.peer?'PRIMA ALEGERE':'BEST BUILD')+'</span> · '+esc(best.peer?core.taifun.title:buildString(best))+'</div>'+
+ '<div class="best-config"><span>'+(best.peer?'PRIMA ALEGERE':'BEST BUILD')+'</span> · '+esc(best.peer?core.preferredCoils.title:buildString(best))+'</div>'+
  '<div class="sensory-tokens">'+strengths+'</div></div>'+
  '<div class="card-side"><span class="card-rank">0'+item.position+'</span>'+
  '<button type="button" class="open-builds" data-expand="'+esc(item.id)+'" aria-expanded="'+String(selected)+'" aria-controls="detail-'+esc(item.id)+'">'+(selected?'Închide buildurile':'Vezi '+count+' builduri și diferențele')+' <span aria-hidden="true">'+(selected?'−':'+')+'</span></button></div></div>'+
