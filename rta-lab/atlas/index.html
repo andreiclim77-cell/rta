@@ -89,37 +89,32 @@
     </section>
     <section class="frame cinema-collection" id="cinemaCollection" aria-labelledby="cinemaCollectionTitle">
       <style>
-        .cinema-collection{padding:clamp(16px,3vw,30px);margin-block:18px;border:1px solid rgba(198,166,111,.25)}
-        .cinema-collection .cinema-kicker{display:block;color:#cead77;font-size:.72rem;letter-spacing:.18em;font-weight:700}
-        .cinema-collection h2{color:#f6e8d0;margin:.35rem 0 .45rem;font-size:clamp(1.35rem,3vw,2rem);line-height:1.2}
-        .cinema-collection p{color:#a7b2b7;font-size:.88rem;margin:0 0 1rem;line-height:1.6}
-        .cinema-collection .cinema-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px;margin:.45rem 0 1rem}
-        .cinema-collection .cinema-group{color:#c5a873;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin:1.15rem 0 .3rem}
-        .cinema-collection .cinema-format{display:flex;align-items:center;gap:12px;padding:13px 12px;min-height:44px;background:linear-gradient(130deg,#142028,#0b1319);border:1px solid #293842;border-radius:10px;text-decoration:none;color:#f2ebdf;min-width:0}
-        .cinema-collection .cinema-format:hover,.cinema-collection .cinema-format:focus-visible{border-color:#cead77;outline:2px solid #cead77;outline-offset:2px}
-        .cinema-collection .cinema-num{color:#cead77;font-weight:600;letter-spacing:.06em;font-variant-numeric:tabular-nums;flex:none}
-        .cinema-collection .cinema-name{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:600;font-size:.91rem;line-height:1.35}
-        .cinema-collection .cinema-arrow{color:#cead77;flex:none}
-        .cinema-collection .cinema-all{display:inline-block;color:#e3c18a;font-size:.86rem;text-decoration:underline;text-underline-offset:3px;margin-top:3px}
+        .cinema-collection{padding:10px 12px;margin-block:10px;border:1px solid rgba(198,166,111,.17);background:rgba(11,19,25,.45)}
+        .cinema-collection .cinema-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+        .cinema-collection h2{color:#d5c4a4;margin:0;font-size:.88rem;font-weight:600;letter-spacing:.04em;line-height:1.35}
+        .cinema-collection .cinema-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+        .cinema-collection .cinema-format{display:flex;align-items:center;gap:5px;padding:5px 7px;min-height:34px;background:rgba(18,30,38,.44);border:1px solid rgba(132,157,166,.14);border-radius:5px;text-decoration:none;color:#b9c3c6;min-width:0}
+        .cinema-collection .cinema-format:hover,.cinema-collection .cinema-format:focus-visible{border-color:#cead77;color:#f6e8d0;outline:1px solid #cead77;outline-offset:1px}
+        .cinema-collection .cinema-num{color:#cead77;font-size:.68rem;font-weight:600;font-variant-numeric:tabular-nums;flex:none}
+        .cinema-collection .cinema-name{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:500;font-size:.75rem;line-height:1.25}
+        .cinema-collection .cinema-arrow{color:#cead77;font-size:.65rem;flex:none}
+        .cinema-collection .cinema-all{color:#c5a873;font-size:.72rem;text-decoration:underline;text-underline-offset:2px}
+        @media(max-width:700px){.cinema-collection .cinema-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
       </style>
-      <span class="cinema-kicker">RTA LAB / CINEMA COLLECTION</span>
-      <h2 id="cinemaCollectionTitle">11 formate video</h2>
-      <p>Catalog de referință. Selectează un nume pentru a ajunge la clipul din galeria privată în Drive.</p>
-      <h3 class="cinema-group">Ediția originală</h3>
-      <div class="cinema-grid"><a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.17z1un66r2x4" target="_blank" rel="noopener noreferrer"><span class="cinema-num">00</span><span class="cinema-name">Triarch Original – Luxury Edition</span><span class="cinema-arrow" aria-hidden="true">↗</span></a></div>
-      <h3 class="cinema-group">Cinematic &amp; design</h3>
-      <div class="cinema-grid"><a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.iqeqh2cmp8pl" target="_blank" rel="noopener noreferrer"><span class="cinema-num">01</span><span class="cinema-name">Manhattan Night</span><span class="cinema-arrow" aria-hidden="true">↗</span></a>
-<a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.cul2j1v7cgs" target="_blank" rel="noopener noreferrer"><span class="cinema-num">02</span><span class="cinema-name">Optical Precision</span><span class="cinema-arrow" aria-hidden="true">↗</span></a>
-<a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.g80isw9gs51t" target="_blank" rel="noopener noreferrer"><span class="cinema-num">03</span><span class="cinema-name">Black Signature Auto</span><span class="cinema-arrow" aria-hidden="true">↗</span></a>
-<a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.wwmjl57ybdmm" target="_blank" rel="noopener noreferrer"><span class="cinema-num">04</span><span class="cinema-name">Rosso Technology</span><span class="cinema-arrow" aria-hidden="true">↗</span></a>
-<a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.mlk5vzxe8ic9" target="_blank" rel="noopener noreferrer"><span class="cinema-num">05</span><span class="cinema-name">White Gallery</span><span class="cinema-arrow" aria-hidden="true">↗</span></a></div>
-      <h3 class="cinema-group">Atelier &amp; precizie</h3>
-      <div class="cinema-grid"><a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.4l6vezj6olhd" target="_blank" rel="noopener noreferrer"><span class="cinema-num">06</span><span class="cinema-name">Steel Atelier</span><span class="cinema-arrow" aria-hidden="true">↗</span></a>
-<a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.rxirxv5bnehe" target="_blank" rel="noopener noreferrer"><span class="cinema-num">07</span><span class="cinema-name">CNC Blueprint</span><span class="cinema-arrow" aria-hidden="true">↗</span></a>
-<a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.feqprn39gj36" target="_blank" rel="noopener noreferrer"><span class="cinema-num">08</span><span class="cinema-name">Gear Drilling</span><span class="cinema-arrow" aria-hidden="true">↗</span></a>
-<a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.oebwzjmg05re" target="_blank" rel="noopener noreferrer"><span class="cinema-num">09</span><span class="cinema-name">Denford Turning</span><span class="cinema-arrow" aria-hidden="true">↗</span></a>
-<a class="cinema-format" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit#heading=h.b0yrofdez6dw" target="_blank" rel="noopener noreferrer"><span class="cinema-num">10</span><span class="cinema-name">Watchmaker Heritage</span><span class="cinema-arrow" aria-hidden="true">↗</span></a></div>
-      <a class="cinema-all" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit" target="_blank" rel="noopener noreferrer">Deschide galeria privată completă ↗</a>
+      <div class="cinema-heading"><h2 id="cinemaCollectionTitle">Cinema Collection · 11 formate</h2><a class="cinema-all" href="https://docs.google.com/document/d/1bYkGfPhh1pC7zVFPi7H9mejrXM_Ukg9Gfh8oEjd_fEw/edit" rel="noopener noreferrer">Index privat ↗</a></div>
+      <div class="cinema-grid">
+        <a class="cinema-format" href="https://drive.google.com/file/d/1Ou9yMv8fJtZJGaL89ekWnBd-EHU6q7tx/view" rel="noopener noreferrer" aria-label="Redă Triarch Original – Luxury Edition"><span class="cinema-num">00</span><span class="cinema-name">Triarch Original – Luxury Edition</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1KRd7NnaWz1dr5s80OM44TPudgCw0RKVu/view" rel="noopener noreferrer" aria-label="Redă Manhattan Night"><span class="cinema-num">01</span><span class="cinema-name">Manhattan Night</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1kLhoMAL_Xmuxv7Qjx9VTh7c2ZTJU0BMa/view" rel="noopener noreferrer" aria-label="Redă Optical Precision"><span class="cinema-num">02</span><span class="cinema-name">Optical Precision</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1jMJaFcrGV4P6mHgCfzOPxAhhFPsVf0qZ/view" rel="noopener noreferrer" aria-label="Redă Black Signature Auto"><span class="cinema-num">03</span><span class="cinema-name">Black Signature Auto</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1vOcmSRlGkfk_ONZwX1x65Il3jFcBfkgf/view" rel="noopener noreferrer" aria-label="Redă Rosso Technology"><span class="cinema-num">04</span><span class="cinema-name">Rosso Technology</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1gd8GdfvZl8V2W547t1nsMhFGQzND4VW9/view" rel="noopener noreferrer" aria-label="Redă White Gallery"><span class="cinema-num">05</span><span class="cinema-name">White Gallery</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1AxNPFDBarIxWWCi6tcWvKqLufToFEXv2/view" rel="noopener noreferrer" aria-label="Redă Steel Atelier"><span class="cinema-num">06</span><span class="cinema-name">Steel Atelier</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1mxHrh3ETJ5bdjiDv4FfxKlVUFetLIJ9d/view" rel="noopener noreferrer" aria-label="Redă CNC Blueprint"><span class="cinema-num">07</span><span class="cinema-name">CNC Blueprint</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1qesMi67kCJ68gazHhNWCDLeRmq2vG84W/view" rel="noopener noreferrer" aria-label="Redă Gear Drilling"><span class="cinema-num">08</span><span class="cinema-name">Gear Drilling</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1BfFrScNZVYUYdt8WfdWSmgs2vOgRV4j7/view" rel="noopener noreferrer" aria-label="Redă Denford Turning"><span class="cinema-num">09</span><span class="cinema-name">Denford Turning</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+        <a class="cinema-format" href="https://drive.google.com/file/d/1XAS1AjdgD9rA3H1MnsiILP10A9hKU4Qr/view" rel="noopener noreferrer" aria-label="Redă Watchmaker Heritage"><span class="cinema-num">10</span><span class="cinema-name">Watchmaker Heritage</span><span class="cinema-arrow" aria-hidden="true">▶</span></a>
+      </div>
     </section>
     <section class="atlas-ghid-promo frame" aria-labelledby="atlasGhidTitle">
       <a class="atlas-ghid-promo-link" href="https://ghid-rta.ro/" target="_blank" rel="noopener noreferrer">
