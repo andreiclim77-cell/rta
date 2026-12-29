@@ -1,4 +1,4 @@
-// Preserve all 16 technical models: historical QA still checks sold/retired
+// Preserve all 18 technical models: historical QA still checks sold/retired
 // atomizers. Only the live recommendation and selection paths are filtered.
 const ATOMS = window.RTA_CORE.atoms || [];
 const ACTIVE_ATOMS = ATOMS.filter(atom=>!['415','kv3','asylum'].includes(atom.id));
@@ -31,6 +31,8 @@ const escapeHtml = value => String(value ?? "")
 // Keep the original airflow baseline for audit. Apply current personal
 // preferences before using the rules in V10 (cards, explorer and output).
 const AIRFLOW_BASELINES = {
+  "gaia": { k128: 6, k129: 6, reason: "GAIA: TOP personal K1 28/6 conică; 29/6 alternativă." },
+  "byka7plus": { k128: 5, k129: 5, reason: "V7+ baseline estimativ; regula personală K1/6 prevalează." },
   "415":      { k128: 5, k129: 6, reason: "Cele trei jeturi 3×0,9 mm cer mai multă acoperire pentru 29 GA; 28/5 rămâne alternativa round-wire mai plină." },
   "kprime":   { k128: 5, k129: 5, reason: "03.11.2026: după NiFe30/7 sau NiFe52/6, K1 29 GA / 5 ori 6 spire, contact sau spaced. 29/5 este defaultul V10; 29/6 rămâne alternativă, fără superioritate A/B universală." },
   "gtone":    { k128: 5, k129: 5, reason: "Istoric noiembrie · 29/5 SPACED apreciat. A/B anterior între 29/6 și 28/5." },
@@ -62,6 +64,8 @@ const CONTACT_WIDTH_MM = {
 
 /* Compatibilitatea Claptonului cu platforma. Scorul intră în recomandare; nota apare în Explorer. */
 const CLAPTON_PLATFORM = {
+  "gaia": { k1clap: 0.0, ssclap: 0.0 },
+  "byka7plus": { k1clap: 0.0, ssclap: 0.0 },
   "415":      { k1clap: 0.90, ssclap: 0.55 },
   "kprime":   { k1clap: 0.20, ssclap: 0.35 },
   "gtone":    { k1clap: -0.80, ssclap: -0.60 },

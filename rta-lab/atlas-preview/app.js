@@ -1,5 +1,5 @@
 /* RTA Sensory Atlas · standalone Home + Liquid Cinema prototype.
-   Verified commercial 700 catalog / 13 scored RTAs + 2 personal records / 16 historical classic models.
+   Verified commercial 700 catalog / 15 scored platforms / 18 technical models including history.
    Concept preview: no edits to V10 engine, no invented reviews, percentages or product photos. */
 (function(){
 "use strict";
@@ -20,7 +20,7 @@ window.RTA_ATLAS_COLLECTION=Object.freeze({
 });
 const core=window.RTA_SENSORY_CORE;
 const moodEngine=window.RTA_MOOD_MATCH;
-if(!core||!moodEngine||catalog.length!==700||window.RTA_ATLAS_CATALOG?.edition!=='20261015-700-v1'||(sourceAtoms.length!==16||atoms.length!==13))return;
+if(!core||!moodEngine||catalog.length!==700||window.RTA_ATLAS_CATALOG?.edition!=='20261015-700-v1'||(sourceAtoms.length!==18||atoms.length!==15))return;
 const moodList=moodEngine.moods, momentList=moodEngine.moments;
 const defaultLiquid=(()=>{
  const exact=catalog.findIndex(x=>x.brand==="La Tabaccheria"&&x.name==="Balkan Mixture");

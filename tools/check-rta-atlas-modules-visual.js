@@ -45,21 +45,21 @@ async function main(){
    await page.locator('#atlasLiquidSearch').press('Enter');
    await page.waitForTimeout(650);
    check(await page.locator('#pageAtomizer').isVisible(),'Hash deep link must open Atomizer Atlas');
-   check(await page.locator('.platform-tile').count()===13,'All 13 active classic RTAs must be available');
+   check(await page.locator('.platform-tile').count()===15,'All 15 active platforms must be available');
    check(await page.locator('[data-boro-owned="taifun-gaia-boro"]').count()===1,'GAIA Boro is inventoried independently without fake build rankings');
    if(width===390){
     const ids=await page.locator('#atlasPlatform option').evaluateAll(els=>els.map(x=>x.value));
-    check(ids.length===15&&ids.includes('gaia')&&ids.includes('byka7plus')&&!['asylum','415','kv3'].some(id=>ids.includes(id)),'15 active platforms, no retired or sold models');
+    check(ids.filter(Boolean).length===15&&ids.includes('gaia')&&ids.includes('byka7plus')&&!['asylum','415','kv3'].some(id=>ids.includes(id)),'15 active platforms, no retired or sold models');
     for(const id of ['gaia','byka7plus']){
      await page.locator('#atlasPlatform').selectOption(id);
      check(await page.locator('#pageAtomizer .lab-personal').count()===1,'Personal record visible');
-     check(await page.locator('#pageAtomizer #atlasBuilds').count()===0,'No simulated build for '+id);
+     check(await page.locator('#pageAtomizer #atlasBuilds').count()===1,'Full build model for '+id);
      check(await page.locator('#pageAtomizer [data-personal-build]').count()===(id==='gaia'?2:0),'Only GAIA has a reported pair');
      check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),id+' record fits mobile');
     }
     await page.locator('#atlasPlatform').selectOption('gaia');
     check((await page.locator('#pageAtomizer .lab-preferred').innerText()).includes('Cameră conică'),'GAIA 28 GA preferred chamber');
-    await page.locator('#pageAtomizer .lab-journal summary').click();
+    await page.locator('#pageAtomizer .lab-personal .lab-journal summary').click();
     const form=page.locator('form[data-lab-record="gaia"]');
     await form.locator('[name=unit]').selectOption('2');
     await form.locator('[name=build]').fill('K1 28 GA #2');
@@ -75,7 +75,7 @@ async function main(){
     check(await page.locator('#pageWire [data-personal-wire]').count()===6,'Wire Lab opens the selected V7+ preferences');
     await page.locator('#pageWire [data-personal-open="gaia"]').click();
     check((await page.locator('[data-personal-history]').textContent()).includes('#2'),'GAIA unit history survives navigation');
-    for(const id of ids.filter(key=>!['gaia', 'byka7plus', 'gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka'].includes(key))){
+    for(const id of ids.filter(key=>!['', 'gaia', 'byka7plus', 'gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka', 'byka7plus'].includes(key))){
      await page.locator('#atlasPlatform').selectOption(id);
      const remaining=await page.evaluate(()=>window.RTA_ATLAS_MODULES.remainingBuildLeads().map(x=>x.config.wire));
      check(await page.locator('#atlasBuilds .material-path').count()===1+remaining.length,id+' must have only the first dual K1 position plus surviving non-K1 positions');

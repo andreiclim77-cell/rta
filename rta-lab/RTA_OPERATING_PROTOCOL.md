@@ -1,5 +1,8 @@
 # RTA LAB — PROTOCOL CANONIC DE RELUARE ȘI SALVARE
 
+> **29.12.2026 — [GAIA și BY-ka V7+ integrate în motor](RTA_UPDATE_20261229_MODELS.md).** 15 profiluri senzoriale active (18 tehnice inclusiv istoricul), 45 exemplare fizice. GAIA conică/28 GA/6/Ø2,5 rămâne TOP personal; V7+ are cele șase asocieri din cele trei trepte. Ambele primesc scoruri tehnice **estimate**, nu validare A/B inventată. Această actualizare prevalează asupra limitelor de modelare din 22 și 27 decembrie.
+
+
 > **27.12.2026 · [BY-ka V7+ și V11](RTA_UPDATE_20261227_BYKA.md)**
 > Ambele au aceeași ordine cu celelalte 11 modele: 01 K1 28/29 GA cu 6 spire, 02 Dicodes NiFe30 TCR320/7 SPACED sau Zivipf NiFe52 TCR310/6 SPACED în TC, 03 K1 28/29 GA cu 5 spire. V11 păstrează pinul 1,2 mm în simulator; V7+ rămâne fișă personală distinctă, cu toate șase asocierile, fără parametri ori scoruri inventate. Total: 13 platforme actualizate, dintre care 12 simulate.
 

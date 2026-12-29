@@ -11,6 +11,8 @@ var SOURCE_ASYLUM="https://www.vapstor.fr/en/atomiseurs/4037-asylum-rta-v3-by-yg
 /* Prior qualitative fit values on a 1..5 internal scale.
    Class order follows CLASSES. They are calibrated hypotheses, not measurements. */
 var PLATFORMS={
+ gaia:{fit:[4.25,4.50,4.35,4.45],chamber:"Cameră sferică",character:"Boro, profil complex orientativ; preferința personală este camera conică cu K1 28/6."},
+ byka7plus:{fit:[4.25,4.55,4.30,4.50],chamber:"Cameră originală V7+",character:"Ipoteză de corp și integrare a blendurilor dark; nu rezultat A/B."},
  "415":{fit:[4.05,4.70,4.10,4.65],chamber:"Cool · cameră originală",character:"Densitate, corp și integrarea aromelor complexe."},
  kprime:{fit:[4.50,4.45,4.50,4.25],chamber:"Cameră originală",character:"Echilibru și finețe în tutunuri curate, inclusiv NET."},
  gtone:{fit:[4.92,3.90,4.82,3.75],chamber:"Clopot original GT One",character:"Tutun direct, sec, cu structură de frunză și hit precis."},
@@ -35,6 +37,10 @@ function bell(id,name,bonus,tones,character,status,source,note) {
 /* Source-grounded existence of interchangeable bells; individual liquid rankings remain estimations. */
 var PM_SHARED_AFFINITY={simple:3.9,dry:4.8,bright:4.2,dark:4.8,burley:4.7,kentucky:4.8,latakia:5,oriental:5,perique:4.6,cigar:5,pipe:4.3,citrus:4.6,alcohol:4.9,nuts:4.4,coffeeCocoa:4.5,sweet:3.7,layers:5};
 var MULTI={
+ gaia:{defaultId:"conical",bells:[
+  bell("conical","Conică",[0,.10,.04,.12],{layers:.08},"Separare estimată; cameră preferată personal cu K1 28/6","existență documentată; efect estimat","https://shop.smokerstore.de/verdampfer/gaia/2233/taifun-gaia"),
+  bell("spherical","Sferică / rotundă",[.02,.08,.02,0],{sweet:.06,body:.08},"Integrare și corp ca ipoteză tehnică","cameră standard; efect estimat","https://shop.smokerstore.de/verdampfer/gaia/2233/taifun-gaia")
+ ]},
  diplomat:{defaultId:"duke",bells:[
   bell("duke","Duke",[.06,.19,.10,.13],{layers:.10,bright:.06},
    "Echilibrat, versatil, bun pentru blenduri și tutunuri aromatizate.","clopot documentat; comportament estimat",SOURCE_DIPLOMAT),

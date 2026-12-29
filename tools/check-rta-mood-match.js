@@ -20,7 +20,7 @@ fs.readdirSync(path.join(ROOT,"data")).filter(name=>/^liquids-.*\.js$/.test(name
 
 const {RTA_CORE:collection,RTA_LIQUIDS:liquids,RTA_SENSORY_CORE:core,
  RTA_BELL_LIQUID_FIT:fit}=env.window;
-assert.equal(collection.atoms.length,16,"All historical classic models must remain available as technical evidence");
+assert.equal(collection.atoms.length,18,"All historical classic models must remain available as technical evidence");
 assert.equal(liquids.length,620,"All liquids must be available");
 const moodIds=["power","pleasure","magic","oldschool","chill","allday","surprise"];
 const momentIds=["coffee","day","juice","evening","relax"];
@@ -65,7 +65,7 @@ const encountered=new Set();
 for(const mood of moodIds)for(const moment of momentIds){
   const answer=api.recommend(mood,moment);
   assert.ok(answer,mood+"/"+moment);
-  assert.equal(answer.ranked.length,13,mood+"/"+moment);
+  assert.equal(answer.ranked.length,15,mood+"/"+moment);
   assert.ok(answer.ranked.every(row=>!['415','kv3','asylum'].includes(row.id)),"No sold or retired model in mood picks");
   assert.equal(answer.picks.length,3,mood+"/"+moment);
   assert.equal(new Set(answer.picks.map(p=>p.id)).size,3,mood+"/"+moment);
@@ -76,7 +76,7 @@ for(const mood of moodIds)for(const moment of momentIds){
     assert.ok(p.best.config.bell && p.best.config.air,p.id);
   }
 }
-assert.equal(encountered.size,13,"Discovery must rotate through all 13 active RTAs across 35 contexts");
+assert.equal(encountered.size,15,"Discovery must rotate through all 13 active RTAs across 35 contexts");
 // Regression: different desired experiences must not all show the same generic winner.
 const coffeeLeaders=moodIds.filter(m=>m!=="surprise").map(m=>api.recommend(m,"coffee").picks[0].id);
 assert.ok(new Set(coffeeLeaders).size>=3,

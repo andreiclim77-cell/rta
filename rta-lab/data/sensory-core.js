@@ -29,6 +29,18 @@ const DIMENSIONS=[
 const AIR=(id,label,pattern,holes,spread,extra={})=>({id,label,pattern,holes,spread,...extra});
 const preferredCoils=window.RTA_PREFERRED_COILS;
 const PLATFORMS={
+ gaia:{pattern:"single",volume:"compact-mediu",air:[
+ AIR("pin12","Pin 1,2 mm (inclus; montaj necunoscut)","single",[1.2],1.3,{estimated:true}),
+ AIR("pin10","Pin 1,0 mm (inclus)","single",[1.0],1.2,{estimated:true}),
+ AIR("pin15","Pin 1,5 mm (inclus)","single",[1.5],1.5,{estimated:true}),
+ AIR("pin08","Pin 0,8 mm (opțional)","single",[.8],1.1,{estimated:true,optional:true}),
+ AIR("pin18","Pin 1,8 mm (opțional)","single",[1.8],1.65,{estimated:true,optional:true})],
+ traits:{spectrum:4.6,simultaneity:4.3,focus:4.3,palate:4.55,offense:4.2,th:4.15,harmony:4.5},note:"GAIA Boro: estimare tehnică distinctă. TOP personal: camera conică, K1 28 GA/6, Ø2,5. 29/6: alternativă testată, camera neprecizată. TH pe palat nu este TH în gât."},
+ byka7plus:{pattern:"single",volume:"mediu",air:[
+ AIR("pin12","Pin 1,2 mm (kit; montaj necunoscut)","single",[1.2],1.3,{estimated:true}),
+ AIR("pin14","Pin 1,4 mm (familia V7; V7+ de verificat)","single",[1.4],1.45,{estimated:true,optional:true}),
+ AIR("pin17","Pin 1,7 mm (familia V7; V7+ de verificat)","single",[1.7],1.6,{estimated:true,optional:true})],
+ traits:{spectrum:4.45,simultaneity:4.35,focus:4.15,palate:4.6,offense:4.15,th:4.0,harmony:4.45},note:"V7+ distinct de V11. Profil estimativ, susținut orientativ de relatări din familia V7 despre densitate și blenduri dark; nu probă senzorială personală."},
  "415":{pattern:"multipoint",volume:"compact-mediu",air:[
  AIR("tasty","Tasty MTL 3×0,9 (documentat)","multipoint",[.9,.9,.9],1.8)],
  traits:{spectrum:4.4,simultaneity:4.25,focus:4.1,palate:4.55,offense:4.0,th:4.15,harmony:4.4},note:"Trei jeturi; sensibil la masa coilului."},
@@ -122,7 +134,7 @@ const [taifunFirst,taifunSecond,taifunThird]=preferredCoils.groups.map(g=>g.opti
 const taifunPrefs=Object.freeze({first:taifunFirst,second:taifunSecond,third:taifunThird});
 const PERSONAL_PREFS=Object.freeze({
  date:preferredCoils.date,
- byka7plus:{...taifunPrefs,unmodeled:true},
+ gaia:{first:[{wire:"k128",wraps:6,bell:"conical"}],second:[{wire:"k129",wraps:6}],evidence:"Preferință personală; condiții incomplete."},
  gtrTC:{dicodes:{wire:"nife30",wraps:7},zivipf:{wire:"nife52",wraps:6},legacyNiFe30:{wire:"nife30",wraps:6}},
  cool415:{first:[{wire:"nife30",wraps:7},{wire:"nife52",wraps:6}],second:{wire:"k128",wraps:6},historical:[{wire:"k128",wraps:5},{wire:"k1clap",wraps:5}]},
  tcEqualAtoms:["kprime"],
@@ -134,7 +146,7 @@ const PERSONAL_PREFS=Object.freeze({
  muted:{...taifunPrefs,historicalFirst:[{wire:"nife30",wraps:7,spacing:"spaced"},{wire:"nife52",wraps:6,spacing:"spaced"}],historicalSecond:{wire:"k128",wraps:6,spacing:"contact"},air:"triple_simple",bottomMm:.8,sideMm:.8,physicalUnits:window.RTA_OWNERSHIP.inventory.muted,allocation:null,historicalAllocation:[{units:3,air:"triple_simple",liquids:"tutun simplu și NET simplu"},{units:1,air:"triple_complex",liquids:"complexe"}],mod:"Arcana DNA60C",temperatureReportedC:210,note:"NiFe30/6 spaced testat A/B pentru airflow; NiFe52/6 spaced alegere declarată; K1 28/6 CONTACT, anterior următor, acum la egalitate cu 29/6 în prima alegere. La 04.11 un exemplar păstra airflow-ul anterior pentru complexe; preferință de utilizare, nu A/B pe complexe. NiFe30/7 SPACED este noua regulă 27.11; NiFe30/6 SPACED rămâne test istoric."},
  dvarwClSingle12:{wire:"k128",wraps:5,air:"single12",status:"alternativă personală reușită, nu A/B controlat față de 3×0,6/6"},
  dvarw:window.RTA_OWNERSHIP.dvarw,
- evidence:"Preferințe personale, cu actualizare pe 13 platforme (12 modelate și V7+ în fișa personală) la 27.12.2026. Nu implică un A/B universal."
+ evidence:"Preferințe personale, cu actualizare pe 13 platforme modelate la 27.12.2026. Nu implică un A/B universal."
 });
 /* Tipul spirelor este o variabilă distinctă de material și număr.
  * "either" = ambele variante declarate, fără a pretinde un montaj fizic ales.
@@ -179,6 +191,10 @@ function coilStyleNote(config){
    atomizer ranking. 28/5 with single insert has no measured W/Ø/liquid. */
 const dvarwPreset=Object.freeze({...PERSONAL_PREFS.dvarw.preferred,air:PERSONAL_PREFS.dvarw.firstAir});
 const PERSONAL_SETUPS=Object.freeze({
+ gaia:Object.freeze([
+ {id:"gaia-k128-6",atom:"gaia",wire:"k128",wraps:6,bell:"conical",tier:1,air:"pin12",regime:"watt",title:"K1 28 GA · 6 spire · Ø2,5 mm",status:"TOP personal",detail:"Cameră conică; air și putere sunt preseturi",evidence:"Preferință declarată; nu test pe fiecare lichid."},
+ {id:"gaia-k129-6",atom:"gaia",wire:"k129",wraps:6,tier:2,air:"pin12",regime:"watt",title:"K1 29 GA · 6 spire · Ø2,5 mm",status:"Alternativă testată",detail:"Camera, air și puterea probei nu sunt confirmate",evidence:"Intensitate mai mare, accent pe dulceață și nota secundară."}
+ ]),
  ...Object.fromEntries(preferredCoils.ids.map(atom=>{
   const preset=preferredCoils.presets[atom];
   const entries=preferredCoils.groups.flatMap(({tier,label,options})=>options.map(({wire,wraps,title,tcr},i)=>Object.freeze({
@@ -197,6 +213,11 @@ function personalSetups(atomId){return (PERSONAL_SETUPS[atomId]||[]).map(x=>({..
 function personalPreference(config){
  // Do not extrapolate earlier NiFe TC preferences to the optional NiFe30 WATT mode.
  if(config.wire==="nife30"&&config.regime==="watt")return null;
+ if(config.atom==="gaia"){
+  if(config.coilMm===2.5&&config.wraps===6&&config.wire==="k128"&&config.bell==="conical")return {tier:1,label:"GAIA · TOP personal · K1 28 GA/6 · conică",note:"Preferință de model; aer, putere, lichid și spire neprecizate. Nu dovadă de superioritate universală."};
+  if(config.coilMm===2.5&&config.wraps===6&&config.wire==="k129")return {tier:2,label:"GAIA · K1 29 GA/6 · alternativă testată",note:"Camera testului nu e precizată. Configurația afișată este simulată."};
+  return null;
+ }
  // K1 priority concerns gauge and wraps. NiFe entries are for spaced TC only.
  if(preferredCoils.ids.includes(config.atom)){
   const tier=preferredCoils.tier(config);
@@ -254,6 +275,7 @@ const NIFE30_WATT=Object.freeze({
 function allowedRegimes(wire){return wire==="nife30"?["tc","watt"]:WIRES[wire]?.type==="tc"?["tc"]:["watt"];}
 function modeFor(config){return config?.wire==="nife30"&&config?.regime==="watt"?"watt":WIRES[config?.wire]?.type==="tc"?"tc":"watt";}
 const DEFAULTS={
+ gaia:{wire:"k128",wraps:6,air:"pin12"},
  "415":{wire:"nife30",wraps:7,air:"tasty"},
  kprime:{wire:"nife52",wraps:6,air:"1.2"},
  ...Object.fromEntries(preferredCoils.ids.map(id=>[id,{...taifunFirst[0],air:preferredCoils.presets[id].air}])),
@@ -431,7 +453,7 @@ function variants(id){
  if(!PLATFORMS[id])return [];
  const opts=[];
  for(const w of Object.keys(WIRES)){
-  for(const wraps of ((w==="k128"||w==="k129")?((preferredCoils.applies(id,w)||(id==="415"&&w==="k128"))?[6,5]:[5,6]):(w==="nife30")?[7,6]:[WIRES[w].type==="tc"?6:5])){
+  for(const wraps of ((w==="k128"||w==="k129")?((preferredCoils.applies(id,w)||id==="gaia"||(id==="415"&&w==="k128"))?[6,5]:[5,6]):(w==="nife30")?[7,6]:[WIRES[w].type==="tc"?6:5])){
    if(permitted(id,w,wraps))opts.push({wire:w,wraps});
   }
  }
@@ -455,7 +477,7 @@ function configuration(id,changes={}) {
   if(changes.wire==="nife30")value.wraps=7;
   else if(changes.wire==="nife52")value.wraps=6;
   else if(WIRES[changes.wire]?.type==="clapton")value.wraps=5;
-  else if(WIRES[changes.wire]?.type==="round")value.wraps=preferredCoils.applies(id,changes.wire)?preferredCoils.wraps:5;
+  else if(WIRES[changes.wire]?.type==="round")value.wraps=(preferredCoils.applies(id,changes.wire)||id==="gaia")?preferredCoils.wraps:5;
  }
  // Selecting a different wire without explicit thermal settings loads the
  // appropriate platform/wire preset. In particular KLP NiFe30 = DNA 220°C / 16 W.
@@ -593,6 +615,9 @@ function technicalBaseline(config,liquid) {
   result.offense-=.33;result.th-=.25;result.separation+=.10;
  }
  if(config.atom==="gtone"&&config.wire==="k129"&&config.wraps===6){result.offense+=.08;result.separation+=.12;}
+ // GAIA: chamber differences are engineering hypotheses, not a measured A/B.
+ if(config.atom==="gaia"&&config.bell==="conical"){result.separation+=.12;result.focus+=.08;}
+ if(config.atom==="gaia"&&config.bell==="spherical"){result.palate+=.12;result.harmony+=.08;}
  if(["freehand","flat"].includes(config.bell)){result.separation+=.19;result.simultaneity+=.10;result.harmony-=.04;}
  if(["rhodesian","dome"].includes(config.bell)){result.palate+=.25;result.texture+=.16;result.harmony+=.12;result.separation-=.08;}
  if(config.atom==="pmfree"||config.atom==="pmstd"){
@@ -682,6 +707,8 @@ function analyze(input,liquid={},objective="complete"){
  if(config.atom==="asylum"&&config.bell==="dome")
    notes.push("Asylum Dome nu preia automat validarea Flat/28/6.");
  const ext=anchors.map(o=>({title:o.title,text:o.text,evidence:o.evidence}));
+ if(config.atom==="gaia")notes.push("GAIA: profil senzorial estimat. Preferința 28/6 conică și comparația 29/6 sunt calitative; lichidul exact și restul condițiilor nu sunt documentate.");
+ if(config.atom==="byka7plus")notes.push("V7+: profil inițial estimat independent de V11; trei trepte de preferință personală, fără A/B senzorial confirmat.");
  const modelWarning="Indicatorii interni sunt estimări, nu măsurători ale aromei sau garanții.";
  return {config,objective,signals:signal,dimensions,physical:res.physical,
   labels:Object.fromEntries(Object.entries(dimensions).filter(([k,v])=>v!=null).map(([k,v])=>[k,label(v)])),
@@ -721,7 +748,7 @@ function rankBuilds(atomId,liquid={},objective="complete",context={}){
   return {...result,rankScore:priority(result,objective)};
  }).sort((a,b)=>{
   // Apply personal precedence without manufacturing a flavour score.
-  const order=preferredCoils.ids.includes(atomId)?(preferredCoils.tier(a.config)||4)-(preferredCoils.tier(b.config)||4):0;
+  const order=atomId==="gaia"?(personalPreference(a.config)?.tier||4)-(personalPreference(b.config)?.tier||4):preferredCoils.ids.includes(atomId)?(preferredCoils.tier(a.config)||4)-(preferredCoils.tier(b.config)||4):0;
   return order||b.rankScore-a.rankScore;
  });
 }
@@ -750,7 +777,7 @@ function matchLiquids(config,catalog,objective="complete",limit=0){
  }).sort((a,b)=>b.score-a.score||a.index-b.index);
  return limit>0?rows.slice(0,limit):rows;
 }
-function bestForLiquid(liquid,objective="complete",top=16){
+function bestForLiquid(liquid,objective="complete",top=18){
  return Object.keys(PLATFORMS).map(id=>{
   const options=rankBuilds(id,liquid,objective);
   const best=options[0];

@@ -68,9 +68,9 @@ for(const atom of atoms){
  }
 }
 assert.equal(api.config("muted",{wire:"nife30",wraps:6}).spacing,"spaced","NiFe30/6 historical remains spaced");
-assert.equal(atoms.length,16);
+assert.equal(atoms.length,18);
 assert.equal(catalog.length,620);
-assert.equal(Object.keys(api.platforms).length,16);
+assert.equal(Object.keys(api.platforms).length,18);
 assert.equal(api.axioms.length,10);
 assert.equal(api.dimensions.length,5);
 assert.equal(Object.keys(api.wires).length,6,"Six material variants in five active wire families.");
@@ -100,10 +100,10 @@ for(const atom of atoms){
  }
  const ordered=api.rankBuilds(atom.id,sample,"complete");
  assert.equal(ordered.length,models.length);
- const taifunFirst=['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka'].includes(atom.id);
+ const taifunFirst=['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka', 'byka7plus'].includes(atom.id);
  if(taifunFirst)assert.deepEqual([...ordered.slice(0,2)].map(x=>x.config.wire).sort(),["k128","k129"]);
  for(let i=1;i<ordered.length;i++){
-  if(taifunFirst&&[2,4,6].includes(i))continue; // Three personal pairs, ranks within a pair remain contextual
+  if((taifunFirst&&[2,4,6].includes(i))||(atom.id==='gaia'&&[1,2].includes(i)))continue; // Three personal pairs, ranks within a pair remain contextual
   assert.ok(ordered[i-1].rankScore>=ordered[i].rankScore);
  }
  const picks=api.matchLiquids(base,catalog,"complete");
@@ -180,7 +180,7 @@ assert.equal(gaiaAB.b.bell,null,"No chamber inferred for the 29 GA comparison");
 assert.equal(gaiaAB.diameterMm,2.5);assert.equal(gaiaAB.overallWinner,"a");
 assert.deepEqual(Array.from(gaiaAB.differences,d=>d.axis+"="+d.winner),["individual_note_separation=a","palate_th=a","intensity=b","sweetness=b","secondary_note=b"]);
 assert.ok(gaiaAB.differences.every(d=>d.approxPercent===null));
-assert.ok(!api.platforms.gaia);
+assert.ok(api.platforms.gaia);
 const mutedPersonal=api.personalPreferences.muted;
 assert.equal(mutedPersonal.physicalUnits,2);
 assert.equal(mutedPersonal.allocation,null);
@@ -377,8 +377,8 @@ const sameInput=JSON.stringify(catalog);
 api.matchLiquids(api.defaultConfig("klp"),catalog,"th",8);
 assert.equal(JSON.stringify(catalog),sameInput);
 const global=api.bestForLiquid(sample,"complete");
-assert.equal(global.length,16);
-assert.equal(new Set(global.map(x=>x.atom)).size,16);
+assert.equal(global.length,18);
+assert.equal(new Set(global.map(x=>x.atom)).size,18);
 // Browser-side UI functional test with memory-backed localStorage and no network.
 class Classes{
  constructor(){this.values=new Set(["hidden"]);}

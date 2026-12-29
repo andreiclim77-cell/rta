@@ -20,7 +20,7 @@ load("atlas-preview/context.js");
 load("atlas-preview/app.js");
 const lib=env.window,api=lib.RTA_ATLAS_PREVIEW,moods=lib.RTA_MOOD_MATCH.moods,moments=lib.RTA_MOOD_MATCH.moments;
 assert.ok(api&&typeof api.compose==="function","Standalone prototype API missing");
-assert.equal(api.getSourceModel().atoms,13);
+assert.equal(api.getSourceModel().atoms,15);
 assert.equal(lib.RTA_ATLAS_COLLECTION.activeUnits,45);
 assert.equal(lib.RTA_ATLAS_COLLECTION.activePlatforms,15);
 assert.equal(lib.RTA_ATLAS_COLLECTION.activeRtaUnits,43);
@@ -29,7 +29,7 @@ assert.equal(lib.RTA_ATLAS_COLLECTION.activeBoroUnits,2);
 assert.equal(lib.RTA_ATLAS_COLLECTION.ownedBoro[0].label,'Taifun GAIA RBA');
 assert.deepEqual([...lib.RTA_ATLAS_COLLECTION.sold.map(a=>a.id)],['415','kv3']);
 assert.equal(lib.RTA_ATLAS_COLLECTION.retired[0].id,'asylum');
-assert.equal(lib.RTA_CORE.atoms.length,16,'Historical reference preserved');
+assert.equal(lib.RTA_CORE.atoms.length,18,'Historical reference preserved');
 assert.equal(api.getSourceModel().liquids,700);
 assert.equal(moods.length,7);
 assert.equal(moments.length,5);
@@ -76,7 +76,7 @@ for(const i of samples){
     }
     assert.equal(same.size,3,"Do not repeat identical builds");
     const variants=lib.RTA_SENSORY_CORE.visiblePicks(atom.builds);
-    if(['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka'].includes(atom.id)){
+    if(['gtone', 'gtr', 'kx', 'klp', 'dvarwcl', 'dvarwfl', 'muted', 'pmfree', 'pmstd', 'minister', 'diplomat', 'byka', 'byka7plus'].includes(atom.id)){
      assert.deepEqual([...variants].map(x=>x.personalPreference.tier),[1,1,2,2,3,3]);
      assert.equal(new Set(variants.map(x=>x.config.wire+"/"+x.config.wraps)).size,6);
     }else assert.equal(variants.length,3);

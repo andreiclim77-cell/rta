@@ -8,7 +8,7 @@
 (() => {
   window.RTA_LAB_TC_PLATFORM_MAP = {
     date: "2026-12-27",
-    principle: "Pe cele 11 platforme actualizate se pornește cu K1 28 sau 29 GA, 6 spire, apoi familia NiFe în TC. În modul TC pe KLP, GTR, KX și K Prime, utilizatorul pune la egalitate ca PREFERINȚĂ SENZORIALĂ Dicodes NiFe30 TCR320 și Zivipf NiFe52 TCR310. Nu sunt aliaje identice, iar setările TC se aleg separat. Baseline personal actual: Dicodes NiFe30/7 SPACED pe orice atomizor compatibil, Zivipf NiFe52/6 SPACED; NiFe30/6 rămâne istoric selectabil. Pe 415 urmează K1 28 GA / 6 spire.",
+    principle: "Pe cele 13 platforme actualizate se pornește cu K1 28 sau 29 GA, 6 spire, apoi familia NiFe în TC. În modul TC pe KLP, GTR, KX și K Prime, utilizatorul pune la egalitate ca PREFERINȚĂ SENZORIALĂ Dicodes NiFe30 TCR320 și Zivipf NiFe52 TCR310. Nu sunt aliaje identice, iar setările TC se aleg separat. Baseline personal actual: Dicodes NiFe30/7 SPACED pe orice atomizor compatibil, Zivipf NiFe52/6 SPACED; NiFe30/6 rămâne istoric selectabil. Pe 415 urmează K1 28 GA / 6 spire.",
     personalEqualPreference: {atoms:["kprime","415"],secondOn:window.RTA_PREFERRED_COILS.ids,first:["Dicodes RESISTHERM NiFe30","Zivipf NiFe52"],second:"Kanthal A1 (K1)",evidence:"declarație directă 14.10.2026; nu confirmă A/B cross-alloy pe fiecare atomizor"},
     materials: {
       dicodesResisthermNiFe30: {
@@ -28,6 +28,8 @@
       }
     },
     map: {
+      byka7plus:{wire:"Dicodes RESISTHERM NiFe30",tcr:320,resistanceOhmPerM:5.5,diam:"Ø2,5 mm (preset Lab)",wraps:7,spacing:"spaced",zivipfAlternative:{wire:"Zivipf NiFe52",tcr:310,wraps:6,spacing:"spaced"},status:"A doua alegere declarată, montaj neconfirmat."},
+      gaia:{wire:"Dicodes RESISTHERM NiFe30",tcr:320,resistanceOhmPerM:5.5,diam:"Ø2,5 mm (preset Lab)",wraps:7,spacing:"spaced",zivipfAlternative:{wire:"Zivipf NiFe52",tcr:310,wraps:6,spacing:"spaced"},status:"Simulare tehnică, nu preferință personală TC confirmată."},
       "415":{
         wire:"Dicodes RESISTHERM NiFe30",tcr:320,resistanceOhmPerM:5.5,
         diam:"Ø2,5 mm (preset Lab)",wraps:7,
