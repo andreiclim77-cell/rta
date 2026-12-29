@@ -1,5 +1,5 @@
 /* Atlas-only scope/cache. V10 data, local storage and other cache owners are preserved. */
-const CACHE="rta-atlas-preview-95ae166bd6c3b677",PREFIX="rta-atlas-preview-";
+const CACHE="rta-atlas-preview-3a45d2bbf445f971",PREFIX="rta-atlas-preview-";
 const ASSETS=[
   "../../assets/facebook-profile-ghid-rta-smokee.jpg",
   "../../assets/fonts/manrope-latin-ext.woff2",
@@ -42,6 +42,17 @@ const ASSETS=[
   "./media/black-note-virginia-current.webp",
   "./media/byka-product.jpg",
   "./media/byka-v7plus-product.png",
+  "./media/cinema-00.jpg",
+  "./media/cinema-01.jpg",
+  "./media/cinema-02.jpg",
+  "./media/cinema-03.jpg",
+  "./media/cinema-04.jpg",
+  "./media/cinema-05.jpg",
+  "./media/cinema-06.jpg",
+  "./media/cinema-07.jpg",
+  "./media/cinema-08.jpg",
+  "./media/cinema-09.jpg",
+  "./media/cinema-10.jpg",
   "./media/dicodes-resistherm-nife30.jpg",
   "./media/diplomat-product.jpg",
   "./media/dvarwcl-product.jpg",
