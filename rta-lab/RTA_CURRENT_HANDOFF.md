@@ -1,5 +1,8 @@
 # RTA SENSORY ATLAS — HANDOFF OPERATIV V0.2 (14.10.2026)
 
+> **29.12.2026 — [GAIA și BY-ka V7+ integrate în motor](RTA_UPDATE_20261229_MODELS.md).** 15 profiluri senzoriale active (18 tehnice inclusiv istoricul), 45 exemplare fizice. GAIA conică/28 GA/6/Ø2,5 rămâne TOP personal; V7+ are cele șase asocieri din cele trei trepte. Ambele primesc scoruri tehnice **estimate**, nu validare A/B inventată. Această actualizare prevalează asupra limitelor de modelare din 22 și 27 decembrie.
+
+
 > **Interfață 27.12.2026:** galerie de fotografii reale și denumiri pentru cele 15 modele active. Configurațiile și explicațiile apar doar după selectarea atomizorului; comparațiile numai la comandă. Datele și motorul rămân intacte. Vezi [decizia](RTA_UPDATE_20261227_BYKA.md).
 
 > **27.12.2026 · [BY-ka V7+ și V11](RTA_UPDATE_20261227_BYKA.md)**

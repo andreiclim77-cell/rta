@@ -12,14 +12,14 @@ for(const file of ['atlas-preview/catalog.js','data/bell-liquid-fit.js','data/se
  'atlas-preview/context.js','atlas-preview/liquid-picker.js','atlas-preview/photo-sources.js',
  'atlas-preview/app.js','atlas-preview/modules.js','atlas-preview/decision-explorer.js'])load(file);
 const w=ctx.window, c=w.RTA_ATLAS_COLLECTION, m=w.RTA_ATLAS_MODULES;
-assert.equal(w.RTA_CORE.atoms.length,16,'Do not erase the 16-model historical technical registry');
+assert.equal(w.RTA_CORE.atoms.length,18,'Do not erase the 16-model historical technical registry');
 assert.equal(w.RTA_LIQUIDS.length,620+80,'Keep the 700-item Atlas catalog');
 assert.equal(Object.values(m.historicalInventory).reduce((a,b)=>a+b,0),42,'Original historical units');
 assert.equal(m.inventory['415'],0);assert.equal(m.inventory.kv3,0);
 assert.equal(m.inventory.kprime,6,'Four Prime plus two SE');
 assert.equal(c.prime.seMinimum,4);
 assert.equal(c.mods.dicodesBoro,2);
-assert.equal(c.scoredRtaUnits,42);
+assert.equal(c.scoredRtaUnits,43);
 assert.deepEqual([m.inventory.dvarwcl,m.inventory.dvarwfl],[4,2]);
 assert.deepEqual([c.dvarw.preferred.wire,c.dvarw.preferred.wraps],["k128",6]);
 assert.equal(m.historicalInventory.dvarwcl,3);
@@ -29,8 +29,8 @@ assert.equal(c.ownedBoro[0].units,2);
 assert.equal(c.ownedBoro[0].comparison.preferredWire,"k128");
 assert.ok(Object.isFrozen(c.ownedBoro[0].comparison.variants));
 for(const id of ['gaia','taifun-gaia-boro','byka7plus']){
- assert.ok(c.isActive(id)&&!c.isScored(id));
- assert.ok(!m.contextual(id));
+ assert.ok(c.isActive(id));
+ if(id!=='taifun-gaia-boro'){assert.ok(c.isScored(id));assert.ok(m.contextual(id));}
 }
 for(const term of ['by-ka v7+','Byka V7','dicodes boro','gaia','cameră conică']){
  assert.ok(m.personalCards(term).includes(term.includes('7')?'BY-ka V7+':'Taifun GAIA'));
@@ -41,10 +41,10 @@ const sold=Array.from(c.sold,x=>x.id).sort();
 assert.deepEqual(sold,['415','kv3']);
 assert.equal(c.retired.length,1);assert.equal(c.retired[0].id,'asylum');
 assert.equal(c.activeRtaPlatforms,14);assert.equal(c.activeRtaUnits,43);
-assert.equal(m.activeUnits,43);assert.equal(c.activeAtoms.length,13);
-assert.equal(m.filteredAtoms('').length,13);
+assert.equal(m.activeUnits,43);assert.equal(c.activeAtoms.length,15);
+assert.equal(m.filteredAtoms('').length,15);
 assert.ok(c.activeAtoms.every(a=>!['415','kv3','asylum'].includes(a.id)));
-assert.equal(new Set(c.activeAtoms.map(a=>a.id)).size,13);
+assert.equal(new Set(c.activeAtoms.map(a=>a.id)).size,15);
 assert.equal(c.activeBoroPlatforms,1);assert.equal(c.activeBoroUnits,2);
 assert.equal(c.ownedBoro[0].id,'taifun-gaia-boro');
 assert.ok(/GAIA RBA/.test(c.ownedBoro[0].label)&&/Boro/.test(c.ownedBoro[0].type));
@@ -53,19 +53,19 @@ assert.equal(c.activeUnits+c.retired[0].unitsRecorded,47,'Owned units include no
 assert.equal(Object.values(m.inventory).reduce((a,b)=>a+b,0)+c.activeBoroUnits,47,
  'Present inventory: 16 legacy IDs with sold zeroed plus V7+ and Boro');
 assert.ok(m.catalogCards().includes('data-boro-owned="taifun-gaia-boro"'));
-m.state.query='boro';assert.equal(m.filteredAtoms().length,0);
+m.state.query='boro';assert.equal(m.filteredAtoms().length,1);
 assert.ok(m.catalogCards().includes('Taifun GAIA RBA'),'Search must surface Boro without pretending it is scored');
 m.state.query='';
 for(const wire of Object.keys(w.RTA_SENSORY_CORE.wires)){
  assert.ok(m.compatibleWireAtoms(wire).every(a=>!['415','kv3','asylum'].includes(a.id)),
   'No withdrawn/sold candidate in Wire Lab');
 }
-for(const id of ['415','kv3'])assert.ok(Object.values(w.RTA_SENSORY_CORE.platforms).length===16&&w.RTA_SENSORY_CORE.platforms[id],
+for(const id of ['415','kv3'])assert.ok(Object.values(w.RTA_SENSORY_CORE.platforms).length===18&&w.RTA_SENSORY_CORE.platforms[id],
  'Sold model must remain as historical technical evidence');
 assert.ok(m.wireSavedBuilds('k1clap').some(x=>x.origin==='historical'&&/VÂNDUT/.test(x.label)));
 for(const mood of w.RTA_MOOD_MATCH.moods){
  const r=w.RTA_MOOD_MATCH.recommend(mood.id,'day');
- assert.equal(r.ranked.length,13);
+ assert.equal(r.ranked.length,15);
  assert.ok(r.ranked.every(x=>c.isActive(x.id)),'Mood Match must use only owned classic RTAs');
 }
 for(const category of ['Tutun simplu','Tutun complex','NET simplu','NET complex']){

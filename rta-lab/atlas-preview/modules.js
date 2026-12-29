@@ -10,7 +10,7 @@ const {historicalInventory,inventory}=collection;
 const personal=collection.personal.map(p=>p.key==="byka7plus"?{...p,preferences:window.RTA_PREFERRED_COILS.groups,evidence:"Trei alegeri de sârmă și spire declarate; montajul, diametrul, aerul, puterea, lichidul și evaluarea rămân neprecizate."}:p);
 const activeUnits=collection.activeRtaUnits;
 const byKey=id=>personal.find(p=>p.key===id);
-const platformOptions=()=>[...atoms.map(a=>[a.id,a.short]),...personal.map(p=>[p.key,p.label+' · fișă personală'])];
+const platformOptions=()=>atoms.map(a=>[a.id,a.short]);
 const compactText=text=>String(text).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\+/g,'plus').replace(/[^a-z0-9]/g,'');
 function tilePhoto(id,label){
  const p=window.RTA_ATLAS_LOCAL_PHOTOS?.[id]||window.RTA_ATLAS_PHOTOS?.[id];
@@ -23,7 +23,7 @@ function personalCards(query='',category='all',inCatalog=false){
   '<button type="button" class="lab-record-link atom-select-tile" '+(inCatalog&&p.key==='gaia'?'data-boro-owned="'+p.id+'" ':'')+'data-personal-open="'+p.key+'"><span class="atom-select-photo">'+tilePhoto(p.key,p.label)+'</span><b>'+esc(p.label)+(p.key==='gaia'?' · Boro':'')+'</b></button>').join('');
 }
 function homeGallery(){
- return '<div class="atom-select-grid">'+atoms.map(a=>'<button type="button" class="atom-select-tile" data-k1-open="'+esc(a.id)+'"><span class="atom-select-photo">'+tilePhoto(a.id,a.short)+'</span><b>'+esc(a.short)+'</b></button>').join('')+personal.map(p=>'<button '+(p.key==='gaia'?'id="gaiaQuick" ':'')+'type="button" class="atom-select-tile" data-personal-open="'+esc(p.key)+'"><span class="atom-select-photo">'+tilePhoto(p.key,p.label)+'</span><b>'+esc(p.label)+(p.key==='gaia'?' · Boro':'')+'</b></button>').join('')+'</div>';
+ return '<div class="atom-select-grid">'+atoms.map(a=>'<button '+(a.id==='gaia'?'id="gaiaQuick" ':'')+'type="button" class="atom-select-tile" data-k1-open="'+esc(a.id)+'"><span class="atom-select-photo">'+tilePhoto(a.id,a.short)+'</span><b>'+esc(a.short)+'</b></button>').join('')+'</div>';
 }
 function inventoryLabel(){
  return collection.activePlatforms+' platforme · '+collection.activeUnits+' atomizoare ('+activeUnits+' RTA și '+collection.activeBoroUnits+' GAIA). Separat, '+collection.mods.dicodesBoro+' moduri Dicodes Boro.';
@@ -92,13 +92,13 @@ function personalCoilChoices(p){
  return '<div class="lab-pair" data-personal-coil-choices="'+esc(p.key)+'">'+p.preferences.map(group=>
  '<article data-personal-tier="'+group.tier+'"><span class="eyebrow">0'+group.tier+' · '+esc(group.label)+'</span><h3>'+esc(group.title)+'</h3>'+
  group.options.map(o=>'<p data-personal-wire="'+esc(o.wire)+'" data-personal-wraps="'+o.wraps+'"><b>'+esc(o.title)+'</b> · '+(o.tcr?'TC · SPACED':'WATT · tip neconfirmat')+'</p>').join('')+'</article>').join('')+
- '</div><p class="module-note">Ordine personală declarată. Nu este dovada unui montaj efectiv. Diametrul, camera, aerul, puterea și poziția nu sunt precizate; fără scor sau simulare preluate de la V11.</p>';
+ '</div><p class="module-note">Ordine personală declarată. Nu este dovada unui montaj efectiv. Diametrul, camera, aerul, puterea și poziția nu sunt precizate; profilul estimat este distinct de V11.</p>';
 }
 function personalDetail(p){
  return '<section class="lab-personal"><span class="eyebrow">'+esc(p.type)+' · '+p.units+' '+(p.units===1?'EXEMPLAR':'EXEMPLARE')+'</span><h2>'+esc(p.label)+'</h2><div class="personal-product-photo">'+api.renderProductPhoto({id:p.key,short:p.label})+'</div><p>'+esc(p.evidence)+'</p>'+
  personalCoilChoices(p)+(p.comparison?comparePersonal()+'<p>'+collection.mods.dicodesBoro+' moduri Dicodes Boro în inventar. Asocierea cu exemplarele GAIA este nespecificată.</p>':'<button type="button" class="module-link" data-k1-open="byka">Deschide separat BY-ka V11 ↗</button>')+
  '<div class="lab-pair"><button type="button" class="module-link" data-lab-go="wire">Wire Lab · probe personale ↗</button><button type="button" class="module-link" data-lab-go="duel">Duel · comparații personale ↗</button></div>'+
- journalForm(p)+'<p class="module-note">Fișă personală fără scor numeric. Clasamentul lichidelor folosește cele '+atoms.length+' profiluri senzoriale validate în motor.</p></section>';
+ journalForm(p)+'<p class="module-note">Fișă personală separată de estimarea tehnică. Clasamentul lichidelor folosește cele '+atoms.length+' profiluri senzoriale modelate.</p></section>';
 }
 const objectives=[['complete','Armonie + palat'],['layers','Stratificare'],['th','Ofensivă + TH'],['tobacco','Tutun în prim-plan'],['body','Corp + densitate'],['smooth','Finețe']];
 const state={personalId:null,personalContextId:null,atomChosen:false,atom:'gtr',query:'',category:'all',config:core.defaultConfig('gtr'),objective:'layers',goalLocked:false,liquidsOpen:false,advanced:false,wirePlatformChosen:false,wireChosen:false,wireShowAll:false,wireJourney:{wrapsConfirmed:false,objective:null,family:null,liquidIndex:null}};
@@ -138,7 +138,7 @@ function clSnapshot(storage){
 function filteredAtoms(query=state.query,category=state.category){
  const q=String(query).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  return atoms.filter(a=>{
-  const txt=[a.short,a.id==="kprime"?"Kayfun Prime SE K Prime SE kprime se":"",a.airflow?.system,core.platforms[a.id]?.note].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const txt=[a.short,byKey(a.id)?.aliases||'',a.id==="kprime"?"Kayfun Prime SE K Prime SE kprime se":"",a.airflow?.system,core.platforms[a.id]?.note].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   if(window.RTA_ATLAS_SEARCH?!window.RTA_ATLAS_SEARCH.matchesText(txt,q):!txt.includes(q))return false;
   if(category==='all')return true;
   return fit.analyze(a,fit.config(a.id).defaultId,catalog).classes.slice(0,2).some(c=>c.name===category);
@@ -146,7 +146,7 @@ function filteredAtoms(query=state.query,category=state.category){
 }
 function selectAtom(id){
  if(!atom(id)||!core.platforms[id])return false;
- state.personalId=null;state.personalContextId=null;state.atomChosen=true;
+ state.personalId=null;state.personalContextId=byKey(id)?id:null;state.atomChosen=true;
  state.atom=id;state.config=core.defaultConfig(id);state.liquidsOpen=false;return true;
 }
 function setConfig(changes){
@@ -201,6 +201,7 @@ function physicalUnits(id){
  if(id==='muted')return '<div class="physical-units"><h3>'+inventory[id]+' exemplare Muted+</h3><p>Repartizarea actuală a inserțiilor este necunoscută. Istoric, la 04.11, trei foloseau 0,8 mm jos și 2×0,8 mm lateral pentru tutun și NET simplu, iar unul folosea 1,2 mm jos și 2×0,6 mm lateral pentru complexe. Testul A/B a comparat airflow-ul și nu dovedește un câștig măsurat pe complexe.</p></div>';
  if(id==='kprime')return '<div class="physical-units"><h3>'+inventory[id]+' Kayfun Prime · minimum '+collection.prime.seMinimum+' SE</h3><p>Două SE adăugate în decembrie. Ediția celorlalte două Prime rămâne neprecizată. Referințele tehnice sunt comune familiei.</p></div>';
  const dvarw=preferredCoils.ids.includes(id)?'<p><b>Preferință personală</b> · K1 28 GA · 6 spire sau 29 GA · 6 spire'+esc("")+'</p>':collection.dvarw.atoms.includes(id)?'<p><b>Preferință personală</b> · '+esc(core.personalSetups(id)[0].title)+'</p>':'';
+ if(byKey(id))return personalDetail(byKey(id));
  if(id!=='dvarwcl')return '<div class="physical-units"><h3>'+inventory[id]+' '+(inventory[id]===1?'exemplar fizic':'exemplare fizice')+'</h3>'+dvarw+'<p>Inventar confirmat. Configurațiile individuale nu sunt presupuse identice sau montate.</p></div>';
  const snapshot=clSnapshot();
  return '<div class="physical-units"><h3>Cele '+inventory[id]+' exemplare Dvarw CL</h3>'+dvarw+(!snapshot.available?'<p role="status">'+esc(snapshot.error||'Stocare indisponibilă')+'</p>':snapshot.units.map((u,i)=>'<div class="unit-row"><b>CL '+(i+1)+'</b><span>'+esc(u.saved?'Înregistrat'+(u.draft&&!sameStored(u.draft,u.saved)?' · modificări nesalvate':''):u.draft?'Proiect nesalvat':'Neînregistrat')+'</span><small>'+esc(storedBuild(u.saved||u.draft))+'</small></div>').join(''))+'<p>Fișele sunt citite din același browser, fără rescriere. Montajele declarate sunt păstrate separat pentru fiecare exemplar; explorarea de aici nu le rescrie.</p></div>';
@@ -208,8 +209,8 @@ function physicalUnits(id){
 function catalogCards(){
  const rows=filteredAtoms();
  const q=String(state.query).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
- const extra=personalCards(q,state.category,true);
- return '<div class="atlas-catalog atom-select-grid">'+rows.map(a=>'<button type="button" class="platform-tile atom-select-tile'+(a.id===state.atom&&state.atomChosen?' selected':'')+'" data-platform="'+a.id+'" aria-pressed="'+(a.id===state.atom&&state.atomChosen)+'"><span class="platform-photo atom-select-photo">'+tilePhoto(a.id,a.short)+'</span><strong>'+esc(a.short)+'</strong></button>').join('')+'</div><div class="lab-pair atom-select-grid">'+extra+'</div>'+((rows.length||extra)?'':'<p>Nu există platforme care corespund filtrului.</p>');
+ const extra='';
+ return '<div class="atlas-catalog atom-select-grid">'+rows.map(a=>'<button type="button" class="platform-tile atom-select-tile'+(a.id===state.atom&&state.atomChosen?' selected':'')+'" '+(a.id==='gaia'?'data-boro-owned="taifun-gaia-boro" ':'')+'data-platform="'+a.id+'" aria-pressed="'+(a.id===state.atom&&state.atomChosen)+'"><span class="platform-photo atom-select-photo">'+tilePhoto(a.id,a.short)+'</span><strong>'+esc(a.short)+'</strong></button>').join('')+'</div><div class="lab-pair atom-select-grid">'+extra+'</div>'+((rows.length||extra)?'':'<p>Nu există platforme care corespund filtrului.</p>');
 }
 function renderCatalog(){const host=el('atlasCatalog');if(host)host.innerHTML=catalogCards();}
 function topLiquids(prefix){
@@ -247,6 +248,7 @@ function liquidButtons(cfg){return window.RTA_ATLAS_SEARCH.top(cfg,state.objecti
 const preferredCoils=window.RTA_PREFERRED_COILS;
 const taifunLeads=preferredCoils.groups.slice(0,2).flatMap(g=>g.options.map(o=>[o.wire,o.wraps]));
 const PERSONAL_LEADS=Object.freeze({
+ gaia:[["k128",6,undefined,"conical"],["k129",6]],
  "415":[["nife30",7],["nife52",6],["k128",6]],
  ...Object.fromEntries(preferredCoils.ids.map(id=>[id,taifunLeads])),
  kprime:[["nife30",7],["nife52",6],["k129",5]],
@@ -334,18 +336,18 @@ function geometryOverview(){
  '<div class="k1-table-wrap" tabindex="0" role="region" aria-label="Configurații adaptate fiecărui atomizor: poziția 01 cu ambele K1 și alternativele platformei">'+
  '<table class="k1-reference-table"><thead><tr><th scope="col">Platforma</th><th scope="col">01 · K1 28 + 29 GA</th><th scope="col">Următoarele alegeri</th></tr></thead><tbody>'+rows.map(row=>{
   const record=byKey(row.id);
-  const old=record?[]:remainingBuildLeads(row.id);
-  const pair=record?[]:geometryPair(row.id);
-  const name='<button type="button" class="k1-row-open" '+(record?'data-personal-open':'data-k1-open')+'="'+esc(row.id)+'">'+esc(row.name)+' <span aria-hidden="true">↗</span></button>';
+  const old=remainingBuildLeads(row.id);
+  const pair=geometryPair(row.id);
+  const name='<button type="button" class="k1-row-open" '+'data-k1-open'+'="'+esc(row.id)+'">'+esc(row.name)+' <span aria-hidden="true">↗</span></button>';
   const details='<small>×'+(record?.units||inventory[row.id])+' · '+esc(record?row.status:'Airflow: '+(core.platforms[row.id].air.find(a=>a.id===pair[0]?.config.air)?.label||'neprecizat'))+'</small>';
-  const firstText=row.preferences?'<div class="k1-table-pair">'+row.preferences[0].options.map(o=>'<strong>'+esc(o.title)+'</strong><small>WATT · tip și Ø neconfirmate</small>').join('')+'</div><small>Prima alegere personală · două grosimi la egalitate</small>':row.variants.length?'<div class="k1-table-pair">'+row.variants.map(v=>'<strong>K1 '+v.gauge+' GA / '+v.wraps+' sp. · '+v.spacing.toUpperCase()+' · Ø2,5'+esc(bellNote(v))+'</strong><small>'+esc((v.label?v.label+' · ':'')+v.styleEvidence)+'</small>').join('')+'</div><small>'+esc(record?'Comparație personală GAIA':row.personalFirst?'Prima alegere personală · două grosimi la egalitate':'Două configurații tehnice separate, fără A/B personal dedus')+'</small>':'Configurație necomunicată. Fișă distinctă de V11.';
+  const firstText=row.preferences?'<div class="k1-table-pair">'+row.preferences[0].options.map(o=>'<strong>'+esc(o.title)+'</strong><small>WATT · tip și Ø neconfirmate</small>').join('')+'</div><small>Prima alegere personală · două grosimi la egalitate</small>':row.variants.length?'<div class="k1-table-pair">'+row.variants.map(v=>'<strong>K1 '+v.gauge+' GA / '+v.wraps+' sp. · '+(v.spacing==='unspecified'?'NECONFIRMAT':v.spacing.toUpperCase())+' · Ø2,5'+esc(bellNote(v))+'</strong><small>'+esc((v.label?v.label+' · ':'')+v.styleEvidence)+'</small>').join('')+'</div><small>'+esc(row.id==='gaia'?'Comparație personală GAIA':row.personalFirst?'Prima alegere personală · două grosimi la egalitate':'Două configurații tehnice separate, fără A/B personal dedus')+'</small>':'Configurație necomunicată. Fișă distinctă de V11.';
   const remaining=row.preferences?row.preferences.slice(1).map(group=>'<div class="k1-remaining-item"><span class="k1-position-num">0'+group.tier+'</span><div>'+group.options.map(o=>'<strong>'+esc(o.title)+'</strong>').join('')+'<small>'+esc(group.label)+' · '+(group.tier===2?'TC · SPACED':'WATT · tip neconfirmat')+'</small></div></div>').join(''):old.map((lead,i)=>'<div class="k1-remaining-item"><span class="k1-position-num">'+String(i+2).padStart(2,'0')+'</span><div>'+
    (lead.options?lead.options.map(o=>'<strong>'+esc(o.title)+' · '+esc(o.config.spacing.toUpperCase())+'</strong>').join('')+'<small>'+esc(lead.group.label)+' · '+(lead.group.tier===2?'TC':'WATT')+'</small>':
     '<strong>'+esc(shortBuild(lead.config))+'</strong><small>'+(lead.source==='personal'?'Preferință personală':'Propunere anterioară')+'</small>')+'</div></div>').join('');
   const after=remaining?'<div class="k1-table-remaining">'+remaining+'</div>':'<span class="k1-empty">Fără alte configurații non-K1 înregistrate</span>';
   return '<tr class="'+(row.unmodeled?'k1-unmodeled':'')+'"><th scope="row">'+name+details+'</th>'+td(firstText,'01 · K1 dublu')+td(after,'02+ · Alternative')+'</tr>';
  }).join('')+'</tbody></table></div>'+
- '<details class="k1-triangulation"><summary>Cum interpretăm triangularea tehnică, personală și senzorială?</summary><p><b>1. Geometrie:</b> #01 cuprinde două variante independente, K1 28 GA și K1 29 GA, cu spire adecvate camerei și jeturilor la Ø2,5 mm. <b>2. Practică:</b> pe cele 13 platforme cu preferințe actualizate, 02 cuprinde ambele variante NiFe în TC, iar 03 ambele grosimi K1 cu 5 spire. Pe celelalte platforme urmează variantele fără K1, în ordinea păstrată. Istoricul complet rămâne separat în Wire Lab. <b>3. Context:</b> graficul compară numai configurațiile afișate, în același lichid și obiectiv; scorurile sunt modelate, nu procente măsurate de gust. În caz de conflict, experiența practică explicită rămâne distinctă de ipoteză, până la un A/B controlat.</p><p>GAIA are două probe personale în poziția 01. BY-ka V7+ are trei alegeri declarate, fără probă comparativă încă. Ambele apar în inventar, fără simulare sau scor dedus.</p></details>';
+ '<details class="k1-triangulation"><summary>Cum interpretăm triangularea tehnică, personală și senzorială?</summary><p><b>1. Geometrie:</b> #01 cuprinde două variante independente, K1 28 GA și K1 29 GA, cu spire adecvate camerei și jeturilor la Ø2,5 mm. <b>2. Practică:</b> pe cele 13 platforme cu preferințe actualizate, 02 cuprinde ambele variante NiFe în TC, iar 03 ambele grosimi K1 cu 5 spire. Pe celelalte platforme urmează variantele fără K1, în ordinea păstrată. Istoricul complet rămâne separat în Wire Lab. <b>3. Context:</b> graficul compară numai configurațiile afișate, în același lichid și obiectiv; scorurile sunt modelate, nu procente măsurate de gust. În caz de conflict, experiența practică explicită rămâne distinctă de ipoteză, până la un A/B controlat.</p><p>GAIA are două probe personale în poziția 01. BY-ka V7+ are trei alegeri declarate, fără probă comparativă încă. Ambele au profil tehnic estimat; probele personale rămân distincte.</p></details>';
 }
 function buildFacts(config){
  const w=core.wires[config.wire],a=core.platforms[config.atom].air.find(x=>x.id===config.air);
@@ -370,8 +372,8 @@ function geometryPairCard(pair,profile){
    '<details class="wire-liquid-links"><summary>5 lichide potrivite cu K1 '+gauge+' GA</summary><div class="journey-liquid-list">'+liquidButtons(config)+'</div><p class="module-note">Potriviri calculate din cele '+catalog.length+' lichide, nu A/B personal.</p></details></section>';
  }).join('');
  return '<article class="material-path k1-dual-card" data-build-wire="k128+k129" data-build-air="'+esc(pair[0].config.air)+'">'+
-  '<span class="eyebrow">01 · '+(pair[0].hint.personalFirst?'PRIMA ALEGERE PERSONALĂ · 6 SPIRE':'NOU · DOUĂ IPOTEZE K1')+' · WATT</span><h3>Kanthal A1 — 28 GA și 29 GA</h3>'+
-  '<p class="module-note">Aceeași poziție 01, două configurații complete pe Ø2,5 mm; '+esc(pair[0].hint.why)+' Nu afirmăm că una câștigă fără A/B izolat.</p>'+
+  '<span class="eyebrow">01 · '+(pair[0].config.atom==='gaia'?'TOP PERSONAL 28/6 · ALTERNATIVĂ 29/6':pair[0].hint.personalFirst?'PRIMA ALEGERE PERSONALĂ · 6 SPIRE':'NOU · DOUĂ IPOTEZE K1')+' · WATT</span><h3>Kanthal A1 — 28 GA și 29 GA</h3>'+
+  '<p class="module-note">Aceeași poziție 01, două configurații complete pe Ø2,5 mm; '+esc(pair[0].hint.why)+' Preferințele declarate nu sunt un verdict pentru toate lichidele.</p>'+
   '<div class="k1-dual-variants">'+variants+'</div></article>';
 }
 function preferredPairCard({group,options},profile){
@@ -467,7 +469,7 @@ function wirePalette(){
   (state.wirePlatformChosen?'<span class="wire-card-note">'+esc(wireIdentity(id))+'</span>':'')+
   '<span class="wire-card-preferences"><strong>'+(id==="ssclap"?"Pereche tehnică din Lab":"Builduri curente și repere istorice")+'</strong>'+
   (byKey('gaia').comparison.variants.filter(v=>v.wire===id).map(v=>'<span class="lab-wire-ref">GAIA · '+v.gauge+' GA / '+v.wraps+' spire · Ø2,5'+esc(bellNote(v))+' · '+esc(v.label)+'</span>').join(''))+
-  (byKey('byka7plus').preferences||[]).flatMap(g=>g.options.filter(o=>o.wire===id).map(o=>'<span class="lab-wire-ref" data-v7-wire="'+esc(o.wire)+'">BY-ka V7+ · '+esc(o.title)+' · '+esc(g.label)+' · fișă personală, montaj neconfirmat</span>')).join('')+
+  (byKey('byka7plus').preferences||[]).flatMap(g=>g.options.filter(o=>o.wire===id).map(o=>'<span class="lab-wire-ref" data-v7-wire="'+esc(o.wire)+'">BY-ka V7+ · '+esc(o.title)+' · '+esc(g.label)+' · preferință declarată, montaj neconfirmat</span>')).join('')+
   examples.map(x=>'<span class="wire-saved-build'+(x.origin==="model"?' is-model':'')+'">'+
    esc(x.label)+' · '+esc(coilText(x.config))+(x.origin==="local"?" · LOCAL":"")+'</span>').join('')+
   '</span><span class="wire-card-action">'+(selected===id?"SELECTAT · modifică mai jos":"Alege această sârmă ↗")+'</span></button>';
@@ -619,9 +621,9 @@ function renderAtomizer(){
  if(!state.atomChosen){el('pageAtomizer').innerHTML='<div class="module-intro"><h1>Atomizer Atlas</h1></div><div class="module-filters">'+select('Alege atomizorul','atlasPlatform',[['','Alege...'],...platformOptions()],'')+'</div>'+collectionBrowser();return;}
  const model=contextual();if(!model)return;
  const categories=fit.analyze(model.atom,state.config.bell,catalog).classes;
- el('pageAtomizer').innerHTML=heading('03 / COLLECTION DNA','Atomizer Atlas.',esc(inventoryLabel())+' '+atoms.length+' profiluri calculate și două fișe personale.' )+workflow(['Atomizor · sârmă · obiectiv','Top 5 · alege lichidul','Builduri · continuă în Wire'])+contextBar()+
+ el('pageAtomizer').innerHTML=heading('03 / COLLECTION DNA','Atomizer Atlas.',esc(inventoryLabel())+' '+atoms.length+' profiluri calculate.' )+workflow(['Atomizor · sârmă · obiectiv','Top 5 · alege lichidul','Builduri · continuă în Wire'])+contextBar()+
  '<div class="module-filters platform-picker">'+select('Alege platforma','atlasPlatform',platformOptions(),state.atom)+select('Material / aliaj','atlasWire',Object.entries(core.wires).filter(([id])=>core.variants(state.atom).some(v=>v.wire===id)).map(([id,w])=>[id,w.name]),state.config.wire)+select('Obiectiv','atlasObjective',objectives,state.objective)+select('Insert / aer','atlasAir',core.platforms[state.atom].air.map(a=>[a.id,a.label]),state.config.air)+'</div>'+materialPaths()+
- '<div class="atlas-detail"><div class="atlas-portrait"><div class="portrait-photo">'+api.renderProductPhoto(model.atom)+'</div><span class="eyebrow">'+inventory[state.atom]+' EXEMPLARE / '+esc(patternLabel(state.atom))+'</span><h2>'+esc(model.atom.short)+'</h2><p>'+esc(core.platforms[state.atom].note)+'</p><button type="button" class="match-button" data-edit-wire>Reglează configurația în Wire Lab ↗</button></div><div><span class="eyebrow">SENSORY DNA / CONTEXTUAL</span>'+metricPanel(model.result)+method(model.result)+'</div></div>'+
+ '<div class="atlas-detail"><div class="atlas-portrait"><div class="portrait-photo">'+api.renderProductPhoto(model.atom)+'</div><span class="eyebrow">'+(byKey(state.atom)?.units||inventory[state.atom])+' EXEMPLARE / '+esc(patternLabel(state.atom))+'</span><h2>'+esc(model.atom.short)+'</h2><p>'+esc(core.platforms[state.atom].note)+'</p><button type="button" class="match-button" data-edit-wire>Reglează configurația în Wire Lab ↗</button></div><div><span class="eyebrow">SENSORY DNA / CONTEXTUAL</span>'+metricPanel(model.result)+method(model.result)+'</div></div>'+
  window.RTA_ATLAS_SEARCH_UI.render('atlas')+topLiquids('atlas')+'<section class="module-section" data-requires-liquid><div class="section-heading"><span class="eyebrow">BEST + ALTERNATIVE / '+esc(liquid().name)+'</span><h2>Trei alegeri pentru acest context.</h2></div><div class="detail-grid">'+core.visiblePicks(model.builds).map((b,i)=>api.renderBuild(b,i+1,liquid())).join('')+'</div>'+watchPanel(model.builds)+'</section>'+
  '<section class="module-section"><h2>Lichide și cameră.</h2><p class="module-note">Afinitate orientativă pentru clopotul ales; nu reprezintă testarea fiecărui lichid.</p><div class="family-tags">'+categories.map(c=>'<span>'+esc(c.name)+'</span>').join('')+'</div><button type="button" class="module-link" data-show-liquids>Explorează toate cele '+catalog.length+' de lichide</button><div id="platformLiquids"></div></section>'+physicalUnits(state.atom)+
  collectionBrowser();
@@ -733,7 +735,7 @@ function init(){
  const host=el('main');if(!host)return;
  document.addEventListener('submit',saveProbe);
  const initial=new URLSearchParams(window.location.search).get('personal');
- if(byKey(initial)){state.personalId=initial;state.personalContextId=initial;}
+ if(byKey(initial)){selectAtom(initial);state.wirePlatformChosen=true;}
  const homeTable=el('k1Overview');if(homeTable)homeTable.innerHTML=homeGallery();
  for(const [id,label] of [['pageAtomizer','Atomizer Atlas'],['pageWire','Wire Lab']]){
   const section=document.createElement('section');section.id=id;section.className='page atlas-module frame';section.hidden=true;section.setAttribute('aria-label',label);host.appendChild(section);
@@ -747,7 +749,7 @@ function init(){
   const personalButton=e.target.closest?.('[data-personal-open],[data-lab-go]');
   if(personalButton){
    const {personalOpen,labGo}=personalButton.dataset;
-   if(byKey(personalOpen)){state.personalId=personalOpen;state.personalContextId=personalOpen;state.atomChosen=false;state.wirePlatformChosen=false;api.route('atomizer');el('atlasPlatform')?.focus({preventScroll:true});}
+   if(byKey(personalOpen)){selectAtom(personalOpen);state.wirePlatformChosen=true;api.route('atomizer');el('atlasPlatform')?.focus({preventScroll:true});}
    if(['wire','duel'].includes(labGo)){
     api.route(labGo);
     const panel=document.querySelector('[data-lab-panel="'+labGo+'"]');
@@ -812,7 +814,7 @@ function init(){
   if(e.target.dataset.contextField){const field=e.target.dataset.contextField;if(api.setContext({[field]:value})){const fresh=document.querySelector('.page:not([hidden]) .context-settings');if(fresh)fresh.open=true;document.querySelector('.page:not([hidden]) [data-context-field="'+field+'"]')?.focus({preventScroll:true});}return;}
   if(id.startsWith('wire'))state.advanced=!!el('pageWire').querySelector('.wire-advanced')?.open;
   if(id==='atlasCategory'){state.category=value;renderCatalog();return;}
-  if(id==='atlasPlatform'){if(!value){state.atomChosen=false;state.personalId=null;state.personalContextId=null;}else if(byKey(value)){state.personalId=value;state.personalContextId=value;state.atomChosen=false;state.wirePlatformChosen=false;}else if(selectAtom(value))state.wirePlatformChosen=true;renderAtomizer();el(id).focus({preventScroll:true});return;}
+  if(id==='atlasPlatform'){if(!value){state.atomChosen=false;state.personalId=null;state.personalContextId=null;}else if(selectAtom(value))state.wirePlatformChosen=true;renderAtomizer();el(id).focus({preventScroll:true});return;}
   if(id==='atlasWire'){setConfig({wire:value});state.wireChosen=true;state.wirePlatformChosen=true;renderAtomizer();el(id).focus({preventScroll:true});return;}
   if(id==='atlasAir'){setConfig({air:value});renderAtomizer();el(id).focus({preventScroll:true});return;}
   if(id==='wireAtom'){if(!value){state.wirePlatformChosen=false;renderWire();return;}

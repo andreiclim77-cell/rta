@@ -13,9 +13,9 @@ function load(file){vm.runInContext(fs.readFileSync(path.join(root,file),"utf8")
 fs.readdirSync(path.join(root,"data")).filter(n=>/^liquids-.*\.js$/.test(n)).sort().forEach(n=>load("data/"+n));
 load("data/bell-liquid-fit.js");
 const atoms=ctx.window.RTA_CORE.atoms, catalog=ctx.window.RTA_LIQUIDS, api=ctx.window.RTA_BELL_LIQUID_FIT;
-assert.equal(atoms.length,16);
+assert.equal(atoms.length,18);
 assert.equal(catalog.length,620);
-assert.equal(api.platformIds.length,16);
+assert.equal(api.platformIds.length,18);
 const EXPECT={"Tutun simplu":145,"Tutun complex":155,"NET simplu":150,"NET complex":170};
 let profiles=0;
 for(const atom of atoms){

@@ -54,6 +54,7 @@ jobs:
           node --check rta-lab/sensory-ui.js
           node --check rta-lab/mood-match.js
           node tools/check-rta-sensory-core.js
+          node tools/check-rta-gaia-v7-profiles.js
           node tools/check-rta-nife30-watt.js
           node tools/check-rta-415cool.js
           node tools/build-rta-atlas-catalog.js --check
@@ -165,9 +166,9 @@ jobs:
           }
 
           const rules = [...engine.matchAll(/"([^"]+)"\s*:\s*\{\s*k128:\s*(\d+),\s*k129:\s*(\d+)/g)];
-          if (rules.length !== 16) throw new Error(`Expected 16 airflow rules; found ${rules.length}`);
+          if (rules.length !== 18) throw new Error(`Expected 18 airflow rules; found ${rules.length}`);
           for (const [, atom, k128, k129] of rules) {
-            if (['kv3', 'dvarwcl', 'dvarwfl', 'muted', 'asylum'].includes(atom)) {
+            if (['kv3', 'dvarwcl', 'dvarwfl', 'muted', 'asylum','gaia'].includes(atom)) {
               if (Number(k128) !== 6) throw new Error(`${atom}: K1 28 GA must be 6 wraps`);
             } else if (Number(k128) !== 5) throw new Error(`${atom}: K1 28 GA must be 5 wraps`);
             if (atom === 'kv3') {
@@ -179,7 +180,7 @@ jobs:
             } else if (![5, 6].includes(Number(k129))) throw new Error(`${atom}: K1 29 GA must be 5 or 6 wraps`);
           }
           const claptonRules = [...engine.matchAll(/"([^"]+)"\s*:\s*\{\s*k1clap:\s*(-?\d+(?:\.\d+)?),\s*ssclap:\s*(-?\d+(?:\.\d+)?)/g)];
-          if (claptonRules.length !== 16) throw new Error(`Expected 16 Clapton platform rules; found ${claptonRules.length}`);
+          if (claptonRules.length !== 18) throw new Error(`Expected 18 Clapton platform rules; found ${claptonRules.length}`);
           if (!engine.includes('ranking = ranking.slice(0, 3)')) throw new Error('The liquid engine must return TOP 3 from five wires');
           if (!engine.includes('k1clap') || !engine.includes('ssclap')) throw new Error('Claptons are not integrated into the engine');
           if (!/\"asylum\"\s*:\s*\{\s*k1clap:\s*0\.90,\s*ssclap:\s*-100\.00\s*\}/.test(engine)) throw new Error('Asylum base SS Clapton score must stay excluded');
