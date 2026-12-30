@@ -1,14 +1,15 @@
 {
-  "count": 69,
+  "count": 57,
   "entitySchemaVersion": 1,
   "entityType": "event_claim",
   "eventTypes": {
-    "FIRST_RETAIL_OBSERVATION": 17,
-    "PRIOR_EXISTENCE": 8,
-    "RETAIL_PROMOTION": 25,
-    "REVIEWER_FIRST_LOOK": 19
+    "FIRST_RETAIL_OBSERVATION": 20,
+    "PRIOR_EXISTENCE": 4,
+    "PROTOTYPE": 1,
+    "RETAIL_PROMOTION": 15,
+    "REVIEWER_FIRST_LOOK": 17
   },
-  "generatedAt": "2026-12-29T12:13:33.687Z",
+  "generatedAt": "2026-12-30T11:45:13.942Z",
   "recentReleaseWindowActive": 0,
   "rows": [
     {
@@ -19,11 +20,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -44,7 +45,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_384c66a0bfae550d34b0d0ef",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -64,11 +65,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -89,7 +90,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_ce1244a164dcdea8c68a5201",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -104,72 +105,26 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated 2023 product discussion",
-      "claimedEventAt": "2023-04-05T00:00:00.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": false,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 20,
-        "semantic": "UNKNOWN_DATE_SEMANTIC"
-      },
-      "entityType": "event_claim",
-      "eventType": "PRIOR_EXISTENCE",
-      "evidenceId": "ev_74bcf3579f531f2d8221e8cc",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_05e5cdee64cd1f251779d3db",
-      "identityConfidence": {
-        "basis": "product-level source URL",
-        "level": "HIGH",
-        "score": 88
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_f15f11ebb09db462053e72ad",
-      "region": "GLOBAL",
-      "relation": "establishes_prior_existence",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "DISCOVERY_ONLY",
-        "KNOWN_BEFORE_WINDOW",
-        "RELISTING"
-      ],
-      "weightRole": "DISCOVERY_ONLY"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq217 skull edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T20:40:57.000Z",
+      "claimTextNormalized": "prima listare comerciala datata listare comerciala datata noutate in verificare vaporesso armour g2 pod kit",
+      "claimedEventAt": "2026-12-29T16:36:32.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_242ebe8f4dc8a13d7aa1ca78",
+      "eventType": "FIRST_RETAIL_OBSERVATION",
+      "evidenceId": "ev_91ea345305ed55e6c9e899fe",
       "expectedEndAt": null,
       "expectedStartAt": null,
-      "id": "cl_0b4f0146ccbecd06351b679f",
+      "id": "cl_07683d4b370a828771d979fb",
       "identityConfidence": {
         "basis": "direct product title match",
         "level": "HIGH",
@@ -177,18 +132,17 @@
       },
       "migration": {
         "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
+        "legacyStage": "FIRST_RETAIL_SIGNAL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_74a08e986dd3736d196dda7a",
+      "observedAt": "2026-12-30T11:41:19.343Z",
+      "productId": "pr_80f5e0c86f6ace7522274282",
       "region": "GLOBAL",
-      "relation": "contextualizes",
+      "relation": "supports",
       "schemaVersion": 1,
       "sourcePublishedAt": null,
       "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
+        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
       ],
       "weightRole": "LIFECYCLE_ELIGIBLE"
     },
@@ -200,11 +154,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 20,
         "semantic": "UNKNOWN_DATE_SEMANTIC"
@@ -225,7 +179,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_6a52069b9c54054ca004351a",
       "region": "GLOBAL",
       "relation": "establishes_prior_existence",
@@ -246,11 +200,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -271,98 +225,8 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_485f45cbadac612bf9e0e0d2",
-      "region": "GLOBAL",
-      "relation": "contextualizes",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq18650 skull edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T19:15:09.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_f5120433befc8638789ae5e9",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_1001f940b5327d1e91f7d79d",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
-      "region": "GLOBAL",
-      "relation": "contextualizes",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods clutch x18 limited edition dual 18650 mechanical mod",
-      "claimedEventAt": "2026-11-29T22:58:15.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_d9024500a1d2442c300c865e",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_15d09575e74e4b7268473219",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_f15f11ebb09db462053e72ad",
       "region": "GLOBAL",
       "relation": "contextualizes",
       "schemaVersion": 1,
@@ -381,11 +245,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -406,7 +270,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_6a52069b9c54054ca004351a",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -426,11 +290,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.388Z",
+        "materialObservedAt": "2026-12-30T11:43:51.032Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -451,7 +315,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.388Z",
+      "observedAt": "2026-12-30T11:43:51.032Z",
       "productId": "pr_5c4ee4ec180e2402e38d7d82",
       "region": "GLOBAL",
       "relation": "supports",
@@ -468,11 +332,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": false,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 20,
         "semantic": "UNKNOWN_DATE_SEMANTIC"
@@ -493,7 +357,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_ce1244a164dcdea8c68a5201",
       "region": "GLOBAL",
       "relation": "establishes_prior_existence",
@@ -514,11 +378,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.519Z",
+        "materialObservedAt": "2026-12-30T11:43:51.106Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -539,7 +403,7 @@
         "legacyStage": "FIRST_RETAIL_SIGNAL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.519Z",
+      "observedAt": "2026-12-30T11:43:51.106Z",
       "productId": "pr_fff3e12f9231ad342451f450",
       "region": "GLOBAL",
       "relation": "supports",
@@ -558,11 +422,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:04.066Z",
+        "materialObservedAt": "2026-12-30T11:43:51.414Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -583,7 +447,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:04.066Z",
+      "observedAt": "2026-12-30T11:43:51.414Z",
       "productId": "pr_829e40883742d4c5b3d8f88e",
       "region": "GLOBAL",
       "relation": "supports",
@@ -600,11 +464,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.890Z",
+        "materialObservedAt": "2026-12-30T11:43:51.313Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -625,7 +489,7 @@
         "legacyStage": "FIRST_RETAIL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.890Z",
+      "observedAt": "2026-12-30T11:43:51.313Z",
       "productId": "pr_954fe024b1b95066d37aff00",
       "region": "GLOBAL",
       "relation": "supports",
@@ -639,61 +503,16 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq217 camo splash mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T20:40:58.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_a3ce29dbcc3f372c445417e2",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_3fa3adbd9a8febf7ff704ee8",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_74a08e986dd3736d196dda7a",
-      "region": "GLOBAL",
-      "relation": "contextualizes",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata xlim 4 par oxva",
       "claimedEventAt": "2026-12-10T09:00:00.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:04.189Z",
+        "materialObservedAt": "2026-12-30T11:43:51.486Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -714,7 +533,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:04.189Z",
+      "observedAt": "2026-12-30T11:43:51.486Z",
       "productId": "pr_05badbe2f2ae739ec2c46bea",
       "region": "GLOBAL",
       "relation": "supports",
@@ -726,61 +545,16 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods clutch 21700 limited edition mechanical mod",
-      "claimedEventAt": "2026-11-29T22:58:16.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_5ed137284f60f487936091f9",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_436e5524c3d6dfceeb402cc6",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_6a9405f7fe09bb3032da53c3",
-      "region": "GLOBAL",
-      "relation": "contextualizes",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare armour g r",
       "claimedEventAt": "2026-12-01T02:35:47.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -801,7 +575,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_485f45cbadac612bf9e0e0d2",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -821,11 +595,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.009Z",
+        "materialObservedAt": "2026-12-30T11:43:50.815Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -846,7 +620,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.009Z",
+      "observedAt": "2026-12-30T11:43:50.815Z",
       "productId": "pr_ec92e282a9444224ad84c142",
       "region": "GLOBAL",
       "relation": "supports",
@@ -863,11 +637,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.050Z",
+        "materialObservedAt": "2026-12-30T11:43:50.840Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -888,7 +662,7 @@
         "legacyStage": "FIRST_RETAIL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.050Z",
+      "observedAt": "2026-12-30T11:43:50.840Z",
       "productId": "pr_954fe024b1b95066d37aff00",
       "region": "GLOBAL",
       "relation": "supports",
@@ -907,11 +681,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -932,7 +706,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_ce1244a164dcdea8c68a5201",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -952,11 +726,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -977,7 +751,7 @@
         "legacyStage": "FIRST_RETAIL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_954fe024b1b95066d37aff00",
       "region": "GLOBAL",
       "relation": "supports",
@@ -996,11 +770,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:13:20.356Z",
+        "materialObservedAt": "2026-12-30T11:45:01.601Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 35,
         "semantic": "RETAIL_CAMPAIGN_PUBLICATION"
@@ -1021,7 +795,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:13:20.356Z",
+      "observedAt": "2026-12-30T11:45:01.601Z",
       "productId": "pr_77cc586d8b5475eafebbf467",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -1040,11 +814,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1065,7 +839,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_ce1244a164dcdea8c68a5201",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -1085,11 +859,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1110,7 +884,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_384c66a0bfae550d34b0d0ef",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -1130,11 +904,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.683Z",
+        "materialObservedAt": "2026-12-30T11:43:51.198Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1155,7 +929,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.683Z",
+      "observedAt": "2026-12-30T11:43:51.198Z",
       "productId": "pr_0608f5c25e48d60314a2d847",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1172,11 +946,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1197,7 +971,7 @@
         "legacyStage": "FIRST_RETAIL_SIGNAL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_8184f6a87605d081cc461734",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1211,48 +985,44 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare manufacturer page carries a 2021 date conservative year-end bound",
-      "claimedEventAt": "2021-12-31T00:00:00.000Z",
+      "claimTextNormalized": "prototip prototip dotmod vaping - box mod atomizer vape mod",
+      "claimedEventAt": "2026-12-29T14:15:00.000Z",
       "clocks": {
         "forecastBand": "PAST",
-        "historyMemoryActive": false,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-30T11:39:48.241Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
-        "score": 20,
-        "semantic": "UNKNOWN_DATE_SEMANTIC"
+        "score": 45,
+        "semantic": "SOURCE_PUBLICATION"
       },
       "entityType": "event_claim",
-      "eventType": "PRIOR_EXISTENCE",
-      "evidenceId": "ev_88e8d5f622fdb13c747f5823",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_77141d6f3661cde70f5ba27b",
+      "eventType": "PROTOTYPE",
+      "evidenceId": "ev_abbc2dfe24db044208deee22",
+      "expectedEndAt": "2026-12-29T14:15:00.000Z",
+      "expectedStartAt": "2026-12-29T14:15:00.000Z",
+      "id": "cl_75815c447217f2e5f88ce45a",
       "identityConfidence": {
-        "basis": "product-level source URL",
+        "basis": "direct product title match",
         "level": "HIGH",
-        "score": 88
+        "score": 96
       },
       "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
+        "legacyDateConfidence": "signal-publication",
+        "legacyStage": "PROTOTYPE",
+        "legacyWindow": "before"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
+      "observedAt": "2026-12-30T11:39:48.241Z",
+      "productId": "pr_f96c1c18fa1df8b9560c22b7",
       "region": "GLOBAL",
-      "relation": "establishes_prior_existence",
+      "relation": "supports",
       "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "DISCOVERY_ONLY",
-        "KNOWN_BEFORE_WINDOW",
-        "RELISTING"
-      ],
-      "weightRole": "DISCOVERY_ONLY"
+      "sourcePublishedAt": "2026-12-29T14:15:00.000Z",
+      "warnings": [],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
     },
     {
       "candidateEntityId": null,
@@ -1262,11 +1032,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 20,
         "semantic": "UNKNOWN_DATE_SEMANTIC"
@@ -1287,7 +1057,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_384c66a0bfae550d34b0d0ef",
       "region": "GLOBAL",
       "relation": "establishes_prior_existence",
@@ -1308,11 +1078,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.605Z",
+        "materialObservedAt": "2026-12-30T11:43:51.154Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1333,7 +1103,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.605Z",
+      "observedAt": "2026-12-30T11:43:51.154Z",
       "productId": "pr_cf703d35db3a4c06932215e6",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1350,11 +1120,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.475Z",
+        "materialObservedAt": "2026-12-30T11:43:51.081Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1375,7 +1145,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.475Z",
+      "observedAt": "2026-12-30T11:43:51.081Z",
       "productId": "pr_2ce3da95ade87a9c1513167d",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1392,11 +1162,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.605Z",
+        "materialObservedAt": "2026-12-30T11:43:51.154Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1417,7 +1187,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.605Z",
+      "observedAt": "2026-12-30T11:43:51.154Z",
       "productId": "pr_e51986912dd485efa15fad6d",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1434,11 +1204,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1459,7 +1229,7 @@
         "legacyStage": "FIRST_RETAIL_SIGNAL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_72ccea54df9e0d57b352fa28",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1478,11 +1248,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1503,7 +1273,7 @@
         "legacyStage": "FIRST_RETAIL_SIGNAL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_3900342b49ed38d8000fd162",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1522,11 +1292,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1547,7 +1317,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_384c66a0bfae550d34b0d0ef",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -1567,11 +1337,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:13:20.356Z",
+        "materialObservedAt": "2026-12-30T11:45:01.601Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 35,
         "semantic": "RETAIL_CAMPAIGN_PUBLICATION"
@@ -1592,7 +1362,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:13:20.356Z",
+      "observedAt": "2026-12-30T11:45:01.601Z",
       "productId": "pr_d57aa4fbf4f2eb4122a155e5",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -1611,11 +1381,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:04.026Z",
+        "materialObservedAt": "2026-12-30T11:43:51.390Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1636,7 +1406,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:04.026Z",
+      "observedAt": "2026-12-30T11:43:51.390Z",
       "productId": "pr_a537f4d73919011cf6c4b1a2",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1648,16 +1418,60 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "aparitie publica datata listare comerciala datata noutate in verificare geekvape sonder q max review 2000mah battery 30w output and a customizable dot-matrix display",
+      "claimedEventAt": "2026-12-07T06:59:26.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-30T11:43:51.057Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-30T11:45:13.942Z",
+      "dateConfidence": {
+        "score": 45,
+        "semantic": "SOURCE_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "FIRST_RETAIL_OBSERVATION",
+      "evidenceId": "ev_b1c656aa27f150068e9ce360",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_a1e9e2c666b05d1a6e867cf2",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "FIRST_RETAIL_SIGNAL",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-30T11:43:51.057Z",
+      "productId": "pr_88b612197b8078884098a941",
+      "region": "GLOBAL",
+      "relation": "supports",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "lansare relatata public prima listare oficiala datata vaporesso introduces vibe pro featuring 2400mah power and dual mesh flavor technology",
       "claimedEventAt": "2026-12-14T10:16:04.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.357Z",
+        "materialObservedAt": "2026-12-30T11:43:51.015Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1678,7 +1492,7 @@
         "legacyStage": "FIRST_RETAIL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.357Z",
+      "observedAt": "2026-12-30T11:43:51.015Z",
       "productId": "pr_954fe024b1b95066d37aff00",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1692,61 +1506,16 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq217 mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T20:40:57.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_641fec819c976fa8cd4c21a2",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_a9028d833ed085c8fb2f6a53",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_74a08e986dd3736d196dda7a",
-      "region": "GLOBAL",
-      "relation": "contextualizes",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "prima listare oficiala datata prima listare oficiala datata vibe pro",
       "claimedEventAt": "2026-12-11T00:38:00.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1767,7 +1536,7 @@
         "legacyStage": "FIRST_RETAIL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_954fe024b1b95066d37aff00",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1781,107 +1550,16 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq18650 camo splash edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T19:15:10.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_d38816ea0f9c7f74a48c277d",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_ad4fad2a13cd277578ab0166",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
-      "region": "GLOBAL",
-      "relation": "contextualizes",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
-      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated 2020 sq217 listing conservative year-end bound",
-      "claimedEventAt": "2020-12-31T00:00:00.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": false,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 20,
-        "semantic": "UNKNOWN_DATE_SEMANTIC"
-      },
-      "entityType": "event_claim",
-      "eventType": "PRIOR_EXISTENCE",
-      "evidenceId": "ev_739c509345cb437a3ccc9b75",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_b426e097f35b7b586f13a1f8",
-      "identityConfidence": {
-        "basis": "current canonical product association",
-        "level": "MEDIUM",
-        "score": 72
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_74a08e986dd3736d196dda7a",
-      "region": "GLOBAL",
-      "relation": "establishes_prior_existence",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "DISCOVERY_ONLY",
-        "KNOWN_BEFORE_WINDOW",
-        "RELISTING"
-      ],
-      "weightRole": "DISCOVERY_ONLY"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "prima listare comerciala datata listare comerciala datata noutate in verificare aspire gotek one pod kit",
       "claimedEventAt": "2026-12-04T16:11:44.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -1902,7 +1580,7 @@
         "legacyStage": "FIRST_RETAIL_SIGNAL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_dff785dbb99ebd197231fbab",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1921,11 +1599,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:02.790Z",
+        "materialObservedAt": "2026-12-30T11:43:50.718Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -1946,7 +1624,7 @@
         "legacyStage": "FIRST_RETAIL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:02.790Z",
+      "observedAt": "2026-12-30T11:43:50.718Z",
       "productId": "pr_954fe024b1b95066d37aff00",
       "region": "GLOBAL",
       "relation": "supports",
@@ -1960,61 +1638,16 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq18650 limited edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T19:15:09.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_2cd0f3082ce9af0e0853af88",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_b5d238b7463c60be2d206b9d",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
-      "region": "GLOBAL",
-      "relation": "contextualizes",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare luxe x3 gs",
       "claimedEventAt": "2026-11-30T09:07:12.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -2035,7 +1668,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_384c66a0bfae550d34b0d0ef",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -2055,11 +1688,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.221Z",
+        "materialObservedAt": "2026-12-30T11:43:50.938Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2080,7 +1713,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.221Z",
+      "observedAt": "2026-12-30T11:43:50.938Z",
       "productId": "pr_595f60f19a642e8c725365c7",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2097,11 +1730,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -2122,7 +1755,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_485f45cbadac612bf9e0e0d2",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -2142,11 +1775,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.982Z",
+        "materialObservedAt": "2026-12-30T11:43:51.364Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2167,50 +1800,8 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.982Z",
+      "observedAt": "2026-12-30T11:43:51.364Z",
       "productId": "pr_3ed334d00481fc8377c8530d",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
-      "claimTextNormalized": "aparitie publica datata aparitie publica datata geekvape sonder q max review 2000mah battery 30w output and a customizable dot-matrix display",
-      "claimedEventAt": "2026-12-07T06:59:26.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.431Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 45,
-        "semantic": "SOURCE_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "REVIEWER_FIRST_LOOK",
-      "evidenceId": "ev_b1c656aa27f150068e9ce360",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_c734730020b3dd5f0f6ec494",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "dated-public-evidence",
-        "legacyStage": "FIRST_PUBLIC",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:12:03.431Z",
-      "productId": "pr_88b612197b8078884098a941",
       "region": "GLOBAL",
       "relation": "supports",
       "schemaVersion": 1,
@@ -2226,11 +1817,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -2251,7 +1842,7 @@
         "legacyStage": "FIRST_RETAIL_SIGNAL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_fff3e12f9231ad342451f450",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2270,11 +1861,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -2295,7 +1886,7 @@
         "legacyStage": "FIRST_RETAIL_SIGNAL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_bc84ec444989e3fe059e5553",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2314,11 +1905,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.135Z",
+        "materialObservedAt": "2026-12-30T11:43:50.889Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2339,7 +1930,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.135Z",
+      "observedAt": "2026-12-30T11:43:50.889Z",
       "productId": "pr_e11ed306b7e5a7ea2b437539",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2356,11 +1947,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.091Z",
+        "materialObservedAt": "2026-12-30T11:43:50.863Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2381,7 +1972,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.091Z",
+      "observedAt": "2026-12-30T11:43:50.863Z",
       "productId": "pr_4395392708ccbc70d83e58f6",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2398,11 +1989,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": false,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 20,
         "semantic": "UNKNOWN_DATE_SEMANTIC"
@@ -2423,7 +2014,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_485f45cbadac612bf9e0e0d2",
       "region": "GLOBAL",
       "relation": "establishes_prior_existence",
@@ -2444,11 +2035,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 68,
         "semantic": "CATALOG_PUBLICATION"
@@ -2469,7 +2060,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:09:19.463Z",
+      "observedAt": "2026-12-30T11:41:19.343Z",
       "productId": "pr_ce1244a164dcdea8c68a5201",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -2489,11 +2080,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.268Z",
+        "materialObservedAt": "2026-12-30T11:43:50.964Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2514,7 +2105,7 @@
         "legacyStage": "FIRST_RETAIL_SIGNAL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.268Z",
+      "observedAt": "2026-12-30T11:43:50.964Z",
       "productId": "pr_8184f6a87605d081cc461734",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2528,61 +2119,16 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq18650 24mm mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T19:15:08.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_ec9cdecda2668aeb7a16c5de",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_dc9cb88985c7365c2ca5315d",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_0779ff4c5a8b8d00bd76b01f",
-      "region": "GLOBAL",
-      "relation": "contextualizes",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata xlim pro 4 par oxva",
       "claimedEventAt": "2026-12-16T09:00:00.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:04.149Z",
+        "materialObservedAt": "2026-12-30T11:43:51.462Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2603,7 +2149,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:04.149Z",
+      "observedAt": "2026-12-30T11:43:51.462Z",
       "productId": "pr_5f94bfb057839bb7cb853ff7",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2620,11 +2166,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.177Z",
+        "materialObservedAt": "2026-12-30T11:43:50.913Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2645,7 +2191,7 @@
         "legacyStage": "FIRST_RETAIL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.177Z",
+      "observedAt": "2026-12-30T11:43:50.913Z",
       "productId": "pr_954fe024b1b95066d37aff00",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2664,11 +2210,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.683Z",
+        "materialObservedAt": "2026-12-30T11:43:51.198Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2689,7 +2235,7 @@
         "legacyStage": "FIRST_RETAIL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.683Z",
+      "observedAt": "2026-12-30T11:43:51.198Z",
       "productId": "pr_954fe024b1b95066d37aff00",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2703,61 +2249,16 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "prima listare oficiala datata listare recenta pentru model existent nu lansare signature mods sq217 limited edition mechanical squonk mod",
-      "claimedEventAt": "2026-11-29T20:40:58.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 68,
-        "semantic": "CATALOG_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "RETAIL_PROMOTION",
-      "evidenceId": "ev_89b12766916664714c4e0e6a",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_ea5fcf36ae0cc09c79b783aa",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_74a08e986dd3736d196dda7a",
-      "region": "GLOBAL",
-      "relation": "contextualizes",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "NOT_A_RELEASE",
-        "RELISTING"
-      ],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata vaporesso vibe pro vs xros 6 mini 2400mah battery or compact 1600mah pod system",
       "claimedEventAt": "2026-12-21T11:58:29.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.847Z",
+        "materialObservedAt": "2026-12-30T11:43:51.289Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2778,7 +2279,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.847Z",
+      "observedAt": "2026-12-30T11:43:51.289Z",
       "productId": "pr_0608f5c25e48d60314a2d847",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2790,16 +2291,60 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
+      "claimTextNormalized": "prima listare comerciala datata listare comerciala datata noutate in verificare geekvape sonder q max pod kit",
+      "claimedEventAt": "2026-12-29T15:28:03.000Z",
+      "clocks": {
+        "forecastBand": "PAST",
+        "historyMemoryActive": true,
+        "materialObservedAt": "2026-12-30T11:41:19.343Z",
+        "recentReleaseWindowActive": false,
+        "signalWindowActive": false
+      },
+      "createdAt": "2026-12-30T11:45:13.942Z",
+      "dateConfidence": {
+        "score": 68,
+        "semantic": "CATALOG_PUBLICATION"
+      },
+      "entityType": "event_claim",
+      "eventType": "FIRST_RETAIL_OBSERVATION",
+      "evidenceId": "ev_b3e1f21c62b415fb2912d050",
+      "expectedEndAt": null,
+      "expectedStartAt": null,
+      "id": "cl_f27663c801c9c4a36392ea7f",
+      "identityConfidence": {
+        "basis": "direct product title match",
+        "level": "HIGH",
+        "score": 96
+      },
+      "migration": {
+        "legacyDateConfidence": "catalog-published-at",
+        "legacyStage": "FIRST_RETAIL_SIGNAL",
+        "legacyWindow": "after"
+      },
+      "observedAt": "2026-12-30T11:41:19.343Z",
+      "productId": "pr_88b612197b8078884098a941",
+      "region": "GLOBAL",
+      "relation": "supports",
+      "schemaVersion": 1,
+      "sourcePublishedAt": null,
+      "warnings": [
+        "FIRST_OBSERVED_RETAIL_IS_NOT_EXACT_RELEASE"
+      ],
+      "weightRole": "LIFECYCLE_ELIGIBLE"
+    },
+    {
+      "candidateEntityId": null,
+      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata prima listare oficiala datata vaporesso vibe pro vs xros 6 mini 2400mah battery or compact 1600mah pod system",
       "claimedEventAt": "2026-12-21T11:58:29.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.847Z",
+        "materialObservedAt": "2026-12-30T11:43:51.289Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2820,7 +2365,7 @@
         "legacyStage": "FIRST_RETAIL",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.847Z",
+      "observedAt": "2026-12-30T11:43:51.289Z",
       "productId": "pr_954fe024b1b95066d37aff00",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2839,11 +2384,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:13:20.356Z",
+        "materialObservedAt": "2026-12-30T11:45:01.601Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 35,
         "semantic": "RETAIL_CAMPAIGN_PUBLICATION"
@@ -2864,7 +2409,7 @@
         "legacyStage": "RETAIL_PROMOTION",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:13:20.356Z",
+      "observedAt": "2026-12-30T11:45:01.601Z",
       "productId": "pr_b29f1fc2087b6519b8dee1b1",
       "region": "GLOBAL",
       "relation": "contextualizes",
@@ -2883,11 +2428,11 @@
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:03.769Z",
+        "materialObservedAt": "2026-12-30T11:43:51.246Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2908,7 +2453,7 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:03.769Z",
+      "observedAt": "2026-12-30T11:43:51.246Z",
       "productId": "pr_05f72f13a20ba0d76c432533",
       "region": "GLOBAL",
       "relation": "supports",
@@ -2920,62 +2465,16 @@
     {
       "candidateEntityId": null,
       "claimState": "active",
-      "claimTextNormalized": "model existent inaintea ferestrei active listare recenta pentru model existent nu lansare dated 2020 product discussion",
-      "claimedEventAt": "2020-01-23T00:00:00.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": false,
-        "materialObservedAt": "2026-12-29T12:09:19.463Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 20,
-        "semantic": "UNKNOWN_DATE_SEMANTIC"
-      },
-      "entityType": "event_claim",
-      "eventType": "PRIOR_EXISTENCE",
-      "evidenceId": "ev_d0e42ab8c91517db0412ccb4",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_f8893e372923b5532fa3a890",
-      "identityConfidence": {
-        "basis": "product-level source URL",
-        "level": "HIGH",
-        "score": 88
-      },
-      "migration": {
-        "legacyDateConfidence": "catalog-published-at",
-        "legacyStage": "RETAIL_PROMOTION",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:09:19.463Z",
-      "productId": "pr_6a9405f7fe09bb3032da53c3",
-      "region": "GLOBAL",
-      "relation": "establishes_prior_existence",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [
-        "DISCOVERY_ONLY",
-        "KNOWN_BEFORE_WINDOW",
-        "RELISTING"
-      ],
-      "weightRole": "DISCOVERY_ONLY"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
       "claimTextNormalized": "aparitie publica datata aparitie publica datata info batch aegis mini 5 box mod geekvape",
       "claimedEventAt": "2026-12-22T09:00:00.000Z",
       "clocks": {
         "forecastBand": "PAST",
         "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:02.967Z",
+        "materialObservedAt": "2026-12-30T11:43:50.791Z",
         "recentReleaseWindowActive": false,
         "signalWindowActive": false
       },
-      "createdAt": "2026-12-29T12:13:33.687Z",
+      "createdAt": "2026-12-30T11:45:13.942Z",
       "dateConfidence": {
         "score": 45,
         "semantic": "SOURCE_PUBLICATION"
@@ -2996,50 +2495,8 @@
         "legacyStage": "FIRST_PUBLIC",
         "legacyWindow": "after"
       },
-      "observedAt": "2026-12-29T12:12:02.967Z",
+      "observedAt": "2026-12-30T11:43:50.791Z",
       "productId": "pr_ce7b1e80d96a05106212cff8",
-      "region": "GLOBAL",
-      "relation": "supports",
-      "schemaVersion": 1,
-      "sourcePublishedAt": null,
-      "warnings": [],
-      "weightRole": "LIFECYCLE_ELIGIBLE"
-    },
-    {
-      "candidateEntityId": null,
-      "claimState": "active",
-      "claimTextNormalized": "aparitie publica datata aparitie publica datata lost vape nesa pod system kit review 35w adjustable output 1600mah battery and top-fill design - igeekphone.com",
-      "claimedEventAt": "2026-11-30T08:00:00.000Z",
-      "clocks": {
-        "forecastBand": "PAST",
-        "historyMemoryActive": true,
-        "materialObservedAt": "2026-12-29T12:12:02.884Z",
-        "recentReleaseWindowActive": false,
-        "signalWindowActive": false
-      },
-      "createdAt": "2026-12-29T12:13:33.687Z",
-      "dateConfidence": {
-        "score": 45,
-        "semantic": "SOURCE_PUBLICATION"
-      },
-      "entityType": "event_claim",
-      "eventType": "REVIEWER_FIRST_LOOK",
-      "evidenceId": "ev_7c75cadc809aee931998a31d",
-      "expectedEndAt": null,
-      "expectedStartAt": null,
-      "id": "cl_fc93e5f3fa7659a3236e67ad",
-      "identityConfidence": {
-        "basis": "direct product title match",
-        "level": "HIGH",
-        "score": 96
-      },
-      "migration": {
-        "legacyDateConfidence": "dated-public-evidence",
-        "legacyStage": "FIRST_PUBLIC",
-        "legacyWindow": "after"
-      },
-      "observedAt": "2026-12-29T12:12:02.884Z",
-      "productId": "pr_e11ed306b7e5a7ea2b437539",
       "region": "GLOBAL",
       "relation": "supports",
       "schemaVersion": 1,
@@ -3052,28 +2509,28 @@
   "signalWindowActive": 0,
   "sourceSnapshots": {
     "data/market-hype-evidence-2026.json": {
-      "sha256": "8eca538463af51c2bdb741446084c1331e107f768bd073d636684a00803bfa35"
+      "sha256": "348acb8ee573b95fb9267efeaa5d23cd14d9051bcc3e8d5ef4ca7c2e16d3f9bb"
     },
     "data/market-hype-heartbeat-2026.json": {
-      "sha256": "6546ca42ec291aecc4d76ae3d0f4bdbf20a222a7bb302b4faf67cc8521f1d34f"
+      "sha256": "55698e16a76c5acaeab75206ac13b82e2a8b2d011d6fe56cfd3246029621efd4"
     },
     "data/market-hype-heartbeat-evidence-2026.json": {
-      "sha256": "5f8b26bdb817bbf70bbd71d106c684699a7468b39cf51cdd95f3dbd35cb30900"
+      "sha256": "2ca8983b9a1a331d321c7859256dc2c09a4270340e0108bb91860c5b88aca858"
     },
     "data/market-hype-known-history-2026.json": {
       "sha256": "b406c61d5a7dd66b8191937408bd518ccd09842add20b144450cfe2c4590da83"
     },
     "data/market-hype-pods-2026.json": {
-      "sha256": "46bbd068977b9376473fc521d38696d2e85deeb67bcdc1a7f966c4b106a21dbc"
+      "sha256": "ac6406b25be93e68ee33709433406bbb31cf0779cc0f2737c5474a006afc8e74"
     },
     "data/market-hype-products-2026.json": {
-      "sha256": "f91562c4abc73dc29535d5c7d9384eeba229f6ed4336854ec8d9f104dcb2d7de"
+      "sha256": "615382b7d3f45378ee5e06d21bd512dd40aa1ebad1384ea5f8c89d2ba841061b"
     },
     "data/market-hype-radar-2026.json": {
-      "sha256": "d5029eaaa6d01b41240bc5b42dab0f5d04382b1e81b7d5f0229c3e0f67bd21f9"
+      "sha256": "75eebc1868e9a2c2b210d1125a820df9f39ddd5870a31e60d70dfa6dc5aa503c"
     },
     "data/market-hype-retail-memory-2026.json": {
-      "sha256": "9dc6b425743a810f1cd91f345e58c2ec2d2b3d1537c5b232c4f705af51516530"
+      "sha256": "edd36a03bfa1e74fe906bb2374498880eb72bb0ea67fd6c2dbbab2f3a20d1523"
     },
     "data/market-hype-sources-2026.json": {
       "sha256": "ef86e1721b8af67c8b8b19f2e0da45af6813cfe8181d43769e2a55d315be251f"
